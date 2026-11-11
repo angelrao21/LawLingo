@@ -1,0 +1,9 @@
+pymupdf
+pandas
+pyarrow
+tqdm
+requests
+spacy
+rank-bm25
+sentence-transformers
+torch

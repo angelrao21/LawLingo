@@ -1,0 +1,107 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LawLingo Rhetorical Role Classification Human Review Task Schema",
+  "description": "Standard schema for human review and gold-standard double annotation of Indian Supreme Court Rhetorical Role paragraphs.",
+  "type": "object",
+  "required": [
+    "example_id",
+    "document_key",
+    "text",
+    "existing_label",
+    "annotation_status",
+    "split",
+    "judgment_year",
+    "paragraph_position",
+    "suggested_label",
+    "is_heuristic_suggestion",
+    "verified_primary_label",
+    "secondary_labels",
+    "review_status"
+  ],
+  "properties": {
+    "example_id": {
+      "type": "string",
+      "description": "Unique example identifier matching original dataset (e.g. rr_2023_INSC_1004_p0000)."
+    },
+    "document_key": {
+      "type": "string",
+      "description": "Foreign key to source_lookup.parquet canonical judgment."
+    },
+    "text": {
+      "type": "string",
+      "description": "Full paragraph text to be classified into a rhetorical role."
+    },
+    "existing_label": {
+      "type": "string",
+      "description": "Original provenance label (UNKNOWN, DECISION, or FACTS). NEVER used as training target."
+    },
+    "annotation_status": {
+      "type": "string",
+      "enum": ["PROVISIONAL_STRUCTURAL_HEADER", "UNLABELLED_FOR_REVIEW"]
+    },
+    "split": {
+      "type": "string",
+      "enum": ["train", "val", "test"]
+    },
+    "judgment_year": {
+      "type": "integer",
+      "enum": [2023, 2024, 2025]
+    },
+    "paragraph_position": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "suggested_label": {
+      "type": "string",
+      "enum": ["DECISION", "FACTS", ""],
+      "description": "Non-binding heuristic suggestion presented to reviewer. Empty string if unlabelled."
+    },
+    "is_heuristic_suggestion": {
+      "type": "boolean",
+      "description": "True if provisional structural header was detected; False if raw unlabelled paragraph."
+    },
+    "verified_primary_label": {
+      "type": "string",
+      "enum": [
+        "",
+        "FACTS",
+        "ISSUES",
+        "ARGUMENTS",
+        "EVIDENCE",
+        "REASONING",
+        "DECISION",
+        "PROCEDURAL"
+      ],
+      "description": "Mutually exclusive primary rhetorical role. Required for training. Initially empty string pending review."
+    },
+    "secondary_labels": {
+      "type": "string",
+      "description": "JSON serialized list of optional secondary roles for multi-functional transition paragraphs. Informative only; never mixed into single-label model target."
+    },
+    "annotator_id": {
+      "type": "string",
+      "description": "Identifier of the legal reviewer (e.g. 'lawyer_01', 'annotator_a')."
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "PENDING_REVIEW",
+        "IN_REVIEW",
+        "ACCEPTED_SUGGESTION",
+        "ASSIGNED_LABEL",
+        "CORRECTED_LABEL",
+        "FLAGGED_FOR_ADJUDICATION"
+      ]
+    },
+    "annotation_notes": {
+      "type": "string",
+      "description": "Notes on multi-role ambiguity, structural transitions, or ratio decidendi nuances."
+    },
+    "review_timestamp": {
+      "type": "string",
+      "description": "ISO 8601 completion timestamp."
+    }
+  }
+}
+

@@ -1,0 +1,25 @@
+{
+  "2023": {
+    "archive_filename": "english.tar",
+    "size_bytes": 400906240,
+    "size_mb": 400.91,
+    "judgment_count": 856
+  },
+  "2024": {
+    "archive_filename": "english.tar",
+    "size_bytes": 203089920,
+    "size_mb": 203.09,
+    "judgment_count": 782
+  },
+  "2025": {
+    "archive_filename": "english.tar",
+    "size_bytes": 176865280,
+    "size_mb": 176.87,
+    "judgment_count": 897
+  },
+  "TOTAL": {
+    "size_bytes": 780861440,
+    "size_mb": 780.86,
+    "judgment_count": 2535
+  }
+}

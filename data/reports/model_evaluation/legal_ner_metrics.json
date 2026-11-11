@@ -1,0 +1,1141 @@
+{
+  "model_checkpoint": "models/legal_ner_inlegalbert/dry_run_test/best_checkpoint",
+  "overall_metrics": {
+    "model_f1": 0.0,
+    "model_precision": 0.0,
+    "model_recall": 0.0,
+    "baseline_f1": 0.5714,
+    "baseline_precision": 0.8571,
+    "baseline_recall": 0.4286
+  },
+  "per_class_comparison": {
+    "CASE_CITATION": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 1.0,
+      "baseline_precision": 1.0,
+      "baseline_recall": 1.0,
+      "support": 2
+    },
+    "COURT": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 0.0,
+      "baseline_precision": 0.0,
+      "baseline_recall": 0.0,
+      "support": 2
+    },
+    "DATE": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 0.0,
+      "baseline_precision": 0.0,
+      "baseline_recall": 0.0,
+      "support": 1
+    },
+    "LOCATION": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 0.0,
+      "baseline_precision": 0.0,
+      "baseline_recall": 0.0,
+      "support": 1
+    },
+    "ORGANIZATION": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 0.0,
+      "baseline_precision": 0.0,
+      "baseline_recall": 0.0,
+      "support": 1
+    },
+    "PERSON": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 0.0,
+      "baseline_precision": 0.0,
+      "baseline_recall": 0.0,
+      "support": 2
+    },
+    "SECTION": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 1.0,
+      "baseline_precision": 1.0,
+      "baseline_recall": 1.0,
+      "support": 4
+    },
+    "STATUTE": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 0.0,
+      "baseline_precision": 0.0,
+      "baseline_recall": 0.0,
+      "support": 1
+    }
+  },
+  "weak_entity_classes": [
+    {
+      "class": "CASE_CITATION",
+      "f1": 0.0,
+      "support": 2,
+      "reason": "Low recall / subword boundary dispersion"
+    },
+    {
+      "class": "COURT",
+      "f1": 0.0,
+      "support": 2,
+      "reason": "Low recall / subword boundary dispersion"
+    },
+    {
+      "class": "DATE",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Low recall / subword boundary dispersion"
+    },
+    {
+      "class": "LOCATION",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Low recall / subword boundary dispersion"
+    },
+    {
+      "class": "ORGANIZATION",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Low recall / subword boundary dispersion"
+    },
+    {
+      "class": "PERSON",
+      "f1": 0.0,
+      "support": 2,
+      "reason": "Low recall / subword boundary dispersion"
+    },
+    {
+      "class": "SECTION",
+      "f1": 0.0,
+      "support": 4,
+      "reason": "Low recall / subword boundary dispersion"
+    },
+    {
+      "class": "STATUTE",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Low recall / subword boundary dispersion"
+    }
+  ],
+  "error_analysis_cases": [
+    {
+      "example_id": "ner_eval_01",
+      "text": "The Supreme Court of India allowed the criminal appeal under Section 302 of the Indian Penal Code on 15 March 2024.",
+      "gold_entities": [
+        {
+          "label": "DATE",
+          "span_tokens": "[19:23]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[11:13]"
+        },
+        {
+          "label": "COURT",
+          "span_tokens": "[2:6]"
+        },
+        {
+          "label": "STATUTE",
+          "span_tokens": "[15:18]"
+        }
+      ],
+      "model_entities": [
+        {
+          "label": "PERSON",
+          "span_tokens": "[0:1]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[7:8]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[21:22]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[5:6]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[10:11]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[14:15]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[23:24]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[9:10]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[15:16]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[24:25]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[18:19]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[17:18]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[16:17]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[3:4]"
+        },
+        {
+          "label": "STATUTE",
+          "span_tokens": "[6:7]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[1:2]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[12:13]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[8:9]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[4:5]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[13:14]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[19:21]"
+        },
+        {
+          "label": "COURT",
+          "span_tokens": "[2:3]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[22:23]"
+        }
+      ],
+      "baseline_entities": [
+        {
+          "label": "SECTION",
+          "span_tokens": "[11:13]"
+        }
+      ],
+      "false_positives": [
+        {
+          "label": "PERSON",
+          "span": "[5:6]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[9:10]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[1:2]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[3:4]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[16:17]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[7:8]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[18:19]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[14:15]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[4:5]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[24:25]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[8:9]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[17:18]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[21:22]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[22:23]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[12:13]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[19:21]"
+        },
+        {
+          "label": "COURT",
+          "span": "[2:3]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[0:1]"
+        },
+        {
+          "label": "STATUTE",
+          "span": "[6:7]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[23:24]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[10:11]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[13:14]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[15:16]"
+        }
+      ],
+      "false_negatives": [
+        {
+          "label": "DATE",
+          "span": "[19:23]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[11:13]"
+        },
+        {
+          "label": "STATUTE",
+          "span": "[15:18]"
+        },
+        {
+          "label": "COURT",
+          "span": "[2:6]"
+        }
+      ]
+    },
+    {
+      "example_id": "ner_eval_02",
+      "text": "Justice Sanjay Kumar and Justice C.T. Ravikumar delivered the judgment in New Delhi citing 2023 INSC 1004.",
+      "gold_entities": [
+        {
+          "label": "PERSON",
+          "span_tokens": "[5:12]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[1:4]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[19:25]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[16:18]"
+        }
+      ],
+      "model_entities": [
+        {
+          "label": "DATE",
+          "span_tokens": "[12:13]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[0:1]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[26:27]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[9:10]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[19:20]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[20:21]"
+        },
+        {
+          "label": "COURT",
+          "span_tokens": "[22:23]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[5:6]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[13:14]"
+        },
+        {
+          "label": "COURT",
+          "span_tokens": "[2:5]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[24:25]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[6:7]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[1:2]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[11:12]"
+        },
+        {
+          "label": "DATE",
+          "span_tokens": "[18:19]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[7:8]"
+        },
+        {
+          "label": "COURT",
+          "span_tokens": "[10:11]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[21:22]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[23:24]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[15:16]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[17:18]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[8:9]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[25:26]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[14:15]"
+        },
+        {
+          "label": "COURT",
+          "span_tokens": "[16:17]"
+        }
+      ],
+      "baseline_entities": [
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[19:25]"
+        }
+      ],
+      "false_positives": [
+        {
+          "label": "PERSON",
+          "span": "[5:6]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[11:12]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[17:18]"
+        },
+        {
+          "label": "DATE",
+          "span": "[18:19]"
+        },
+        {
+          "label": "COURT",
+          "span": "[2:5]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[9:10]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[13:14]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[1:2]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[25:26]"
+        },
+        {
+          "label": "COURT",
+          "span": "[22:23]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[8:9]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[26:27]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[23:24]"
+        },
+        {
+          "label": "COURT",
+          "span": "[10:11]"
+        },
+        {
+          "label": "DATE",
+          "span": "[12:13]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[7:8]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[24:25]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[21:22]"
+        },
+        {
+          "label": "COURT",
+          "span": "[16:17]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[19:20]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[14:15]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[0:1]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[20:21]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[6:7]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[15:16]"
+        }
+      ],
+      "false_negatives": [
+        {
+          "label": "PERSON",
+          "span": "[1:4]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[19:25]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[5:12]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[16:18]"
+        }
+      ]
+    },
+    {
+      "example_id": "ner_eval_03",
+      "text": "The Central Bureau of Investigation registered the case under Section 13(1)(d) r/w 13(2) of the Prevention of Corruption Act, 1988.",
+      "gold_entities": [
+        {
+          "label": "SECTION",
+          "span_tokens": "[10:25]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[2:6]"
+        }
+      ],
+      "model_entities": [
+        {
+          "label": "PERSON",
+          "span_tokens": "[27:28]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[6:7]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[14:15]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[24:25]"
+        },
+        {
+          "label": "DATE",
+          "span_tokens": "[21:22]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[5:6]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[20:21]"
+        },
+        {
+          "label": "COURT",
+          "span_tokens": "[31:32]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[30:31]"
+        },
+        {
+          "label": "STATUTE",
+          "span_tokens": "[32:33]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[15:16]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[34:35]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[18:19]"
+        },
+        {
+          "label": "STATUTE",
+          "span_tokens": "[0:1]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[29:30]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[2:3]"
+        },
+        {
+          "label": "STATUTE",
+          "span_tokens": "[1:2]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[25:26]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[28:29]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[13:14]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[9:10]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[8:9]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[17:18]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[33:34]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[3:4]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[12:13]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[22:23]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[4:5]"
+        },
+        {
+          "label": "STATUTE",
+          "span_tokens": "[7:8]"
+        },
+        {
+          "label": "STATUTE",
+          "span_tokens": "[26:27]"
+        },
+        {
+          "label": "DATE",
+          "span_tokens": "[11:12]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[10:11]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[19:20]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[23:24]"
+        },
+        {
+          "label": "DATE",
+          "span_tokens": "[16:17]"
+        }
+      ],
+      "baseline_entities": [
+        {
+          "label": "STATUTE",
+          "span_tokens": "[27:33]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[10:25]"
+        }
+      ],
+      "false_positives": [
+        {
+          "label": "PERSON",
+          "span": "[27:28]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[22:23]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[12:13]"
+        },
+        {
+          "label": "DATE",
+          "span": "[11:12]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[6:7]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[10:11]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[5:6]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[18:19]"
+        },
+        {
+          "label": "DATE",
+          "span": "[16:17]"
+        },
+        {
+          "label": "STATUTE",
+          "span": "[1:2]"
+        },
+        {
+          "label": "STATUTE",
+          "span": "[32:33]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[34:35]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[8:9]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[17:18]"
+        },
+        {
+          "label": "DATE",
+          "span": "[21:22]"
+        },
+        {
+          "label": "COURT",
+          "span": "[31:32]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[9:10]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[20:21]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[25:26]"
+        },
+        {
+          "label": "STATUTE",
+          "span": "[0:1]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[14:15]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[30:31]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[23:24]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[15:16]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[19:20]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[33:34]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[2:3]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[4:5]"
+        },
+        {
+          "label": "STATUTE",
+          "span": "[26:27]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[3:4]"
+        },
+        {
+          "label": "STATUTE",
+          "span": "[7:8]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[28:29]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[29:30]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[13:14]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[24:25]"
+        }
+      ],
+      "false_negatives": [
+        {
+          "label": "SECTION",
+          "span": "[10:25]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[2:6]"
+        }
+      ]
+    },
+    {
+      "example_id": "ner_eval_04",
+      "text": "In AIR 1973 SC 1461, the Constitution Bench of the Supreme Court interpreted Article 21 and Article 14.",
+      "gold_entities": [
+        {
+          "label": "SECTION",
+          "span_tokens": "[19:21]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[16:18]"
+        },
+        {
+          "label": "COURT",
+          "span_tokens": "[13:15]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[2:7]"
+        }
+      ],
+      "model_entities": [
+        {
+          "label": "DATE",
+          "span_tokens": "[20:21]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[17:19]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[19:20]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[21:23]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[15:16]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[14:15]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span_tokens": "[11:12]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[0:1]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[2:3]"
+        },
+        {
+          "label": "STATUTE",
+          "span_tokens": "[4:5]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[6:9]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[9:10]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[13:14]"
+        },
+        {
+          "label": "PERSON",
+          "span_tokens": "[3:4]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[1:2]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[16:17]"
+        },
+        {
+          "label": "COURT",
+          "span_tokens": "[5:6]"
+        },
+        {
+          "label": "LOCATION",
+          "span_tokens": "[12:13]"
+        }
+      ],
+      "baseline_entities": [
+        {
+          "label": "SECTION",
+          "span_tokens": "[19:21]"
+        },
+        {
+          "label": "SECTION",
+          "span_tokens": "[16:18]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span_tokens": "[2:7]"
+        }
+      ],
+      "false_positives": [
+        {
+          "label": "ORGANIZATION",
+          "span": "[14:15]"
+        },
+        {
+          "label": "ORGANIZATION",
+          "span": "[11:12]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[12:13]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[1:2]"
+        },
+        {
+          "label": "STATUTE",
+          "span": "[4:5]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[9:10]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[3:4]"
+        },
+        {
+          "label": "COURT",
+          "span": "[5:6]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[2:3]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[0:1]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[15:16]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[17:19]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[21:23]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[19:20]"
+        },
+        {
+          "label": "DATE",
+          "span": "[20:21]"
+        },
+        {
+          "label": "PERSON",
+          "span": "[13:14]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[16:17]"
+        },
+        {
+          "label": "LOCATION",
+          "span": "[6:9]"
+        }
+      ],
+      "false_negatives": [
+        {
+          "label": "SECTION",
+          "span": "[19:21]"
+        },
+        {
+          "label": "SECTION",
+          "span": "[16:18]"
+        },
+        {
+          "label": "COURT",
+          "span": "[13:15]"
+        },
+        {
+          "label": "CASE_CITATION",
+          "span": "[2:7]"
+        }
+      ]
+    }
+  ]
+}

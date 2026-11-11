@@ -1,0 +1,36 @@
+query_id,query_text,document_key,relevance_grade,annotator,notes
+Q001,anticipatory bail and personal liberty,2023_INSC_1008,2,Senior Legal Researcher,Priya Indoria v. State: Landmark ruling establishing conditions for transit anticipatory bail under Article 21
+Q001,anticipatory bail and personal liberty,2025_INSC_1114,2,Senior Legal Researcher,Anna Waman Bhalerao v. State: Inordinate delay in anticipatory bail violates Article 21 personal liberty
+Q001,anticipatory bail and personal liberty,2024_INSC_669,2,Senior Legal Researcher,Dhanraj Aswani v. Mulchandani: Anticipatory bail maintainability when accused is already in custody
+Q001,anticipatory bail and personal liberty,2024_INSC_625,2,Senior Legal Researcher,Shajan Skaria v. State of Kerala: Statutory bar on anticipatory bail under special acts vs. Article 21 liberty
+Q001,anticipatory bail and personal liberty,2023_INSC_612,2,Senior Legal Researcher,Pratibha Manchanda v. State of Haryana: Principles of denying anticipatory bail balancing personal liberty and public interest
+Q001,anticipatory bail and personal liberty,2025_INSC_477,1,Senior Legal Researcher,SFIO v. Aditya Sarda: Safeguarding personal liberty vs. corporate fraud investigations
+Q001,anticipatory bail and personal liberty,2023_INSC_433,0,Senior Legal Researcher,Control sample: Rakesh Raman v. Kavita (Civil Hindu Marriage Act divorce case)
+Q002,Article 21 right to life and personal liberty,2023_INSC_4,2,Senior Legal Researcher,Kaushal Kishor v. State of UP: 5-Judge Constitution Bench enforcing Art 19/21 horizontally against non-state actors
+Q002,Article 21 right to life and personal liberty,2024_INSC_280,2,Senior Legal Researcher,M.K. Ranjitsinh v. Union of India: Expanding Article 21 right to life to include freedom from climate change impacts
+Q002,Article 21 right to life and personal liberty,2023_INSC_920,2,Senior Legal Researcher,Supriyo v. Union of India: 5-Judge Constitution Bench on personal liberty and autonomy
+Q002,Article 21 right to life and personal liberty,2025_INSC_1304,2,Senior Legal Researcher,R. Rajendran v. Kamar Nisha: Article 21 privacy and bodily autonomy in DNA paternity mandates
+Q002,Article 21 right to life and personal liberty,2023_INSC_324,2,Senior Legal Researcher,Madhyamam Broadcasting v. Union of India: Procedural fairness and sealed-cover bar under Article 21
+Q002,Article 21 right to life and personal liberty,2025_INSC_781,1,Senior Legal Researcher,K. Umadevi v. Govt of Tamil Nadu: Fundamental freedom and service pension entitlements
+Q002,Article 21 right to life and personal liberty,2024_INSC_953,0,Senior Legal Researcher,Control sample: Dara Lakshmi Narayana (Section 482 quashing of matrimonial dispute)
+Q003,Section 498A cruelty and matrimonial disputes,2024_INSC_953,2,Senior Legal Researcher,Dara Lakshmi Narayana v. State of Telangana: Quashing 498A FIR filed as counterblast to matrimonial divorce
+Q003,Section 498A cruelty and matrimonial disputes,2023_INSC_933,2,Senior Legal Researcher,Paranagouda v. State of Karnataka: Scope of cruelty and harassment under Section 498A IPC
+Q003,Section 498A cruelty and matrimonial disputes,2024_INSC_1019,2,Senior Legal Researcher,Digambar v. State of Maharashtra: Quashing Section 498A proceedings against distant family relatives
+Q003,Section 498A cruelty and matrimonial disputes,2024_INSC_369,2,Senior Legal Researcher,Achin Gupta v. State of Haryana: Warning against converting matrimonial friction into 498A criminal harassment
+Q003,Section 498A cruelty and matrimonial disputes,2024_INSC_960,2,Senior Legal Researcher,Jayedeepsinh Chavda v. State of Gujarat: Quashing 498A charges for non-specific omnibus allegations
+Q003,Section 498A cruelty and matrimonial disputes,2023_INSC_433,1,Senior Legal Researcher,Rakesh Raman v. Kavita: Matrimonial cruelty under civil divorce law
+Q003,Section 498A cruelty and matrimonial disputes,2023_INSC_1008,0,Senior Legal Researcher,Control sample: Priya Indoria (Transit anticipatory bail procedural questions)
+Q004,quashing of criminal proceedings,2023_INSC_338,2,Senior Legal Researcher,CBI v. Aryan Singh: Parameters and limits of High Court power under Sec 482 CrPC to quash proceedings
+Q004,quashing of criminal proceedings,2024_INSC_750,2,Senior Legal Researcher,K. Bharthi Devi v. State of Telangana: Quashing criminal proceedings where dispute is predominantly civil in nature
+Q004,quashing of criminal proceedings,2025_INSC_182,2,Senior Legal Researcher,Naushey Ali v. State of U.P.: Inherent jurisdiction under Section 482 to quash vexatious proceedings
+Q004,quashing of criminal proceedings,2024_INSC_846,2,Senior Legal Researcher,Ramji Lal Bairwa v. State of Rajasthan: Quashing criminal proceedings to prevent abuse of court process
+Q004,quashing of criminal proceedings,2025_INSC_787,2,Senior Legal Researcher,N.S. Gnaneshwaran v. Inspector of Police: Inherent power to quash criminal proceedings upon mutual settlement
+Q004,quashing of criminal proceedings,2024_INSC_1039,1,Senior Legal Researcher,Anil Bhavarlal Jain v. State of Maharashtra: Quashing of summons and process in commercial criminal complaints
+Q004,quashing of criminal proceedings,2023_INSC_920,0,Senior Legal Researcher,Control sample: Supriyo v. Union of India (Constitutional rights petition)
+Q005,principles governing regular bail,2025_INSC_768,2,Senior Legal Researcher,Kasireddy Upender Reddy v. State of A.P.: Comprehensive restatement of principles governing regular bail
+Q005,principles governing regular bail,2025_INSC_100,2,Senior Legal Researcher,Mohd. Tahir Hussain v. State: Standards for regular bail under statutory restrictions
+Q005,principles governing regular bail,2024_INSC_687,2,Senior Legal Researcher,Arvind Kejriwal v. CBI: Principle that bail is the rule and jail is the exception under CrPC
+Q005,principles governing regular bail,2023_INSC_311,2,Senior Legal Researcher,Mohd Muslim v. State: Right to regular bail when trial is unduly delayed under Article 21
+Q005,principles governing regular bail,2024_INSC_438,2,Senior Legal Researcher,Ajwar v. Waseem: Principles distinguishing grant vs cancellation of regular bail
+Q005,principles governing regular bail,2025_INSC_1114,1,Senior Legal Researcher,Anna Waman Bhalerao v. State: Bail disposal timing and liberty principles
+Q005,principles governing regular bail,2024_INSC_280,0,Senior Legal Researcher,Control sample: M.K. Ranjitsinh (Environmental climate change litigation)

@@ -1,0 +1,70 @@
+= = = = = page 1 = = = = = frank vitus v. narcotics control bureau and ors .
+( criminal appeal no(s ) .
+2814 - 2815 of 2024 ) 06 january 2025 [ abhay s. oka * and ujjal bhuyan , jj . ]
+issue for consideration whether it is necessary to implead a foreign registration officer appointed under rule 3 of the registration of foreigners rules , 1992 in the bail application filed by a foreigner within the meaning of the foreigners act , 1946 .
+headnotes† foreigners act , 1946 – ss.3 , 2(a ) , 14 – registration of foreigners rules , 1992 – r.3 – foreigners order , 1948 – clause 5 – civil authority or the registration officer , if can oppose bail application filed by a foreign national and whether they ought to be made a party in such bail applications : held : no – the authorities under the foreigners act and the foreigners order have no locus to oppose bail application filed by a foreigner unless bail is sought where the allegation is of the offence punishable under section 14 of the foreigners act – the impleadment of the civil authority or registration officer in all bail applications filed by foreigners may result in unnecessary delay in deciding the bail applications – while granting bail to a foreigner within the meaning of the act , the concerned court shall direct the state or prosecuting agency , to immediately communicate the order granting bail to the concerned registration officer appointed under rule 3 of the rules who , shall further communicate the order to all concerned authorities including the civil authorities . [
+paras 6 , 8 ] list of acts foreigners act , 1946 ; registration of foreigners rules , 1992 ; foreigners order , 1948 .
+* author = = = = = page 2 = = = = = frank vitus v. narcotics control bureau and ors .
+list of keywords foreigner ; foreign national ; foreigners act ; registration of foreigners rules ; foreigners order ; bail application filed by a foreigner ; civil authority ; foreign registration officer ; impleadment ; party to a bail application .
+case arising from criminal appellate jurisdiction : criminal appeal nos .
+2814 - 2815 of 2024 from the judgment and order dated 31.05.2022 and 18.08.2022 of the high court of delhi at new delhi in ba no .
+4187 of 2020 appearances for parties vinay navare , sr .
+adv . ,
+amicus curiae .
+varun mishra , ankur jain , anirudha singh rajavat , sanchit jain , ajay sharma , advs .
+for the appellant .
+vikramjeet banerjee , a.s.g. , ashok panigrahi , sr .
+adv . ,
+prashant rawat , advitiya awasthi , annirudh sharma , akshat kaushik , amrish kumar , gurmeet singh makker , venkata raghu vamsy dasika , upendra mishra , rahul g tanwani , prasenjeet mohapatra , arvind kumar sharma , abhishek singh , raj bahadur yadav , lzafeer ahmad b. f. , m / s. trilegal , advs .
+for the respondents .
+judgment / order of the supreme court order abhay s. oka , j. factual aspects 1 .
+by judgment and order dated 08th july , 2024 , two main issues concerning bail conditions were decided .
+now , the issue that remains to be answered is whether it is necessary to implead a foreign registration officer appointed under rule 3 of the registration of foreigners rules , 1992 ( for short ‘ the rules ’ ) in the bail application filed by a foreigner within the meaning of the foreigners act , 1946 ( for short ‘ the act ’ ) .
+under section 2(a ) of the act , a foreigner means a person who is not a citizen of india .
+= = = = = page 3 = = = = = 186 digital supreme court reports 2 .
+under section 3 of the act , there is a power vested in the central government to issue an order making provisions either generally or concerning any particular foreigner or class of foreigners of prohibiting , regulating or restricting the entry of foreigners into india or their departure therefrom or their presence or continued presence .
+under clause ( g ) of section 3(2 ) , a power has been conferred on the central government to issue an order directing that a foreigner shall be arrested or detained or confined .
+3 .
+in the exercise of the power conferred under section 3 of the act , the foreigners order , 1948 ( for short , ‘ the order ’ ) has been issued .
+clause 2(2 ) of the order provides for appointing a civil authority by the central government .
+clause 5 of the order deals with the power to grant permission to depart from india .
+clause 5 of the order reads thus : “ 5 .
+power to grant permission to depart from india .
+( 1 ) no foreigner shall leave india:- ( a ) otherwise than at such port or other recognised place of departure on the borders of india as a registration officer having jurisdiction at that port or place may appoint in this behalf , either for foreigners generally or for any specified class or description of foreigners ; or ( b ) without the leave of the civil authority having jurisdiction at such port or place .
+( 2 ) leave shall be refused if the civil authority is satisfied that ( a ) the foreigner has failed to comply with the formalities of departure prescribed under the registration of foreigners rules , 1939 ; ( b ) the foreigners presence is required in india to answer a criminal charge ; ( c ) the foreigners departure will prejudice the relations of the central government with a foreign power ; ( d ) the departure of the foreigner has been prohibited under an order issued by a competent authority .
+= = = = = page 4 = = = = = frank vitus v. narcotics control bureau and ors .
+( 3 ) ( a ) notwithstanding anything contained in the above sub - paragraphs , a civil authority may prohibit the departure of a foreigner where it is satisfied that such departure would not be conducive to the public interest .
+( b ) whenever a civil authority issues an order under clause ( a ) , it shall report the matter forthwith to the central government which may cancel or modify the order in such manner as it thinks fit . ”
+( emphasis added ) under sub - clause ( 2 ) of clause 5 , leave must be refused by the civil authority if it is satisfied that the foreigner ’s presence is required in india to answer a criminal charge .
+4 .
+shri vinay navare , learned senior counsel appointed as amicus curiae , has suggested that considering the powers vested in civil authorities under the order , it will be appropriate to direct that while considering the prayer for granting bail in case of a foreign national who is accused of serious offences , a notice should be issued to the civil authority so that the said authority can be heard on the prayer for grant of bail and on bail conditions , in the event the court is inclined to grant bail .
+shri .
+vikramjeet banerjee , learned additional solicitor general of india has also submitted that it is always advisable to give notice of the bail application to the authorities under the act and the rules .
+5 .
+under clause ( b ) of section 3(2 ) of the act , there is a power vested in the central government to issue an order generally or with respect to any particular foreigner or class of foreigners that they shall not depart from india or shall depart subject to observance of such conditions on departure as may be prescribed .
+the rules do not impose any such restriction on departure from india .
+however , as noted earlier , according to clause 5(1)(b ) of the order , no foreigner shall leave india without the leave of the civil authority having jurisdiction .
+when a foreigner ’s presence is required in india to answer a criminal charge , permission to leave india must be refused .
+under the order , the civil authority can impose restrictions on the movements of a foreigner .
+therefore , once a foreigner is released on bail , he can not leave india without the permission of the civil authority , as provided in clause 5 of the order .
+under clause 11 and other clauses of the order , various = = = = = page 5 = = = = = 188 digital supreme court reports restrictions can be imposed on a foreigner while he is in india .
+the said power is wholly independent of the power to grant bail .
+as of today , there is no order passed by the central government for giving effect to clause ( g ) of section 3(2 ) of the act .
+in any event , even if such an order is issued , the power to arrest or detain a foreigner under the act is independent of the power of the criminal court to grant bail .
+notwithstanding the bail granted by a criminal court , the power to arrest and detain a foreigner can be exercised , provided the central government makes an order in terms of clause ( g ) of section 3(2 ) of the act .
+6 .
+therefore , we do not see any propriety in issuing a direction that either the civil authority or the registration officer should be made a party to a bail application filed by a foreigner or a notice of the bail application be issued to the said authorities .
+the reason is that the authorities under the act and the order have no locus to oppose bail application filed by a foreigner unless bail is sought where the allegation is of the offence punishable under section 14 of the act .
+the impleadment of the civil authority or registration officer in all bail applications filed by foreigners may result in unnecessary delay in deciding the bail applications .
+7 .
+all that can be done is that while releasing a foreigner on bail , the court should direct the investigating agency or the state , as the case may be , to immediately inform the concerned registration officer appointed under rule 3 of the rules about the grant of bail so that the registration officer can bring the fact of the grant of bail to the notice of concerned civil authority .
+8 .
+in addition to what we held by judgment and order dated 08th july , 2024 , we issue the following directions : ( i ) while granting bail to a foreigner within the meaning of the act , the concerned court shall issue direction to the state or prosecuting agency , as the case may be , to immediately communicate the order granting bail to the concerned registration officer appointed under rule 3 of the rules who , in turn , shall communicate the order to all concerned authorities including the civil authorities .
+if such information is furnished , it will enable the authorities under the act , the rules and the order to take appropriate steps in accordance with the law ; and = = = = = page 6 = = = = = frank vitus v. narcotics control bureau and ors .
+( ii ) a copy of this order shall be forwarded to registrar generals of all the high courts , who in turn will forward the copies of the order to all the criminal courts in the respective states .
+9 .
+the criminal appeals shall be treated as disposed of in terms of the judgment and order dated 08th july , 2024 and this order .
+10 .
+we appreciate the valuable assistance rendered by shri vinay navare , learned senior counsel appointed as amicus curiae and shri vikramjeet banerjee , learned additional solicitor general of india .
+result of the case : appeals disposed of .
+†headnotes prepared by : divya pandey

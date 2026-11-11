@@ -1,0 +1,25 @@
+<View>
+  <!-- LawLingo Legal Named Entity Recognition (LegalNER) Annotation Interface -->
+  <Header value="LawLingo LegalNER Annotation (Indian Supreme Court)"/>
+  
+  <Labels name="label" toName="text">
+    <Label value="PERSON" background="#FFA39E" hotkey="1" description="Judges, advocates, litigants, witnesses, accused (without titles)"/>
+    <Label value="ORGANIZATION" background="#D4380D" hotkey="2" description="Corporations, tribunals, police departments, state agencies"/>
+    <Label value="LOCATION" background="#FFC069" hotkey="3" description="Cities, states, districts, countries, geographical landmarks"/>
+    <Label value="COURT" background="#AD8B00" hotkey="4" description="Specific judicial bodies (e.g., Supreme Court of India, High Court of Delhi)"/>
+    <Label value="STATUTE" background="#5B8FF9" hotkey="5" description="Formal Acts and statutory instruments with or without year"/>
+    <Label value="SECTION" background="#5AD8A6" hotkey="6" description="Sections, Articles, Rules, Orders, Subsections"/>
+    <Label value="CASE_CITATION" background="#9254DE" hotkey="7" description="Neutral citations, SCR, SCC, AIR, and case reporter citations"/>
+    <Label value="DATE" background="#F759AB" hotkey="8" description="Specific calendar dates (e.g., 15 March 2024, 10.11.1992)"/>
+  </Labels>
+
+  <View style="border: 1px solid #d9d9d9; padding: 15px; border-radius: 4px; margin-top: 15px; background: #fafafa;">
+    <Text name="text" value="$text"/>
+  </View>
+
+  <View style="margin-top: 20px;">
+    <Header size="5" value="Reviewer Notes &amp; Uncertainty Flags"/>
+    <TextArea name="notes" toName="text" placeholder="Record any boundary ambiguity, OCR errors, or unusual legal phrasing here..." rows="2" editable="true"/>
+  </View>
+</View>
+

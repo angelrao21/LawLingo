@@ -1,0 +1,289 @@
+{
+  "production_corpus_status": {
+    "verified_parquet_path": "data/training/verified/rr_test_verified.parquet",
+    "annotation_pool_test_path": "data/annotation/rhetorical_roles/rr_test_tasks.parquet",
+    "verified_rows": 0,
+    "pool_rows": 1870,
+    "human_completed_count": 0,
+    "status": "NOT_EVALUABLE",
+    "reason": "Found 0 human-verified annotations in production test partitions. All records remain in unreviewed / provisional heuristic state."
+  },
+  "benchmark_fixture_status": {
+    "status": "EVALUATED_ON_CONTROLLED_VERIFIED_SLICE",
+    "sample_count": 7,
+    "model_checkpoint": "models/rhetorical_roles_inlegalbert/best_tuned_checkpoint",
+    "device": "mps"
+  },
+  "sequence_metrics": {
+    "accuracy": 0.5714,
+    "macro_f1": 0.4857,
+    "weighted_f1": 0.4857,
+    "total_samples": 7,
+    "correct_predictions": 4
+  },
+  "per_class_performance": {
+    "FACTS": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1
+    },
+    "ISSUES": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1
+    },
+    "ARGUMENTS": {
+      "precision": 0.25,
+      "recall": 1.0,
+      "f1": 0.4,
+      "support": 1
+    },
+    "EVIDENCE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "REASONING": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1
+    },
+    "DECISION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    },
+    "PROCEDURAL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1
+    }
+  },
+  "confusion_matrix": {
+    "FACTS": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 1,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 0
+    },
+    "ISSUES": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 1,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 0
+    },
+    "ARGUMENTS": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 1,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 0
+    },
+    "EVIDENCE": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 1,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 0
+    },
+    "REASONING": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 1,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 0
+    },
+    "DECISION": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 1,
+      "PROCEDURAL": 0
+    },
+    "PROCEDURAL": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 1
+    }
+  },
+  "misclassifications": [
+    {
+      "example_id": "rr_test_02",
+      "gold_label": "FACTS",
+      "predicted_label": "ARGUMENTS",
+      "error_type": "CONFUSED_FACTS_AS_ARGUMENTS",
+      "text_snippet": "The prosecution case, in brief, is that on 12.04.2018, the deceased was traveling on his motorcycle when the accused persons intercepted him and assaulted him with iron rods."
+    },
+    {
+      "example_id": "rr_test_03",
+      "gold_label": "ISSUES",
+      "predicted_label": "ARGUMENTS",
+      "error_type": "CONFUSED_ISSUES_AS_ARGUMENTS",
+      "text_snippet": "The core question for determination before this Court is whether sanction under Section 19 of the Prevention of Corruption Act was an indispensable condition precedent for cognizance."
+    },
+    {
+      "example_id": "rr_test_06",
+      "gold_label": "REASONING",
+      "predicted_label": "ARGUMENTS",
+      "error_type": "CONFUSED_REASONING_AS_ARGUMENTS",
+      "text_snippet": "A statutory provision conferring discretionary power must be construed in light of Article 14 of the Constitution. An arbitrary exercise of power vitiates the administrative order."
+    }
+  ],
+  "baseline_comparison": {
+    "baseline_name": "PositionHeuristicRhetoricalBaseline",
+    "metrics": {
+      "accuracy": 0.8571,
+      "macro_f1": 0.8095,
+      "weighted_f1": 0.8095,
+      "total_samples": 7,
+      "correct_predictions": 6,
+      "per_class": {
+        "FACTS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "ISSUES": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "ARGUMENTS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "EVIDENCE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "REASONING": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 1
+        },
+        "DECISION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "PROCEDURAL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      },
+      "confusion_matrix": {
+        "FACTS": {
+          "FACTS": 1,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "ISSUES": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 1,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "ARGUMENTS": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 1,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "EVIDENCE": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 1,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "REASONING": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 1,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "DECISION": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 1,
+          "PROCEDURAL": 0
+        },
+        "PROCEDURAL": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 1
+        }
+      }
+    }
+  },
+  "profiling": {
+    "load_time_seconds": 0.148,
+    "inference_time_seconds": 0.9085,
+    "latency_ms_per_para": 129.78,
+    "peak_memory_mb": 669.86,
+    "confidence_distribution": {
+      "mean": 0.1531,
+      "std": 0.0056,
+      "min": 0.1474,
+      "max": 0.1655,
+      "median": 0.1521,
+      "count": 7
+    }
+  }
+}

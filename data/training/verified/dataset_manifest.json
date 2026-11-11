@@ -1,0 +1,43 @@
+{
+  "status": "VERIFIED_DATASET_PIPELINE_READY",
+  "human_verified_counts": {
+    "legal_ner": {
+      "train": 0,
+      "val": 0,
+      "test": 0,
+      "total": 0
+    },
+    "rhetorical_roles": {
+      "train": 0,
+      "val": 0,
+      "test": 0,
+      "total": 0
+    }
+  },
+  "blockers": [
+    "ZERO_HUMAN_ANNOTATIONS_COMPLETED: 0 human-verified annotations exist in the pool.",
+    "All provisional heuristic suggestions were strictly excluded from ground truth.",
+    "Human reviewers must complete review queues staged in data/annotation/label_studio/."
+  ],
+  "class_imbalance_weights": {
+    "legal_ner": {
+      "CASE_CITATION": 1.0,
+      "COURT": 1.0,
+      "DATE": 1.0,
+      "LOCATION": 1.0,
+      "ORGANIZATION": 1.0,
+      "PERSON": 1.0,
+      "SECTION": 1.0,
+      "STATUTE": 1.0
+    },
+    "rhetorical_roles": {
+      "FACTS": 1.0,
+      "ISSUES": 1.0,
+      "ARGUMENTS": 1.0,
+      "EVIDENCE": 1.0,
+      "REASONING": 1.0,
+      "DECISION": 1.0,
+      "PROCEDURAL": 1.0
+    }
+  }
+}

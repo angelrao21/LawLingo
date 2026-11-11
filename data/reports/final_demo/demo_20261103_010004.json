@@ -1,0 +1,185 @@
+{
+  "demo_timestamp": "20261103_010004",
+  "query": "right to privacy under Article 21",
+  "stage_results": {
+    "dataset_verification": "PASS",
+    "model_checkpoint_loading": "PASS",
+    "legalner_inference": "PASS",
+    "rhetorical_inference": "PASS",
+    "model_evaluation": "NOT EVALUABLE (Production) / VERIFIED (Controlled)",
+    "retrieval_evaluation": "PASS",
+    "legal_intelligence": "PASS",
+    "live_hybrid_search": "PASS",
+    "actual_judgment_retrieval": "PASS",
+    "explainable_search": "PASS"
+  },
+  "retrieved_judgments": [
+    {
+      "rank": 1,
+      "document_key": "2025_INSC_1304",
+      "case_name": "R. RAJENDRAN versus KAMAR NISHA AND OTHERS",
+      "judgment_year": 2025,
+      "rrf_score": 0.032258,
+      "bm25_rank": 2,
+      "semantic_rank": 2,
+      "citation": "[2025] 12 S.C.R. 123",
+      "source_verified": true
+    },
+    {
+      "rank": 2,
+      "document_key": "2025_INSC_829",
+      "case_name": "VIBHOR GARG versus NEHA",
+      "judgment_year": 2025,
+      "rrf_score": 0.032018,
+      "bm25_rank": 1,
+      "semantic_rank": 4,
+      "citation": "[2025] 7 S.C.R. 611",
+      "source_verified": true
+    },
+    {
+      "rank": 3,
+      "document_key": "2023_INSC_4",
+      "case_name": "KAUSHAL KISHOR versus STATE OF UTTAR PRADESH & ORS.",
+      "judgment_year": 2023,
+      "rrf_score": 0.031746,
+      "bm25_rank": 3,
+      "semantic_rank": 3,
+      "citation": "[2023] 8 S.C.R. 581",
+      "source_verified": true
+    },
+    {
+      "rank": 4,
+      "document_key": "2024_INSC_113",
+      "case_name": "ASSOCIATION FOR DEMOCRATIC REFORMS & ANR. versus UNION OF INDIA & ORS.",
+      "judgment_year": 2024,
+      "rrf_score": 0.030769,
+      "bm25_rank": 5,
+      "semantic_rank": 5,
+      "citation": "[2024] 2 S.C.R. 420",
+      "source_verified": true
+    },
+    {
+      "rank": 5,
+      "document_key": "2025_INSC_1209",
+      "case_name": "VIJAYA KUMARI S & ANOTHER versus UNION OF INDIA",
+      "judgment_year": 2025,
+      "rrf_score": 0.029514,
+      "bm25_rank": 4,
+      "semantic_rank": 12,
+      "citation": "[2025] 11 S.C.R. 136",
+      "source_verified": true
+    }
+  ],
+  "stage_logs": {
+    "stage1": {
+      "status": "PASS"
+    },
+    "stage2_ner": {
+      "checkpoint": "models/legal_ner_inlegalbert/best_tuned_checkpoint",
+      "entities": [
+        {
+          "label": "PERSON",
+          "text": "India"
+        },
+        {
+          "label": "ORGANIZATION",
+          "text": "ya"
+        },
+        {
+          "label": "SECTION",
+          "text": "438"
+        },
+        {
+          "label": "STATUTE",
+          "text": "Code"
+        },
+        {
+          "label": "PERSON",
+          "text": "Criminal"
+        },
+        {
+          "label": "PERSON",
+          "text": "1973"
+        },
+        {
+          "label": "STATUTE",
+          "text": "ci"
+        },
+        {
+          "label": "PERSON",
+          "text": "Justice"
+        },
+        {
+          "label": "PERSON",
+          "text": "Y"
+        },
+        {
+          "label": "PERSON",
+          "text": "Justice Ab"
+        },
+        {
+          "label": "ORGANIZATION",
+          "text": "hay"
+        },
+        {
+          "label": "STATUTE",
+          "text": "Ok"
+        },
+        {
+          "label": "ORGANIZATION",
+          "text": "a"
+        },
+        {
+          "label": "PERSON",
+          "text": "16"
+        },
+        {
+          "label": "DATE",
+          "text": "October 202"
+        },
+        {
+          "label": "PERSON",
+          "text": "3"
+        },
+        {
+          "label": "SECTION",
+          "text": "Article 21"
+        },
+        {
+          "label": "PERSON",
+          "text": "India"
+        },
+        {
+          "label": "LOCATION",
+          "text": "liberty"
+        }
+      ],
+      "latency_ms": 547.1
+    },
+    "stage2_rr": {
+      "samples_classified": 4
+    },
+    "stage3": {
+      "status": "NOT EVALUABLE (Production) / VERIFIED (Controlled)"
+    },
+    "stage4": {
+      "status": "PASS",
+      "hybrid_ndcg10": 0.9755
+    },
+    "stage5": {
+      "status": "PASS",
+      "citations_extracted": 3
+    },
+    "stage6": {
+      "status": "PASS",
+      "retrieved": 5,
+      "ret_ms": 2543
+    },
+    "stage7": {
+      "status": "PASS",
+      "results_explained": 3,
+      "total_ms": 18223,
+      "inter_case_edges": 1
+    }
+  }
+}

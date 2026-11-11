@@ -1,0 +1,2897 @@
+{
+  "benchmark_metadata": {
+    "timestamp": "2026-11-02T19:09:45Z",
+    "evaluation_engine": "LawLingo Production IR Evaluator (Phase 2)",
+    "corpus_size_chunks": 70711,
+    "corpus_size_judgments": 2488,
+    "queries_count": 5,
+    "ground_truth_total_pairs": 35,
+    "ground_truth_split_breakdown": {
+      "train": 21,
+      "val": 8,
+      "test": 6
+    },
+    "rrf_parameters": {
+      "k": 60,
+      "w_bm25": 1.0,
+      "w_semantic": 1.0,
+      "candidate_depth": 50
+    }
+  },
+  "summary_metrics": {
+    "BM25": {
+      "mean_strict": {
+        "precision_at_5": 0.4,
+        "precision_at_10": 0.38,
+        "recall_at_5": 0.4,
+        "recall_at_10": 0.76,
+        "mrr_at_10": 0.75
+      },
+      "mean_lenient": {
+        "precision_at_5": 0.48,
+        "precision_at_10": 0.42,
+        "recall_at_5": 0.4,
+        "recall_at_10": 0.7,
+        "mrr_at_10": 0.75
+      },
+      "mean_ndcg_at_5": 0.4715,
+      "mean_ndcg_at_10": 0.6403,
+      "latency": {
+        "mean_ms": 781.81,
+        "median_ms": 832.22,
+        "std_ms": 136.81,
+        "min_ms": 485.71,
+        "max_ms": 936.74,
+        "p95_ms": 908.84,
+        "per_query_mean_ms": {
+          "Q001": 828.1,
+          "Q002": 887.78,
+          "Q003": 847.03,
+          "Q004": 824.53,
+          "Q005": 521.6
+        }
+      }
+    },
+    "Semantic": {
+      "mean_strict": {
+        "precision_at_5": 0.4,
+        "precision_at_10": 0.38,
+        "recall_at_5": 0.4,
+        "recall_at_10": 0.76,
+        "mrr_at_10": 0.59
+      },
+      "mean_lenient": {
+        "precision_at_5": 0.52,
+        "precision_at_10": 0.46,
+        "recall_at_5": 0.4333,
+        "recall_at_10": 0.7666,
+        "mrr_at_10": 0.8
+      },
+      "mean_ndcg_at_5": 0.4511,
+      "mean_ndcg_at_10": 0.6308,
+      "latency": {
+        "mean_ms": 733.62,
+        "median_ms": 724.03,
+        "std_ms": 24.36,
+        "min_ms": 708.19,
+        "max_ms": 797.69,
+        "p95_ms": 792.33,
+        "per_query_mean_ms": {
+          "Q001": 753.58,
+          "Q002": 723.99,
+          "Q003": 726.79,
+          "Q004": 728.52,
+          "Q005": 735.21
+        }
+      }
+    },
+    "Hybrid_RRF": {
+      "mean_strict": {
+        "precision_at_5": 0.88,
+        "precision_at_10": 0.5,
+        "recall_at_5": 0.88,
+        "recall_at_10": 1.0,
+        "mrr_at_10": 1.0
+      },
+      "mean_lenient": {
+        "precision_at_5": 1.0,
+        "precision_at_10": 0.6,
+        "recall_at_5": 0.8333,
+        "recall_at_10": 1.0,
+        "mrr_at_10": 1.0
+      },
+      "mean_ndcg_at_5": 0.9262,
+      "mean_ndcg_at_10": 0.9755,
+      "latency": {
+        "mean_ms": 1496.74,
+        "median_ms": 1539.7,
+        "std_ms": 131.3,
+        "min_ms": 1209.69,
+        "max_ms": 1666.54,
+        "p95_ms": 1627.89,
+        "per_query_mean_ms": {
+          "Q001": 1532.09,
+          "Q002": 1601.83,
+          "Q003": 1553.08,
+          "Q004": 1550.59,
+          "Q005": 1246.1
+        }
+      }
+    }
+  },
+  "per_query_results": {
+    "BM25": {
+      "Q001": {
+        "strict": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.6,
+          "recall_at_10": 0.8,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 3,
+          "hits_at_10": 4,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.6667,
+          "recall_at_10": 0.8333,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 4,
+          "hits_at_10": 5,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.7557,
+        "ndcg_at_10": 0.8293,
+        "gt_item_ranks": {
+          "2023_INSC_1008": {
+            "relevance_grade": 2,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_1114": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_669": {
+            "relevance_grade": 2,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_625": {
+            "relevance_grade": 2,
+            "rank": 8,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_612": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2025_INSC_477": {
+            "relevance_grade": 1,
+            "rank": 3,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_433": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2025_INSC_1114",
+          "2023_INSC_1008",
+          "2025_INSC_477",
+          "2024_INSC_669",
+          "2025_INSC_1067",
+          "2024_INSC_588",
+          "2025_INSC_320",
+          "2024_INSC_625",
+          "2023_INSC_596",
+          "2025_INSC_979"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2025_INSC_1114",
+            "case_title": null,
+            "score": 32.7991,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2023_INSC_1008",
+            "case_title": null,
+            "score": 32.7873,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_key": "2025_INSC_477",
+            "case_title": null,
+            "score": 28.1176,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 4,
+            "document_key": "2024_INSC_669",
+            "case_title": null,
+            "score": 27.1159,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_key": "2025_INSC_1067",
+            "case_title": null,
+            "score": 26.6074,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_key": "2024_INSC_588",
+            "case_title": null,
+            "score": 26.5323,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 7,
+            "document_key": "2025_INSC_320",
+            "case_title": null,
+            "score": 25.6271,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2024_INSC_625",
+            "case_title": null,
+            "score": 25.3933,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_key": "2023_INSC_596",
+            "case_title": null,
+            "score": 25.351,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2025_INSC_979",
+            "case_title": null,
+            "score": 24.3825,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q002": {
+        "strict": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.4,
+          "recall_at_10": 0.8,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 2,
+          "hits_at_10": 4,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 0.6,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.5,
+          "recall_at_10": 0.8333,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 3,
+          "hits_at_10": 5,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.6018,
+        "ndcg_at_10": 0.7928,
+        "gt_item_ranks": {
+          "2023_INSC_4": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_280": {
+            "relevance_grade": 2,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_920": {
+            "relevance_grade": 2,
+            "rank": 9,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_1304": {
+            "relevance_grade": 2,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_324": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2025_INSC_781": {
+            "relevance_grade": 1,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_953": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2023_INSC_4",
+          "2025_INSC_1304",
+          "2023_INSC_1008",
+          "2025_INSC_781",
+          "2024_INSC_239",
+          "2024_INSC_280",
+          "2025_INSC_829",
+          "2025_INSC_115",
+          "2023_INSC_920",
+          "2024_INSC_534"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2023_INSC_4",
+            "case_title": null,
+            "score": 48.9552,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2025_INSC_1304",
+            "case_title": null,
+            "score": 45.765,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_key": "2023_INSC_1008",
+            "case_title": null,
+            "score": 45.335,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 4,
+            "document_key": "2025_INSC_781",
+            "case_title": null,
+            "score": 45.0306,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 5,
+            "document_key": "2024_INSC_239",
+            "case_title": null,
+            "score": 44.7725,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_key": "2024_INSC_280",
+            "case_title": null,
+            "score": 44.2509,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_key": "2025_INSC_829",
+            "case_title": null,
+            "score": 43.9007,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2025_INSC_115",
+            "case_title": null,
+            "score": 43.1287,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2023_INSC_920",
+            "case_title": null,
+            "score": 42.8248,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_key": "2024_INSC_534",
+            "case_title": null,
+            "score": 41.9862,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q003": {
+        "strict": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.4,
+          "recall_at_10": 0.8,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 2,
+          "hits_at_10": 4,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.3333,
+          "recall_at_10": 0.6667,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 2,
+          "hits_at_10": 4,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.5087,
+        "ndcg_at_10": 0.69,
+        "gt_item_ranks": {
+          "2024_INSC_953": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_933": {
+            "relevance_grade": 2,
+            "rank": 9,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_1019": {
+            "relevance_grade": 2,
+            "rank": 3,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_369": {
+            "relevance_grade": 2,
+            "rank": 8,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_960": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2023_INSC_433": {
+            "relevance_grade": 1,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2023_INSC_1008": {
+            "relevance_grade": 0,
+            "rank": 10,
+            "retrieved_in_top10": true
+          }
+        },
+        "retrieved_keys_top10": [
+          "2024_INSC_953",
+          "2024_INSC_1014",
+          "2024_INSC_1019",
+          "2025_INSC_671",
+          "2025_INSC_505",
+          "2025_INSC_562",
+          "2024_INSC_665",
+          "2024_INSC_369",
+          "2023_INSC_933",
+          "2023_INSC_1008"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2024_INSC_953",
+            "case_title": null,
+            "score": 47.3583,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2024_INSC_1014",
+            "case_title": null,
+            "score": 45.5389,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 3,
+            "document_key": "2024_INSC_1019",
+            "case_title": null,
+            "score": 44.2646,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_key": "2025_INSC_671",
+            "case_title": null,
+            "score": 43.5751,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 5,
+            "document_key": "2025_INSC_505",
+            "case_title": null,
+            "score": 43.5237,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_key": "2025_INSC_562",
+            "case_title": null,
+            "score": 43.2788,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 7,
+            "document_key": "2024_INSC_665",
+            "case_title": null,
+            "score": 38.0229,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2024_INSC_369",
+            "case_title": null,
+            "score": 37.3469,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_key": "2023_INSC_933",
+            "case_title": null,
+            "score": 34.8665,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_key": "2023_INSC_1008",
+            "case_title": null,
+            "score": 34.6094,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q004": {
+        "strict": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.3,
+          "recall_at_5": 0.4,
+          "recall_at_10": 0.6,
+          "mrr_at_10": 0.25,
+          "hits_at_5": 2,
+          "hits_at_10": 3,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.3,
+          "recall_at_5": 0.3333,
+          "recall_at_10": 0.5,
+          "mrr_at_10": 0.25,
+          "hits_at_5": 2,
+          "hits_at_10": 3,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.2773,
+        "ndcg_at_10": 0.3827,
+        "gt_item_ranks": {
+          "2023_INSC_338": {
+            "relevance_grade": 2,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_750": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2025_INSC_182": {
+            "relevance_grade": 2,
+            "rank": 5,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_846": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2025_INSC_787": {
+            "relevance_grade": 2,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_1039": {
+            "relevance_grade": 1,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2023_INSC_920": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2025_INSC_840",
+          "2025_INSC_1153",
+          "2024_INSC_869",
+          "2025_INSC_787",
+          "2025_INSC_182",
+          "2023_INSC_338",
+          "2025_INSC_1287",
+          "2025_INSC_402",
+          "2025_INSC_819",
+          "2024_INSC_369"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2025_INSC_840",
+            "case_title": null,
+            "score": 20.2397,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 2,
+            "document_key": "2025_INSC_1153",
+            "case_title": null,
+            "score": 20.1865,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 3,
+            "document_key": "2024_INSC_869",
+            "case_title": null,
+            "score": 19.9317,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 4,
+            "document_key": "2025_INSC_787",
+            "case_title": null,
+            "score": 19.8923,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_key": "2025_INSC_182",
+            "case_title": null,
+            "score": 19.8614,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_key": "2023_INSC_338",
+            "case_title": null,
+            "score": 19.8262,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_key": "2025_INSC_1287",
+            "case_title": null,
+            "score": 19.7677,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2025_INSC_402",
+            "case_title": null,
+            "score": 19.6608,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2025_INSC_819",
+            "case_title": null,
+            "score": 19.5184,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2024_INSC_369",
+            "case_title": null,
+            "score": 19.5142,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q005": {
+        "strict": {
+          "precision_at_5": 0.2,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.2,
+          "recall_at_10": 0.8,
+          "mrr_at_10": 0.5,
+          "hits_at_5": 1,
+          "hits_at_10": 4,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 0.2,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.1667,
+          "recall_at_10": 0.6667,
+          "mrr_at_10": 0.5,
+          "hits_at_5": 1,
+          "hits_at_10": 4,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.214,
+        "ndcg_at_10": 0.5068,
+        "gt_item_ranks": {
+          "2025_INSC_768": {
+            "relevance_grade": 2,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_100": {
+            "relevance_grade": 2,
+            "rank": 9,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_687": {
+            "relevance_grade": 2,
+            "rank": 7,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_311": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2024_INSC_438": {
+            "relevance_grade": 2,
+            "rank": 10,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_1114": {
+            "relevance_grade": 1,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2024_INSC_280": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2025_INSC_320",
+          "2025_INSC_768",
+          "2023_INSC_45",
+          "2024_INSC_114",
+          "2023_INSC_596",
+          "2025_INSC_979",
+          "2024_INSC_687",
+          "2025_INSC_725",
+          "2025_INSC_100",
+          "2024_INSC_438"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2025_INSC_320",
+            "case_title": null,
+            "score": 25.1863,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 2,
+            "document_key": "2025_INSC_768",
+            "case_title": null,
+            "score": 20.0182,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_key": "2023_INSC_45",
+            "case_title": null,
+            "score": 18.8817,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 4,
+            "document_key": "2024_INSC_114",
+            "case_title": null,
+            "score": 17.8806,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 5,
+            "document_key": "2023_INSC_596",
+            "case_title": null,
+            "score": 17.1655,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_key": "2025_INSC_979",
+            "case_title": null,
+            "score": 16.6613,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 7,
+            "document_key": "2024_INSC_687",
+            "case_title": null,
+            "score": 16.2573,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_key": "2025_INSC_725",
+            "case_title": null,
+            "score": 15.8032,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2025_INSC_100",
+            "case_title": null,
+            "score": 15.1713,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 10,
+            "document_key": "2024_INSC_438",
+            "case_title": null,
+            "score": 15.0568,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          }
+        ]
+      }
+    },
+    "Semantic": {
+      "Q001": {
+        "strict": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.4,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 2,
+          "hits_at_10": 5,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.3333,
+          "recall_at_10": 0.8333,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 2,
+          "hits_at_10": 5,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.5531,
+        "ndcg_at_10": 0.8594,
+        "gt_item_ranks": {
+          "2023_INSC_1008": {
+            "relevance_grade": 2,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_1114": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_669": {
+            "relevance_grade": 2,
+            "rank": 7,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_625": {
+            "relevance_grade": 2,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_612": {
+            "relevance_grade": 2,
+            "rank": 8,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_477": {
+            "relevance_grade": 1,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2023_INSC_433": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2025_INSC_1114",
+          "2023_INSC_1008",
+          "2023_INSC_44",
+          "2024_INSC_1032",
+          "2023_INSC_345",
+          "2024_INSC_625",
+          "2024_INSC_669",
+          "2023_INSC_612",
+          "2023_INSC_723",
+          "2023_INSC_311"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2025_INSC_1114",
+            "case_title": null,
+            "score": 0.7653,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2023_INSC_1008",
+            "case_title": null,
+            "score": 0.746,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_key": "2023_INSC_44",
+            "case_title": null,
+            "score": 0.7444,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 4,
+            "document_key": "2024_INSC_1032",
+            "case_title": null,
+            "score": 0.7293,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 5,
+            "document_key": "2023_INSC_345",
+            "case_title": null,
+            "score": 0.726,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_key": "2024_INSC_625",
+            "case_title": null,
+            "score": 0.7244,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_key": "2024_INSC_669",
+            "case_title": null,
+            "score": 0.719,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_key": "2023_INSC_612",
+            "case_title": null,
+            "score": 0.7186,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_key": "2023_INSC_723",
+            "case_title": null,
+            "score": 0.7161,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2023_INSC_311",
+            "case_title": null,
+            "score": 0.7116,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q002": {
+        "strict": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.8,
+          "recall_at_10": 0.8,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 4,
+          "hits_at_10": 4,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 1.0,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.8333,
+          "recall_at_10": 0.8333,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 5,
+          "hits_at_10": 5,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.8573,
+        "ndcg_at_10": 0.8242,
+        "gt_item_ranks": {
+          "2023_INSC_4": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_280": {
+            "relevance_grade": 2,
+            "rank": 3,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_920": {
+            "relevance_grade": 2,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_1304": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2023_INSC_324": {
+            "relevance_grade": 2,
+            "rank": 5,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_781": {
+            "relevance_grade": 1,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_953": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2023_INSC_4",
+          "2025_INSC_781",
+          "2024_INSC_280",
+          "2023_INSC_920",
+          "2023_INSC_324",
+          "2023_INSC_723",
+          "2025_INSC_1209",
+          "2023_INSC_564",
+          "2024_INSC_414",
+          "2025_INSC_1063"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2023_INSC_4",
+            "case_title": null,
+            "score": 0.7827,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2025_INSC_781",
+            "case_title": null,
+            "score": 0.6675,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 3,
+            "document_key": "2024_INSC_280",
+            "case_title": null,
+            "score": 0.6452,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_key": "2023_INSC_920",
+            "case_title": null,
+            "score": 0.6403,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_key": "2023_INSC_324",
+            "case_title": null,
+            "score": 0.6353,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_key": "2023_INSC_723",
+            "case_title": null,
+            "score": 0.6079,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 7,
+            "document_key": "2025_INSC_1209",
+            "case_title": null,
+            "score": 0.6045,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2023_INSC_564",
+            "case_title": null,
+            "score": 0.5988,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2024_INSC_414",
+            "case_title": null,
+            "score": 0.5888,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2025_INSC_1063",
+            "case_title": null,
+            "score": 0.5752,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q003": {
+        "strict": {
+          "precision_at_5": 0.2,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.2,
+          "recall_at_10": 0.8,
+          "mrr_at_10": 0.2,
+          "hits_at_5": 1,
+          "hits_at_10": 4,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.3333,
+          "recall_at_10": 0.8333,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 2,
+          "hits_at_10": 5,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.2443,
+        "ndcg_at_10": 0.548,
+        "gt_item_ranks": {
+          "2024_INSC_953": {
+            "relevance_grade": 2,
+            "rank": 10,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_933": {
+            "relevance_grade": 2,
+            "rank": 5,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_1019": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2024_INSC_369": {
+            "relevance_grade": 2,
+            "rank": 8,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_960": {
+            "relevance_grade": 2,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_433": {
+            "relevance_grade": 1,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_1008": {
+            "relevance_grade": 0,
+            "rank": 9,
+            "retrieved_in_top10": true
+          }
+        },
+        "retrieved_keys_top10": [
+          "2023_INSC_433",
+          "2023_INSC_814",
+          "2025_INSC_1051",
+          "2025_INSC_133",
+          "2023_INSC_933",
+          "2024_INSC_960",
+          "2023_INSC_896",
+          "2024_INSC_369",
+          "2023_INSC_1008",
+          "2024_INSC_953"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2023_INSC_433",
+            "case_title": null,
+            "score": 0.712,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 2,
+            "document_key": "2023_INSC_814",
+            "case_title": null,
+            "score": 0.7059,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 3,
+            "document_key": "2025_INSC_1051",
+            "case_title": null,
+            "score": 0.6913,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 4,
+            "document_key": "2025_INSC_133",
+            "case_title": null,
+            "score": 0.6868,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 5,
+            "document_key": "2023_INSC_933",
+            "case_title": null,
+            "score": 0.674,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_key": "2024_INSC_960",
+            "case_title": null,
+            "score": 0.6682,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_key": "2023_INSC_896",
+            "case_title": null,
+            "score": 0.6648,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2024_INSC_369",
+            "case_title": null,
+            "score": 0.6467,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_key": "2023_INSC_1008",
+            "case_title": null,
+            "score": 0.6312,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2024_INSC_953",
+            "case_title": null,
+            "score": 0.6296,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          }
+        ]
+      },
+      "Q004": {
+        "strict": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.4,
+          "recall_at_5": 0.4,
+          "recall_at_10": 0.8,
+          "mrr_at_10": 0.5,
+          "hits_at_5": 2,
+          "hits_at_10": 4,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.3333,
+          "recall_at_10": 0.8333,
+          "mrr_at_10": 0.5,
+          "hits_at_5": 2,
+          "hits_at_10": 5,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.3836,
+        "ndcg_at_10": 0.6045,
+        "gt_item_ranks": {
+          "2023_INSC_338": {
+            "relevance_grade": 2,
+            "rank": 8,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_750": {
+            "relevance_grade": 2,
+            "rank": 3,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_182": {
+            "relevance_grade": 2,
+            "rank": 10,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_846": {
+            "relevance_grade": 2,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_787": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2024_INSC_1039": {
+            "relevance_grade": 1,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_920": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2025_INSC_917",
+          "2024_INSC_846",
+          "2024_INSC_750",
+          "2023_INSC_894",
+          "2025_INSC_778",
+          "2024_INSC_1039",
+          "2025_INSC_767",
+          "2023_INSC_338",
+          "2023_INSC_190",
+          "2025_INSC_182"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2025_INSC_917",
+            "case_title": null,
+            "score": 0.7623,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 2,
+            "document_key": "2024_INSC_846",
+            "case_title": null,
+            "score": 0.7365,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_key": "2024_INSC_750",
+            "case_title": null,
+            "score": 0.7214,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_key": "2023_INSC_894",
+            "case_title": null,
+            "score": 0.7147,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 5,
+            "document_key": "2025_INSC_778",
+            "case_title": null,
+            "score": 0.7143,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_key": "2024_INSC_1039",
+            "case_title": null,
+            "score": 0.7026,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 7,
+            "document_key": "2025_INSC_767",
+            "case_title": null,
+            "score": 0.7025,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2023_INSC_338",
+            "case_title": null,
+            "score": 0.7023,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 9,
+            "document_key": "2023_INSC_190",
+            "case_title": null,
+            "score": 0.6994,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2025_INSC_182",
+            "case_title": null,
+            "score": 0.6985,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          }
+        ]
+      },
+      "Q005": {
+        "strict": {
+          "precision_at_5": 0.2,
+          "precision_at_10": 0.2,
+          "recall_at_5": 0.2,
+          "recall_at_10": 0.4,
+          "mrr_at_10": 0.25,
+          "hits_at_5": 1,
+          "hits_at_10": 2,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 0.4,
+          "precision_at_10": 0.3,
+          "recall_at_5": 0.3333,
+          "recall_at_10": 0.5,
+          "mrr_at_10": 0.5,
+          "hits_at_5": 2,
+          "hits_at_10": 3,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.2174,
+        "ndcg_at_10": 0.3177,
+        "gt_item_ranks": {
+          "2025_INSC_768": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2025_INSC_100": {
+            "relevance_grade": 2,
+            "rank": 7,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_687": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2023_INSC_311": {
+            "relevance_grade": 2,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_438": {
+            "relevance_grade": 2,
+            "rank": null,
+            "retrieved_in_top10": false
+          },
+          "2025_INSC_1114": {
+            "relevance_grade": 1,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_280": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2023_INSC_660",
+          "2025_INSC_1114",
+          "2025_INSC_190",
+          "2023_INSC_311",
+          "2024_INSC_637",
+          "2024_INSC_739",
+          "2025_INSC_100",
+          "2024_INSC_323",
+          "2024_INSC_1032",
+          "2023_INSC_723"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2023_INSC_660",
+            "case_title": null,
+            "score": 0.7001,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 2,
+            "document_key": "2025_INSC_1114",
+            "case_title": null,
+            "score": 0.696,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 3,
+            "document_key": "2025_INSC_190",
+            "case_title": null,
+            "score": 0.695,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 4,
+            "document_key": "2023_INSC_311",
+            "case_title": null,
+            "score": 0.6886,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_key": "2024_INSC_637",
+            "case_title": null,
+            "score": 0.6874,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 6,
+            "document_key": "2024_INSC_739",
+            "case_title": null,
+            "score": 0.6844,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 7,
+            "document_key": "2025_INSC_100",
+            "case_title": null,
+            "score": 0.6816,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 8,
+            "document_key": "2024_INSC_323",
+            "case_title": null,
+            "score": 0.681,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2024_INSC_1032",
+            "case_title": null,
+            "score": 0.6749,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2023_INSC_723",
+            "case_title": null,
+            "score": 0.6721,
+            "bm25_rank": null,
+            "semantic_rank": null,
+            "relevance_grade": 0
+          }
+        ]
+      }
+    },
+    "Hybrid_RRF": {
+      "Q001": {
+        "strict": {
+          "precision_at_5": 1.0,
+          "precision_at_10": 0.5,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 5,
+          "hits_at_10": 5,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 1.0,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.8333,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 5,
+          "hits_at_10": 6,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 1.0,
+        "ndcg_at_10": 1.0,
+        "gt_item_ranks": {
+          "2023_INSC_1008": {
+            "relevance_grade": 2,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_1114": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_669": {
+            "relevance_grade": 2,
+            "rank": 3,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_625": {
+            "relevance_grade": 2,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_612": {
+            "relevance_grade": 2,
+            "rank": 5,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_477": {
+            "relevance_grade": 1,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_433": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2025_INSC_1114",
+          "2023_INSC_1008",
+          "2024_INSC_669",
+          "2024_INSC_625",
+          "2023_INSC_612",
+          "2025_INSC_477",
+          "2025_INSC_979",
+          "2023_INSC_596",
+          "2023_INSC_723",
+          "2023_INSC_660"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2025_INSC_1114",
+            "case_title": null,
+            "score": 0.032787,
+            "bm25_rank": 1,
+            "semantic_rank": 1,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2023_INSC_1008",
+            "case_title": null,
+            "score": 0.032258,
+            "bm25_rank": 2,
+            "semantic_rank": 2,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_key": "2024_INSC_669",
+            "case_title": null,
+            "score": 0.03055,
+            "bm25_rank": 4,
+            "semantic_rank": 7,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_key": "2024_INSC_625",
+            "case_title": null,
+            "score": 0.029857,
+            "bm25_rank": 8,
+            "semantic_rank": 6,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_key": "2023_INSC_612",
+            "case_title": null,
+            "score": 0.02879,
+            "bm25_rank": 11,
+            "semantic_rank": 8,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_key": "2025_INSC_477",
+            "case_title": null,
+            "score": 0.028373,
+            "bm25_rank": 3,
+            "semantic_rank": 20,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 7,
+            "document_key": "2025_INSC_979",
+            "case_title": null,
+            "score": 0.028175,
+            "bm25_rank": 10,
+            "semantic_rank": 12,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2023_INSC_596",
+            "case_title": null,
+            "score": 0.02748,
+            "bm25_rank": 9,
+            "semantic_rank": 17,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2023_INSC_723",
+            "case_title": null,
+            "score": 0.02748,
+            "bm25_rank": 17,
+            "semantic_rank": 9,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2023_INSC_660",
+            "case_title": null,
+            "score": 0.027222,
+            "bm25_rank": 12,
+            "semantic_rank": 15,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q002": {
+        "strict": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.8,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 4,
+          "hits_at_10": 5,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 1.0,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.8333,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 5,
+          "hits_at_10": 6,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.8573,
+        "ndcg_at_10": 0.9403,
+        "gt_item_ranks": {
+          "2023_INSC_4": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_280": {
+            "relevance_grade": 2,
+            "rank": 3,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_920": {
+            "relevance_grade": 2,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_1304": {
+            "relevance_grade": 2,
+            "rank": 5,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_324": {
+            "relevance_grade": 2,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_781": {
+            "relevance_grade": 1,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_953": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2023_INSC_4",
+          "2025_INSC_781",
+          "2024_INSC_280",
+          "2023_INSC_920",
+          "2025_INSC_1304",
+          "2023_INSC_324",
+          "2024_INSC_414",
+          "2023_INSC_1008",
+          "2025_INSC_115",
+          "2025_INSC_383"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2023_INSC_4",
+            "case_title": null,
+            "score": 0.032787,
+            "bm25_rank": 1,
+            "semantic_rank": 1,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2025_INSC_781",
+            "case_title": null,
+            "score": 0.031754,
+            "bm25_rank": 4,
+            "semantic_rank": 2,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 3,
+            "document_key": "2024_INSC_280",
+            "case_title": null,
+            "score": 0.031025,
+            "bm25_rank": 6,
+            "semantic_rank": 3,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_key": "2023_INSC_920",
+            "case_title": null,
+            "score": 0.030118,
+            "bm25_rank": 9,
+            "semantic_rank": 4,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_key": "2025_INSC_1304",
+            "case_title": null,
+            "score": 0.029462,
+            "bm25_rank": 2,
+            "semantic_rank": 15,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_key": "2023_INSC_324",
+            "case_title": null,
+            "score": 0.029083,
+            "bm25_rank": 13,
+            "semantic_rank": 5,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_key": "2024_INSC_414",
+            "case_title": null,
+            "score": 0.027651,
+            "bm25_rank": 16,
+            "semantic_rank": 9,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2023_INSC_1008",
+            "case_title": null,
+            "score": 0.027501,
+            "bm25_rank": 3,
+            "semantic_rank": 26,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2025_INSC_115",
+            "case_title": null,
+            "score": 0.0262,
+            "bm25_rank": 8,
+            "semantic_rank": 27,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2025_INSC_383",
+            "case_title": null,
+            "score": 0.026014,
+            "bm25_rank": 20,
+            "semantic_rank": 14,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q003": {
+        "strict": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.8,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 4,
+          "hits_at_10": 5,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 1.0,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.8333,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 5,
+          "hits_at_10": 6,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.8869,
+        "ndcg_at_10": 0.9687,
+        "gt_item_ranks": {
+          "2024_INSC_953": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_933": {
+            "relevance_grade": 2,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_1019": {
+            "relevance_grade": 2,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_369": {
+            "relevance_grade": 2,
+            "rank": 5,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_960": {
+            "relevance_grade": 2,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_433": {
+            "relevance_grade": 1,
+            "rank": 3,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_1008": {
+            "relevance_grade": 0,
+            "rank": 7,
+            "retrieved_in_top10": true
+          }
+        },
+        "retrieved_keys_top10": [
+          "2024_INSC_953",
+          "2023_INSC_933",
+          "2023_INSC_433",
+          "2024_INSC_1019",
+          "2024_INSC_369",
+          "2024_INSC_960",
+          "2023_INSC_1008",
+          "2023_INSC_814",
+          "2025_INSC_671",
+          "2025_INSC_803"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2024_INSC_953",
+            "case_title": null,
+            "score": 0.030679,
+            "bm25_rank": 1,
+            "semantic_rank": 10,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2023_INSC_933",
+            "case_title": null,
+            "score": 0.029877,
+            "bm25_rank": 9,
+            "semantic_rank": 5,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_key": "2023_INSC_433",
+            "case_title": null,
+            "score": 0.029727,
+            "bm25_rank": 15,
+            "semantic_rank": 1,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 4,
+            "document_key": "2024_INSC_1019",
+            "case_title": null,
+            "score": 0.029572,
+            "bm25_rank": 3,
+            "semantic_rank": 13,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_key": "2024_INSC_369",
+            "case_title": null,
+            "score": 0.029412,
+            "bm25_rank": 8,
+            "semantic_rank": 8,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_key": "2024_INSC_960",
+            "case_title": null,
+            "score": 0.02885,
+            "bm25_rank": 13,
+            "semantic_rank": 6,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_key": "2023_INSC_1008",
+            "case_title": null,
+            "score": 0.028778,
+            "bm25_rank": 10,
+            "semantic_rank": 9,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2023_INSC_814",
+            "case_title": null,
+            "score": 0.028034,
+            "bm25_rank": 24,
+            "semantic_rank": 2,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2025_INSC_671",
+            "case_title": null,
+            "score": 0.027673,
+            "bm25_rank": 4,
+            "semantic_rank": 23,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2025_INSC_803",
+            "case_title": null,
+            "score": 0.027027,
+            "bm25_rank": 14,
+            "semantic_rank": 14,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q004": {
+        "strict": {
+          "precision_at_5": 1.0,
+          "precision_at_10": 0.5,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 5,
+          "hits_at_10": 5,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 1.0,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.8333,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 5,
+          "hits_at_10": 6,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 1.0,
+        "ndcg_at_10": 1.0,
+        "gt_item_ranks": {
+          "2023_INSC_338": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_750": {
+            "relevance_grade": 2,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_182": {
+            "relevance_grade": 2,
+            "rank": 3,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_846": {
+            "relevance_grade": 2,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_787": {
+            "relevance_grade": 2,
+            "rank": 5,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_1039": {
+            "relevance_grade": 1,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_920": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2023_INSC_338",
+          "2024_INSC_750",
+          "2025_INSC_182",
+          "2024_INSC_846",
+          "2025_INSC_787",
+          "2024_INSC_1039",
+          "2024_INSC_369",
+          "2025_INSC_767",
+          "2025_INSC_917",
+          "2024_INSC_278"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2023_INSC_338",
+            "case_title": null,
+            "score": 0.029857,
+            "bm25_rank": 6,
+            "semantic_rank": 8,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2024_INSC_750",
+            "case_title": null,
+            "score": 0.029762,
+            "bm25_rank": 12,
+            "semantic_rank": 3,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_key": "2025_INSC_182",
+            "case_title": null,
+            "score": 0.02967,
+            "bm25_rank": 5,
+            "semantic_rank": 10,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 4,
+            "document_key": "2024_INSC_846",
+            "case_title": null,
+            "score": 0.02895,
+            "bm25_rank": 18,
+            "semantic_rank": 2,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_key": "2025_INSC_787",
+            "case_title": null,
+            "score": 0.028283,
+            "bm25_rank": 4,
+            "semantic_rank": 19,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_key": "2024_INSC_1039",
+            "case_title": null,
+            "score": 0.028139,
+            "bm25_rank": 17,
+            "semantic_rank": 6,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 7,
+            "document_key": "2024_INSC_369",
+            "case_title": null,
+            "score": 0.027444,
+            "bm25_rank": 10,
+            "semantic_rank": 16,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2025_INSC_767",
+            "case_title": null,
+            "score": 0.027425,
+            "bm25_rank": 20,
+            "semantic_rank": 7,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2025_INSC_917",
+            "case_title": null,
+            "score": 0.027382,
+            "bm25_rank": 31,
+            "semantic_rank": 1,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2024_INSC_278",
+            "case_title": null,
+            "score": 0.026357,
+            "bm25_rank": 19,
+            "semantic_rank": 13,
+            "relevance_grade": 0
+          }
+        ]
+      },
+      "Q005": {
+        "strict": {
+          "precision_at_5": 0.8,
+          "precision_at_10": 0.5,
+          "recall_at_5": 0.8,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 4,
+          "hits_at_10": 5,
+          "total_relevant": 5
+        },
+        "lenient": {
+          "precision_at_5": 1.0,
+          "precision_at_10": 0.6,
+          "recall_at_5": 0.8333,
+          "recall_at_10": 1.0,
+          "mrr_at_10": 1.0,
+          "hits_at_5": 5,
+          "hits_at_10": 6,
+          "total_relevant": 6
+        },
+        "ndcg_at_5": 0.8869,
+        "ndcg_at_10": 0.9687,
+        "gt_item_ranks": {
+          "2025_INSC_768": {
+            "relevance_grade": 2,
+            "rank": 1,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_100": {
+            "relevance_grade": 2,
+            "rank": 2,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_687": {
+            "relevance_grade": 2,
+            "rank": 4,
+            "retrieved_in_top10": true
+          },
+          "2023_INSC_311": {
+            "relevance_grade": 2,
+            "rank": 5,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_438": {
+            "relevance_grade": 2,
+            "rank": 6,
+            "retrieved_in_top10": true
+          },
+          "2025_INSC_1114": {
+            "relevance_grade": 1,
+            "rank": 3,
+            "retrieved_in_top10": true
+          },
+          "2024_INSC_280": {
+            "relevance_grade": 0,
+            "rank": null,
+            "retrieved_in_top10": false
+          }
+        },
+        "retrieved_keys_top10": [
+          "2025_INSC_768",
+          "2025_INSC_100",
+          "2025_INSC_1114",
+          "2024_INSC_687",
+          "2023_INSC_311",
+          "2024_INSC_438",
+          "2024_INSC_114",
+          "2024_INSC_637",
+          "2025_INSC_979",
+          "2023_INSC_660"
+        ],
+        "retrieved_details": [
+          {
+            "rank": 1,
+            "document_key": "2025_INSC_768",
+            "case_title": null,
+            "score": 0.029643,
+            "bm25_rank": 2,
+            "semantic_rank": 14,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 2,
+            "document_key": "2025_INSC_100",
+            "case_title": null,
+            "score": 0.029418,
+            "bm25_rank": 9,
+            "semantic_rank": 7,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 3,
+            "document_key": "2025_INSC_1114",
+            "case_title": null,
+            "score": 0.02895,
+            "bm25_rank": 18,
+            "semantic_rank": 2,
+            "relevance_grade": 1
+          },
+          {
+            "rank": 4,
+            "document_key": "2024_INSC_687",
+            "case_title": null,
+            "score": 0.028814,
+            "bm25_rank": 7,
+            "semantic_rank": 12,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 5,
+            "document_key": "2023_INSC_311",
+            "case_title": null,
+            "score": 0.028125,
+            "bm25_rank": 20,
+            "semantic_rank": 4,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 6,
+            "document_key": "2024_INSC_438",
+            "case_title": null,
+            "score": 0.027619,
+            "bm25_rank": 10,
+            "semantic_rank": 15,
+            "relevance_grade": 2
+          },
+          {
+            "rank": 7,
+            "document_key": "2024_INSC_114",
+            "case_title": null,
+            "score": 0.02753,
+            "bm25_rank": 4,
+            "semantic_rank": 24,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 8,
+            "document_key": "2024_INSC_637",
+            "case_title": null,
+            "score": 0.027289,
+            "bm25_rank": 24,
+            "semantic_rank": 5,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 9,
+            "document_key": "2025_INSC_979",
+            "case_title": null,
+            "score": 0.026021,
+            "bm25_rank": 6,
+            "semantic_rank": 32,
+            "relevance_grade": 0
+          },
+          {
+            "rank": 10,
+            "document_key": "2023_INSC_660",
+            "case_title": null,
+            "score": 0.025827,
+            "bm25_rank": 46,
+            "semantic_rank": 1,
+            "relevance_grade": 0
+          }
+        ]
+      }
+    }
+  },
+  "latency_benchmark": {
+    "BM25": {
+      "mean_ms": 781.81,
+      "median_ms": 832.22,
+      "std_ms": 136.81,
+      "min_ms": 485.71,
+      "max_ms": 936.74,
+      "p95_ms": 908.84,
+      "per_query_mean_ms": {
+        "Q001": 828.1,
+        "Q002": 887.78,
+        "Q003": 847.03,
+        "Q004": 824.53,
+        "Q005": 521.6
+      }
+    },
+    "Semantic": {
+      "mean_ms": 733.62,
+      "median_ms": 724.03,
+      "std_ms": 24.36,
+      "min_ms": 708.19,
+      "max_ms": 797.69,
+      "p95_ms": 792.33,
+      "per_query_mean_ms": {
+        "Q001": 753.58,
+        "Q002": 723.99,
+        "Q003": 726.79,
+        "Q004": 728.52,
+        "Q005": 735.21
+      }
+    },
+    "Hybrid_RRF": {
+      "mean_ms": 1496.74,
+      "median_ms": 1539.7,
+      "std_ms": 131.3,
+      "min_ms": 1209.69,
+      "max_ms": 1666.54,
+      "p95_ms": 1627.89,
+      "per_query_mean_ms": {
+        "Q001": 1532.09,
+        "Q002": 1601.83,
+        "Q003": 1553.08,
+        "Q004": 1550.59,
+        "Q005": 1246.1
+      }
+    }
+  },
+  "system_overlap": {
+    "Q001": {
+      "jaccard_bm25_semantic_top5": 0.25,
+      "jaccard_bm25_semantic_top10": 0.25,
+      "jaccard_bm25_hybrid_top10": 0.5385,
+      "jaccard_semantic_hybrid_top10": 0.4286
+    },
+    "Q002": {
+      "jaccard_bm25_semantic_top5": 0.25,
+      "jaccard_bm25_semantic_top10": 0.25,
+      "jaccard_bm25_hybrid_top10": 0.5385,
+      "jaccard_semantic_hybrid_top10": 0.4286
+    },
+    "Q003": {
+      "jaccard_bm25_semantic_top5": 0.0,
+      "jaccard_bm25_semantic_top10": 0.25,
+      "jaccard_bm25_hybrid_top10": 0.4286,
+      "jaccard_semantic_hybrid_top10": 0.5385
+    },
+    "Q004": {
+      "jaccard_bm25_semantic_top5": 0.0,
+      "jaccard_bm25_semantic_top10": 0.1111,
+      "jaccard_bm25_hybrid_top10": 0.25,
+      "jaccard_semantic_hybrid_top10": 0.5385
+    },
+    "Q005": {
+      "jaccard_bm25_semantic_top5": 0.0,
+      "jaccard_bm25_semantic_top10": 0.0526,
+      "jaccard_bm25_hybrid_top10": 0.4286,
+      "jaccard_semantic_hybrid_top10": 0.3333
+    }
+  },
+  "hybrid_source_breakdown": {
+    "Q001": {
+      "mutual_hits_count": 4,
+      "bm25_exclusive_hits": 3,
+      "semantic_exclusive_hits": 2,
+      "deep_candidate_hits": 1
+    },
+    "Q002": {
+      "mutual_hits_count": 4,
+      "bm25_exclusive_hits": 3,
+      "semantic_exclusive_hits": 2,
+      "deep_candidate_hits": 1
+    },
+    "Q003": {
+      "mutual_hits_count": 4,
+      "bm25_exclusive_hits": 2,
+      "semantic_exclusive_hits": 3,
+      "deep_candidate_hits": 1
+    },
+    "Q004": {
+      "mutual_hits_count": 2,
+      "bm25_exclusive_hits": 2,
+      "semantic_exclusive_hits": 5,
+      "deep_candidate_hits": 1
+    },
+    "Q005": {
+      "mutual_hits_count": 1,
+      "bm25_exclusive_hits": 5,
+      "semantic_exclusive_hits": 4,
+      "deep_candidate_hits": 0
+    }
+  },
+  "diversification_analysis": {
+    "Q001": {
+      "unique_cases_diversified": 10,
+      "unique_cases_undiversified": 10,
+      "overlap_jaccard_10": 1.0,
+      "keys_diversified": [
+        "2025_INSC_1114",
+        "2023_INSC_1008",
+        "2024_INSC_669",
+        "2024_INSC_625",
+        "2023_INSC_612",
+        "2025_INSC_477",
+        "2025_INSC_979",
+        "2023_INSC_596",
+        "2023_INSC_723",
+        "2023_INSC_660"
+      ],
+      "keys_undiversified": [
+        "2025_INSC_1114",
+        "2023_INSC_1008",
+        "2024_INSC_669",
+        "2024_INSC_625",
+        "2023_INSC_612",
+        "2025_INSC_477",
+        "2025_INSC_979",
+        "2023_INSC_596",
+        "2023_INSC_723",
+        "2023_INSC_660"
+      ]
+    },
+    "Q002": {
+      "unique_cases_diversified": 10,
+      "unique_cases_undiversified": 10,
+      "overlap_jaccard_10": 1.0,
+      "keys_diversified": [
+        "2023_INSC_4",
+        "2025_INSC_781",
+        "2024_INSC_280",
+        "2023_INSC_920",
+        "2025_INSC_1304",
+        "2023_INSC_324",
+        "2024_INSC_414",
+        "2023_INSC_1008",
+        "2025_INSC_115",
+        "2025_INSC_383"
+      ],
+      "keys_undiversified": [
+        "2023_INSC_4",
+        "2025_INSC_781",
+        "2024_INSC_280",
+        "2023_INSC_920",
+        "2025_INSC_1304",
+        "2023_INSC_324",
+        "2024_INSC_414",
+        "2023_INSC_1008",
+        "2025_INSC_115",
+        "2025_INSC_383"
+      ]
+    },
+    "Q003": {
+      "unique_cases_diversified": 10,
+      "unique_cases_undiversified": 10,
+      "overlap_jaccard_10": 1.0,
+      "keys_diversified": [
+        "2024_INSC_953",
+        "2023_INSC_933",
+        "2023_INSC_433",
+        "2024_INSC_1019",
+        "2024_INSC_369",
+        "2024_INSC_960",
+        "2023_INSC_1008",
+        "2023_INSC_814",
+        "2025_INSC_671",
+        "2025_INSC_803"
+      ],
+      "keys_undiversified": [
+        "2024_INSC_953",
+        "2023_INSC_933",
+        "2023_INSC_433",
+        "2024_INSC_1019",
+        "2024_INSC_369",
+        "2024_INSC_960",
+        "2023_INSC_1008",
+        "2023_INSC_814",
+        "2025_INSC_671",
+        "2025_INSC_803"
+      ]
+    },
+    "Q004": {
+      "unique_cases_diversified": 10,
+      "unique_cases_undiversified": 10,
+      "overlap_jaccard_10": 1.0,
+      "keys_diversified": [
+        "2023_INSC_338",
+        "2024_INSC_750",
+        "2025_INSC_182",
+        "2024_INSC_846",
+        "2025_INSC_787",
+        "2024_INSC_1039",
+        "2024_INSC_369",
+        "2025_INSC_767",
+        "2025_INSC_917",
+        "2024_INSC_278"
+      ],
+      "keys_undiversified": [
+        "2023_INSC_338",
+        "2024_INSC_750",
+        "2025_INSC_182",
+        "2024_INSC_846",
+        "2025_INSC_787",
+        "2024_INSC_1039",
+        "2024_INSC_369",
+        "2025_INSC_767",
+        "2025_INSC_917",
+        "2024_INSC_278"
+      ]
+    },
+    "Q005": {
+      "unique_cases_diversified": 10,
+      "unique_cases_undiversified": 10,
+      "overlap_jaccard_10": 1.0,
+      "keys_diversified": [
+        "2025_INSC_768",
+        "2025_INSC_100",
+        "2025_INSC_1114",
+        "2024_INSC_687",
+        "2023_INSC_311",
+        "2024_INSC_438",
+        "2024_INSC_114",
+        "2024_INSC_637",
+        "2025_INSC_979",
+        "2023_INSC_660"
+      ],
+      "keys_undiversified": [
+        "2025_INSC_768",
+        "2025_INSC_100",
+        "2025_INSC_1114",
+        "2024_INSC_687",
+        "2023_INSC_311",
+        "2024_INSC_438",
+        "2024_INSC_114",
+        "2024_INSC_637",
+        "2025_INSC_979",
+        "2023_INSC_660"
+      ]
+    }
+  },
+  "test_split_isolation": {
+    "test_split_pairs_total": 6,
+    "test_split_by_query": {
+      "Q001": [
+        "2024_INSC_669",
+        "2024_INSC_625",
+        "2025_INSC_477"
+      ],
+      "Q003": [
+        "2024_INSC_960"
+      ],
+      "Q004": [
+        "2024_INSC_750",
+        "2025_INSC_182"
+      ]
+    },
+    "per_system_recall_on_test_split": {
+      "BM25": {
+        "hits": 3,
+        "total": 5,
+        "recall": 0.6
+      },
+      "Semantic": {
+        "hits": 5,
+        "total": 5,
+        "recall": 1.0
+      },
+      "Hybrid_RRF": {
+        "hits": 5,
+        "total": 5,
+        "recall": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "status": "STAGED_READY_FOR_ANNOTATION",
+  "legal_ner": {
+    "remaining_gold_eval": {
+      "count": 470,
+      "annotator_1": "data/annotation/label_studio/production/ner/ner_gold_remaining_annotator_1.json",
+      "annotator_2": "data/annotation/label_studio/production/ner/ner_gold_remaining_annotator_2.json"
+    },
+    "training_batch_1": {
+      "count": 1000,
+      "file": "data/annotation/label_studio/production/ner/ner_train_batch_1.json"
+    },
+    "training_full": {
+      "count": 6960,
+      "file": "data/annotation/label_studio/production/ner/ner_train_full.json"
+    },
+    "validation_full": {
+      "count": 1488,
+      "file": "data/annotation/label_studio/production/ner/ner_val_full.json"
+    }
+  },
+  "rhetorical_roles": {
+    "remaining_gold_eval": {
+      "count": 570,
+      "annotator_1": "data/annotation/label_studio/production/rhetorical_roles/rr_gold_remaining_annotator_1.json",
+      "annotator_2": "data/annotation/label_studio/production/rhetorical_roles/rr_gold_remaining_annotator_2.json"
+    },
+    "training_batch_1": {
+      "count": 1000,
+      "file": "data/annotation/label_studio/production/rhetorical_roles/rr_train_batch_1.json"
+    },
+    "training_full": {
+      "count": 8655,
+      "file": "data/annotation/label_studio/production/rhetorical_roles/rr_train_full.json"
+    },
+    "validation_full": {
+      "count": 1838,
+      "file": "data/annotation/label_studio/production/rhetorical_roles/rr_val_full.json"
+    }
+  }
+}

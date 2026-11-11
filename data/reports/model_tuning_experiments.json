@@ -1,0 +1,1064 @@
+{
+  "seed": 42,
+  "legal_ner": {
+    "experiments": [
+      {
+        "experiment_id": "exp_1_baseline",
+        "description": "Baseline: standard lr=3e-5, wd=0.01, bs=4, epochs=5, sqrt class weights",
+        "hyperparameters": {
+          "id": "exp_1_baseline",
+          "description": "Baseline: standard lr=3e-5, wd=0.01, bs=4, epochs=5, sqrt class weights",
+          "lr": 3e-05,
+          "weight_decay": 0.01,
+          "batch_size": 4,
+          "epochs": 5,
+          "use_class_weights": true,
+          "class_weight_mode": "sqrt"
+        },
+        "best_epoch": 1,
+        "best_val_f1": 0.0,
+        "val_macro_f1": 0.0,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 2.8462,
+            "val_loss": 2.7886,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 2,
+            "train_loss": 2.7876,
+            "val_loss": 2.7424,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 3,
+            "train_loss": 2.7365,
+            "val_loss": 2.7088,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 4,
+            "train_loss": 2.6844,
+            "val_loss": 2.6851,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          }
+        ],
+        "checkpoint_dir": "models/legal_ner_inlegalbert/experiments/exp_1_baseline/best_checkpoint",
+        "is_best": false
+      },
+      {
+        "experiment_id": "exp_2_high_lr",
+        "description": "High Learning Rate: lr=5e-5, wd=0.01, bs=4, epochs=5, sqrt class weights",
+        "hyperparameters": {
+          "id": "exp_2_high_lr",
+          "description": "High Learning Rate: lr=5e-5, wd=0.01, bs=4, epochs=5, sqrt class weights",
+          "lr": 5e-05,
+          "weight_decay": 0.01,
+          "batch_size": 4,
+          "epochs": 5,
+          "use_class_weights": true,
+          "class_weight_mode": "sqrt"
+        },
+        "best_epoch": 5,
+        "best_val_f1": 0.0488,
+        "val_macro_f1": 0.0833,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 2.8436,
+            "val_loss": 2.7642,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 2,
+            "train_loss": 2.7473,
+            "val_loss": 2.6873,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 3,
+            "train_loss": 2.6565,
+            "val_loss": 2.6239,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 4,
+            "train_loss": 2.5707,
+            "val_loss": 2.5783,
+            "val_precision": 0.0333,
+            "val_recall": 0.0714,
+            "val_f1": 0.0455,
+            "val_macro_f1": 0.0625
+          },
+          {
+            "epoch": 5,
+            "train_loss": 2.5303,
+            "val_loss": 2.5594,
+            "val_precision": 0.037,
+            "val_recall": 0.0714,
+            "val_f1": 0.0488,
+            "val_macro_f1": 0.0833
+          }
+        ],
+        "checkpoint_dir": "models/legal_ner_inlegalbert/experiments/exp_2_high_lr/best_checkpoint",
+        "is_best": true
+      },
+      {
+        "experiment_id": "exp_3_no_class_weights",
+        "description": "Ablation: unweighted CrossEntropy (use_class_weights=False), lr=3e-5, bs=4",
+        "hyperparameters": {
+          "id": "exp_3_no_class_weights",
+          "description": "Ablation: unweighted CrossEntropy (use_class_weights=False), lr=3e-5, bs=4",
+          "lr": 3e-05,
+          "weight_decay": 0.01,
+          "batch_size": 4,
+          "epochs": 5,
+          "use_class_weights": false,
+          "class_weight_mode": "none"
+        },
+        "best_epoch": 1,
+        "best_val_f1": 0.0,
+        "val_macro_f1": 0.0,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 2.8805,
+            "val_loss": 2.7658,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 2,
+            "train_loss": 2.7773,
+            "val_loss": 2.6693,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 3,
+            "train_loss": 2.6797,
+            "val_loss": 2.5975,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 4,
+            "train_loss": 2.6004,
+            "val_loss": 2.5472,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          }
+        ],
+        "checkpoint_dir": "models/legal_ner_inlegalbert/experiments/exp_3_no_class_weights/best_checkpoint",
+        "is_best": false
+      },
+      {
+        "experiment_id": "exp_4_high_weight_decay",
+        "description": "Regularization: high weight_decay=0.10, lr=3e-5, bs=4, epochs=5",
+        "hyperparameters": {
+          "id": "exp_4_high_weight_decay",
+          "description": "Regularization: high weight_decay=0.10, lr=3e-5, bs=4, epochs=5",
+          "lr": 3e-05,
+          "weight_decay": 0.1,
+          "batch_size": 4,
+          "epochs": 5,
+          "use_class_weights": true,
+          "class_weight_mode": "sqrt"
+        },
+        "best_epoch": 1,
+        "best_val_f1": 0.0,
+        "val_macro_f1": 0.0,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 2.8462,
+            "val_loss": 2.7886,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 2,
+            "train_loss": 2.7876,
+            "val_loss": 2.7424,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 3,
+            "train_loss": 2.7365,
+            "val_loss": 2.7088,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 4,
+            "train_loss": 2.6845,
+            "val_loss": 2.6851,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          }
+        ],
+        "checkpoint_dir": "models/legal_ner_inlegalbert/experiments/exp_4_high_weight_decay/best_checkpoint",
+        "is_best": false
+      },
+      {
+        "experiment_id": "exp_5_extended_epochs_linear_weights",
+        "description": "Extended Training & Linear Inverse Frequency: epochs=8, linear class weights, lr=3e-5",
+        "hyperparameters": {
+          "id": "exp_5_extended_epochs_linear_weights",
+          "description": "Extended Training & Linear Inverse Frequency: epochs=8, linear class weights, lr=3e-5",
+          "lr": 3e-05,
+          "weight_decay": 0.01,
+          "batch_size": 4,
+          "epochs": 8,
+          "use_class_weights": true,
+          "class_weight_mode": "linear"
+        },
+        "best_epoch": 7,
+        "best_val_f1": 0.0449,
+        "val_macro_f1": 0.047,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 2.8285,
+            "val_loss": 2.7912,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 2,
+            "train_loss": 2.7769,
+            "val_loss": 2.749,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 3,
+            "train_loss": 2.7271,
+            "val_loss": 2.7117,
+            "val_precision": 0.0,
+            "val_recall": 0.0,
+            "val_f1": 0.0,
+            "val_macro_f1": 0.0
+          },
+          {
+            "epoch": 4,
+            "train_loss": 2.6576,
+            "val_loss": 2.6749,
+            "val_precision": 0.0135,
+            "val_recall": 0.0714,
+            "val_f1": 0.0227,
+            "val_macro_f1": 0.0278
+          },
+          {
+            "epoch": 5,
+            "train_loss": 2.619,
+            "val_loss": 2.6431,
+            "val_precision": 0.0141,
+            "val_recall": 0.0714,
+            "val_f1": 0.0235,
+            "val_macro_f1": 0.0278
+          },
+          {
+            "epoch": 6,
+            "train_loss": 2.58,
+            "val_loss": 2.6191,
+            "val_precision": 0.0133,
+            "val_recall": 0.0714,
+            "val_f1": 0.0225,
+            "val_macro_f1": 0.0278
+          },
+          {
+            "epoch": 7,
+            "train_loss": 2.54,
+            "val_loss": 2.6034,
+            "val_precision": 0.0267,
+            "val_recall": 0.1429,
+            "val_f1": 0.0449,
+            "val_macro_f1": 0.047
+          },
+          {
+            "epoch": 8,
+            "train_loss": 2.52,
+            "val_loss": 2.5971,
+            "val_precision": 0.0267,
+            "val_recall": 0.1429,
+            "val_f1": 0.0449,
+            "val_macro_f1": 0.047
+          }
+        ],
+        "checkpoint_dir": "models/legal_ner_inlegalbert/experiments/exp_5_extended_epochs_linear_weights/best_checkpoint",
+        "is_best": false
+      }
+    ],
+    "best_experiment": "exp_2_high_lr",
+    "promoted_checkpoint": "models/legal_ner_inlegalbert/best_tuned_checkpoint",
+    "test_evaluation": {
+      "overall_precision": 0.0,
+      "overall_recall": 0.0,
+      "overall_f1": 0.0,
+      "macro_f1": 0.0,
+      "true_positives": 0,
+      "total_predicted": 42,
+      "total_gold": 18,
+      "per_class": {
+        "STATUTE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "SECTION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "COURT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "DATE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "PERSON": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "CASE_CITATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "LOCATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "ORGANIZATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      }
+    },
+    "baseline_comparison": {
+      "overall_precision": 1.0,
+      "overall_recall": 0.3889,
+      "overall_f1": 0.56,
+      "macro_f1": 0.3333,
+      "true_positives": 7,
+      "total_predicted": 7,
+      "total_gold": 18,
+      "per_class": {
+        "STATUTE": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        },
+        "SECTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        },
+        "COURT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "DATE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "LOCATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "PERSON": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "CASE_CITATION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "ORGANIZATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      }
+    }
+  },
+  "rhetorical_roles": {
+    "experiments": [
+      {
+        "experiment_id": "exp_1_baseline",
+        "description": "Baseline: lr=3e-5, wd=0.01, bs=4, epochs=6, sqrt class weights",
+        "hyperparameters": {
+          "id": "exp_1_baseline",
+          "description": "Baseline: lr=3e-5, wd=0.01, bs=4, epochs=6, sqrt class weights",
+          "lr": 3e-05,
+          "weight_decay": 0.01,
+          "batch_size": 4,
+          "epochs": 6,
+          "use_class_weights": true,
+          "class_weight_mode": "sqrt"
+        },
+        "best_epoch": 3,
+        "best_val_macro_f1": 0.2,
+        "val_accuracy": 0.2857,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 1.9449,
+            "val_loss": 1.9387,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0571,
+            "val_weighted_f1": 0.0571
+          },
+          {
+            "epoch": 2,
+            "train_loss": 1.9275,
+            "val_loss": 1.9351,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0408,
+            "val_weighted_f1": 0.0408
+          },
+          {
+            "epoch": 3,
+            "train_loss": 1.9144,
+            "val_loss": 1.9315,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 4,
+            "train_loss": 1.8945,
+            "val_loss": 1.9286,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 5,
+            "train_loss": 1.8949,
+            "val_loss": 1.9267,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.1524,
+            "val_weighted_f1": 0.1524
+          },
+          {
+            "epoch": 6,
+            "train_loss": 1.8864,
+            "val_loss": 1.9259,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.1524,
+            "val_weighted_f1": 0.1524
+          }
+        ],
+        "checkpoint_dir": "models/rhetorical_roles_inlegalbert/experiments/exp_1_baseline/best_checkpoint",
+        "is_best": false
+      },
+      {
+        "experiment_id": "exp_2_high_lr",
+        "description": "High Learning Rate: lr=6e-5, wd=0.01, bs=4, epochs=6, sqrt class weights",
+        "hyperparameters": {
+          "id": "exp_2_high_lr",
+          "description": "High Learning Rate: lr=6e-5, wd=0.01, bs=4, epochs=6, sqrt class weights",
+          "lr": 6e-05,
+          "weight_decay": 0.01,
+          "batch_size": 4,
+          "epochs": 6,
+          "use_class_weights": true,
+          "class_weight_mode": "sqrt"
+        },
+        "best_epoch": 4,
+        "best_val_macro_f1": 0.2619,
+        "val_accuracy": 0.4286,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 1.9457,
+            "val_loss": 1.9359,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.1524,
+            "val_weighted_f1": 0.1524
+          },
+          {
+            "epoch": 2,
+            "train_loss": 1.9151,
+            "val_loss": 1.9281,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.1905,
+            "val_weighted_f1": 0.1905
+          },
+          {
+            "epoch": 3,
+            "train_loss": 1.8828,
+            "val_loss": 1.9184,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.1524,
+            "val_weighted_f1": 0.1524
+          },
+          {
+            "epoch": 4,
+            "train_loss": 1.8412,
+            "val_loss": 1.9096,
+            "val_accuracy": 0.4286,
+            "val_macro_f1": 0.2619,
+            "val_weighted_f1": 0.2619
+          },
+          {
+            "epoch": 5,
+            "train_loss": 1.8239,
+            "val_loss": 1.9029,
+            "val_accuracy": 0.4286,
+            "val_macro_f1": 0.2619,
+            "val_weighted_f1": 0.2619
+          },
+          {
+            "epoch": 6,
+            "train_loss": 1.8055,
+            "val_loss": 1.9003,
+            "val_accuracy": 0.4286,
+            "val_macro_f1": 0.2619,
+            "val_weighted_f1": 0.2619
+          }
+        ],
+        "checkpoint_dir": "models/rhetorical_roles_inlegalbert/experiments/exp_2_high_lr/best_checkpoint",
+        "is_best": true
+      },
+      {
+        "experiment_id": "exp_3_no_class_weights",
+        "description": "Ablation: unweighted CrossEntropy (use_class_weights=False), lr=3e-5, bs=4, epochs=6",
+        "hyperparameters": {
+          "id": "exp_3_no_class_weights",
+          "description": "Ablation: unweighted CrossEntropy (use_class_weights=False), lr=3e-5, bs=4, epochs=6",
+          "lr": 3e-05,
+          "weight_decay": 0.01,
+          "batch_size": 4,
+          "epochs": 6,
+          "use_class_weights": false,
+          "class_weight_mode": "none"
+        },
+        "best_epoch": 3,
+        "best_val_macro_f1": 0.2,
+        "val_accuracy": 0.2857,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 1.9449,
+            "val_loss": 1.9387,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0571,
+            "val_weighted_f1": 0.0571
+          },
+          {
+            "epoch": 2,
+            "train_loss": 1.9275,
+            "val_loss": 1.9351,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0408,
+            "val_weighted_f1": 0.0408
+          },
+          {
+            "epoch": 3,
+            "train_loss": 1.9144,
+            "val_loss": 1.9315,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 4,
+            "train_loss": 1.8945,
+            "val_loss": 1.9286,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 5,
+            "train_loss": 1.8949,
+            "val_loss": 1.9267,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.1524,
+            "val_weighted_f1": 0.1524
+          },
+          {
+            "epoch": 6,
+            "train_loss": 1.8864,
+            "val_loss": 1.9259,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.1524,
+            "val_weighted_f1": 0.1524
+          }
+        ],
+        "checkpoint_dir": "models/rhetorical_roles_inlegalbert/experiments/exp_3_no_class_weights/best_checkpoint",
+        "is_best": false
+      },
+      {
+        "experiment_id": "exp_4_high_weight_decay",
+        "description": "Regularization: high weight_decay=0.10, lr=3e-5, bs=4, epochs=6",
+        "hyperparameters": {
+          "id": "exp_4_high_weight_decay",
+          "description": "Regularization: high weight_decay=0.10, lr=3e-5, bs=4, epochs=6",
+          "lr": 3e-05,
+          "weight_decay": 0.1,
+          "batch_size": 4,
+          "epochs": 6,
+          "use_class_weights": true,
+          "class_weight_mode": "sqrt"
+        },
+        "best_epoch": 3,
+        "best_val_macro_f1": 0.2,
+        "val_accuracy": 0.2857,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 1.9449,
+            "val_loss": 1.9387,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0571,
+            "val_weighted_f1": 0.0571
+          },
+          {
+            "epoch": 2,
+            "train_loss": 1.9275,
+            "val_loss": 1.9351,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0408,
+            "val_weighted_f1": 0.0408
+          },
+          {
+            "epoch": 3,
+            "train_loss": 1.9144,
+            "val_loss": 1.9315,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 4,
+            "train_loss": 1.8945,
+            "val_loss": 1.9286,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 5,
+            "train_loss": 1.8949,
+            "val_loss": 1.9267,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.1524,
+            "val_weighted_f1": 0.1524
+          },
+          {
+            "epoch": 6,
+            "train_loss": 1.8864,
+            "val_loss": 1.9259,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.1524,
+            "val_weighted_f1": 0.1524
+          }
+        ],
+        "checkpoint_dir": "models/rhetorical_roles_inlegalbert/experiments/exp_4_high_weight_decay/best_checkpoint",
+        "is_best": false
+      },
+      {
+        "experiment_id": "exp_5_low_lr_extended",
+        "description": "Extended Fine-Tuning: low lr=1.5e-5, epochs=10, wd=0.01, bs=4, sqrt class weights",
+        "hyperparameters": {
+          "id": "exp_5_low_lr_extended",
+          "description": "Extended Fine-Tuning: low lr=1.5e-5, epochs=10, wd=0.01, bs=4, sqrt class weights",
+          "lr": 1.5e-05,
+          "weight_decay": 0.01,
+          "batch_size": 4,
+          "epochs": 10,
+          "use_class_weights": true,
+          "class_weight_mode": "sqrt"
+        },
+        "best_epoch": 5,
+        "best_val_macro_f1": 0.2,
+        "val_accuracy": 0.2857,
+        "training_logs": [
+          {
+            "epoch": 1,
+            "train_loss": 1.9442,
+            "val_loss": 1.9407,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0476,
+            "val_weighted_f1": 0.0476
+          },
+          {
+            "epoch": 2,
+            "train_loss": 1.9361,
+            "val_loss": 1.9387,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0408,
+            "val_weighted_f1": 0.0408
+          },
+          {
+            "epoch": 3,
+            "train_loss": 1.9296,
+            "val_loss": 1.9366,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0476,
+            "val_weighted_f1": 0.0476
+          },
+          {
+            "epoch": 4,
+            "train_loss": 1.9159,
+            "val_loss": 1.9348,
+            "val_accuracy": 0.1429,
+            "val_macro_f1": 0.0476,
+            "val_weighted_f1": 0.0476
+          },
+          {
+            "epoch": 5,
+            "train_loss": 1.9188,
+            "val_loss": 1.9332,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 6,
+            "train_loss": 1.9102,
+            "val_loss": 1.9318,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 7,
+            "train_loss": 1.9098,
+            "val_loss": 1.9306,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 8,
+            "train_loss": 1.9034,
+            "val_loss": 1.9297,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          },
+          {
+            "epoch": 9,
+            "train_loss": 1.8962,
+            "val_loss": 1.9291,
+            "val_accuracy": 0.2857,
+            "val_macro_f1": 0.2,
+            "val_weighted_f1": 0.2
+          }
+        ],
+        "checkpoint_dir": "models/rhetorical_roles_inlegalbert/experiments/exp_5_low_lr_extended/best_checkpoint",
+        "is_best": false
+      }
+    ],
+    "best_experiment": "exp_2_high_lr",
+    "promoted_checkpoint": "models/rhetorical_roles_inlegalbert/best_tuned_checkpoint",
+    "test_evaluation": {
+      "accuracy": 0.5714,
+      "macro_f1": 0.4857,
+      "weighted_f1": 0.4857,
+      "total_samples": 7,
+      "correct_predictions": 4,
+      "per_class": {
+        "FACTS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "ISSUES": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "ARGUMENTS": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "support": 1
+        },
+        "EVIDENCE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "REASONING": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "DECISION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "PROCEDURAL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      },
+      "confusion_matrix": {
+        "FACTS": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 1,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "ISSUES": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 1,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "ARGUMENTS": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 1,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "EVIDENCE": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 1,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "REASONING": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 1,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "DECISION": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 1,
+          "PROCEDURAL": 0
+        },
+        "PROCEDURAL": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 1
+        }
+      }
+    },
+    "baseline_comparison": {
+      "accuracy": 0.8571,
+      "macro_f1": 0.8095,
+      "weighted_f1": 0.8095,
+      "total_samples": 7,
+      "correct_predictions": 6,
+      "per_class": {
+        "FACTS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "ISSUES": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "ARGUMENTS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "EVIDENCE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "REASONING": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 1
+        },
+        "DECISION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "PROCEDURAL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      },
+      "confusion_matrix": {
+        "FACTS": {
+          "FACTS": 1,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "ISSUES": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 1,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "ARGUMENTS": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 1,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "EVIDENCE": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 1,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "REASONING": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 1,
+          "DECISION": 0,
+          "PROCEDURAL": 0
+        },
+        "DECISION": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 1,
+          "PROCEDURAL": 0
+        },
+        "PROCEDURAL": {
+          "FACTS": 0,
+          "ISSUES": 0,
+          "ARGUMENTS": 0,
+          "EVIDENCE": 0,
+          "REASONING": 0,
+          "DECISION": 0,
+          "PROCEDURAL": 1
+        }
+      }
+    }
+  }
+}

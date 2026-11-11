@@ -1,0 +1,110 @@
+{
+  "demo_timestamp": "20261103_004725",
+  "query": "anticipatory bail and personal liberty",
+  "stage_results": {
+    "dataset_verification": "PASS",
+    "model_checkpoint_loading": "PASS",
+    "legalner_inference": "PASS",
+    "rhetorical_inference": "PASS",
+    "model_evaluation": "NOT EVALUABLE (Production) / VERIFIED (Controlled)",
+    "retrieval_evaluation": "FAIL",
+    "legal_intelligence": "PARTIAL",
+    "live_hybrid_search": "FAIL",
+    "actual_judgment_retrieval": "FAIL",
+    "explainable_search": "PARTIAL"
+  },
+  "retrieved_judgments": [],
+  "stage_logs": {
+    "stage1": {
+      "status": "PASS"
+    },
+    "stage2_ner": {
+      "checkpoint": "models/legal_ner_inlegalbert/best_tuned_checkpoint",
+      "entities": [
+        {
+          "label": "PERSON",
+          "text": "India"
+        },
+        {
+          "label": "ORGANIZATION",
+          "text": "ya"
+        },
+        {
+          "label": "SECTION",
+          "text": "438"
+        },
+        {
+          "label": "STATUTE",
+          "text": "Code"
+        },
+        {
+          "label": "PERSON",
+          "text": "Criminal"
+        },
+        {
+          "label": "PERSON",
+          "text": "1973"
+        },
+        {
+          "label": "STATUTE",
+          "text": "ci"
+        },
+        {
+          "label": "PERSON",
+          "text": "Justice"
+        },
+        {
+          "label": "PERSON",
+          "text": "Y"
+        },
+        {
+          "label": "PERSON",
+          "text": "Justice Ab"
+        },
+        {
+          "label": "ORGANIZATION",
+          "text": "hay"
+        },
+        {
+          "label": "STATUTE",
+          "text": "Ok"
+        },
+        {
+          "label": "ORGANIZATION",
+          "text": "a"
+        },
+        {
+          "label": "PERSON",
+          "text": "16"
+        },
+        {
+          "label": "DATE",
+          "text": "October 202"
+        },
+        {
+          "label": "PERSON",
+          "text": "3"
+        },
+        {
+          "label": "SECTION",
+          "text": "Article 21"
+        },
+        {
+          "label": "PERSON",
+          "text": "India"
+        },
+        {
+          "label": "LOCATION",
+          "text": "liberty"
+        }
+      ],
+      "latency_ms": 556.0
+    },
+    "stage2_rr": {
+      "samples_classified": 4
+    },
+    "stage3": {
+      "status": "NOT EVALUABLE (Production) / VERIFIED (Controlled)"
+    }
+  }
+}

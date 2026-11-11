@@ -1,0 +1,11 @@
+query_id,query_text,document_key,relevance_grade,annotator,notes
+Q001,anticipatory bail and personal liberty,2023_INSC_1008,,,Pending human legal expert verification
+Q001,anticipatory bail and personal liberty,2025_INSC_1114,,,Pending human legal expert verification
+Q002,Article 21 right to life and personal liberty,2023_INSC_4,,,Pending human legal expert verification
+Q002,Article 21 right to life and personal liberty,2025_INSC_1304,,,Pending human legal expert verification
+Q003,Section 498A cruelty and matrimonial disputes,2024_INSC_953,,,Pending human legal expert verification
+Q003,Section 498A cruelty and matrimonial disputes,2024_INSC_1014,,,Pending human legal expert verification
+Q004,quashing of criminal proceedings,2025_INSC_840,,,Pending human legal expert verification
+Q004,quashing of criminal proceedings,2024_INSC_869,,,Pending human legal expert verification
+Q005,principles governing regular bail,2025_INSC_320,,,Pending human legal expert verification
+Q005,principles governing regular bail,2023_INSC_45,,,Pending human legal expert verification

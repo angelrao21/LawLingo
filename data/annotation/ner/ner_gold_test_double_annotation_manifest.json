@@ -1,0 +1,32 @@
+{
+  "dataset_name": "LawLingo LegalNER Gold Standard Double-Annotation Test Set",
+  "version": "1.0.0",
+  "total_records": 500,
+  "split": "test",
+  "source_split_size": 1504,
+  "sampling_strategy": "Stratified random sample (seed=42): 250 with provisional suggestions, 250 unlabelled",
+  "entity_classes": [
+    "PERSON",
+    "ORGANIZATION",
+    "LOCATION",
+    "COURT",
+    "STATUTE",
+    "SECTION",
+    "CASE_CITATION",
+    "DATE"
+  ],
+  "double_annotation_protocol": {
+    "annotators_per_example": 2,
+    "adjudication_required": "When annotator_1_spans != annotator_2_spans",
+    "agreement_metrics": [
+      "Cohen's Kappa (token-level)",
+      "Exact Span F1",
+      "Relaxed Span F1"
+    ],
+    "target_agreement": ">= 0.85 Cohen's Kappa"
+  },
+  "files": {
+    "parquet": "data/annotation/ner/ner_gold_test_double_annotation.parquet",
+    "jsonl": "data/annotation/ner/ner_gold_test_double_annotation.jsonl"
+  }
+}

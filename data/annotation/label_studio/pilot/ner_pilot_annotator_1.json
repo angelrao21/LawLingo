@@ -1,0 +1,770 @@
+[
+  {
+    "id": "ner_2023_INSC_1093_s0000",
+    "data": {
+      "text": "RAVIKUMAR AND SANJAY KUMAR, JJ.]\nHEADNOTES\nIssue for consideration: After appreciating the oral and documentary\nevidence, the trial Court decreed the suit (probate of Will) and held that the\nplaintiffs are entitled to the grant of probate of the last Will and testament dated\n10.11.1992 of their deceased mother C.",
+      "example_id": "ner_2023_INSC_1093_s0000",
+      "document_key": "2023_INSC_1093",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0001",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2023_INSC_457_s0001",
+    "data": {
+      "text": "3177 of 2023)\nAPRIL 28, 2023\n[DINESH MAHESHWARI AND SUDHANSHU DHULIA, JJ.]\nConstitution of India – Art.",
+      "example_id": "ner_2023_INSC_457_s0001",
+      "document_key": "2023_INSC_457",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0009",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2023_INSC_331_s0003",
+    "data": {
+      "text": "76,27,636/- on account of receipts under\nthe Duty Drawback – Respondent claimed the same as “Profit/ gains\nof business/ profession” under ss.",
+      "example_id": "ner_2023_INSC_331_s0003",
+      "document_key": "2023_INSC_331",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0013",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2023_INSC_598_s0001",
+    "data": {
+      "text": "Allowing the appeals, the Court\nHELD : 1.",
+      "example_id": "ner_2023_INSC_598_s0001",
+      "document_key": "2023_INSC_598",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0020",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2023_INSC_133_s0003",
+    "data": {
+      "text": "106 – Prosecution case is that petitioner-accused had\ntaken victim-deceased – Thereafter the very next day, victim was\nfound lying dead on road – Petitioner convicted u/s.",
+      "example_id": "ner_2023_INSC_133_s0003",
+      "document_key": "2023_INSC_133",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0024",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2023_INSC_603_s0002",
+    "data": {
+      "text": "6 of the POCSO Act, and\nsentenced accordingly – However, the High Court held that the act\ncommitted by the accused was of penetrative sexual assault\npunishable u/s.",
+      "example_id": "ner_2023_INSC_603_s0002",
+      "document_key": "2023_INSC_603",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0011",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 61,
+              "end": 71,
+              "text": "High Court",
+              "labels": [
+                "COURT"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2023_INSC_498_s0002",
+    "data": {
+      "text": "Proviso to\ns.127B(1) specifies certain categories of goods that are barred from\nthe jurisdiction of the settlement commission including goods\nmentioned u/s.123 and goods relating to NDPS Act – Thus, s.127B\nwould not apply for settlement in respect of the goods enumerated\nu/s.123 – In view of divergence of opinion, matter to be placed\nbefore the Chief Justice of India for appropriate orders –\nConstitution of India – Article 21.",
+      "example_id": "ner_2023_INSC_498_s0002",
+      "document_key": "2023_INSC_498",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0017",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 419,
+              "end": 429,
+              "text": "Article 21",
+              "labels": [
+                "SECTION"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2023_INSC_1006_s0002",
+    "data": {
+      "text": "TRIVEDI, JJ.]\nHEADNOTES\nIssue for consideration: Appellant was arrested on the fourth\nsupplementary complaint fi led u/ss.44, 45, Prevention of Money Laundering\nAct, 2002, in continuation of three complaints in the Complaint Case, for\nthe commission of the off ence of money laundering.",
+      "example_id": "ner_2023_INSC_1006_s0002",
+      "document_key": "2023_INSC_1006",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0029",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 130,
+              "end": 170,
+              "text": "Prevention of Money Laundering\nAct, 2002",
+              "labels": [
+                "STATUTE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2023_INSC_241_s0000",
+    "data": {
+      "text": "GAVAI, VIKRAM NATH AND SANJAY KAROL, JJ.]\nPenal Code, 1860 – ss.",
+      "example_id": "ner_2023_INSC_241_s0000",
+      "document_key": "2023_INSC_241",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0032",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 42,
+              "end": 58,
+              "text": "Penal Code, 1860",
+              "labels": [
+                "STATUTE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2023_INSC_548_s0003",
+    "data": {
+      "text": "Prevention of Cruelty to Animals Act, 1960 – Prevention of\nCruelty to Animals (Tamil Nadu Amendment) Act, 2017 – Is the Tamil\nNadu Amendment Act, in pith and substance, to ensure the survival\nand well-being of the native breed of bulls?",
+      "example_id": "ner_2023_INSC_548_s0003",
+      "document_key": "2023_INSC_548",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0038",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 0,
+              "end": 42,
+              "text": "Prevention of Cruelty to Animals Act, 1960",
+              "labels": [
+                "STATUTE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2024_INSC_290_s0000",
+    "data": {
+      "text": "The State of Gujarat\n(Criminal Appeal Nos.",
+      "example_id": "ner_2024_INSC_290_s0000",
+      "document_key": "2024_INSC_290",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0003",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2024_INSC_164_s0000",
+    "data": {
+      "text": "Ravikumar and Rajesh Bindal,* JJ.]\nIssue for Consideration\nGenuineness of the Will, a registered document, executed by\ntestator (husband of appellant no.1 and father of appellant no.2)\nin favour of respondent-plaintiff (daughter of his brother).",
+      "example_id": "ner_2024_INSC_164_s0000",
+      "document_key": "2024_INSC_164",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0005",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2024_INSC_75_s0000",
+    "data": {
+      "text": "* Author\nShatrughna Atmaram Patil & Ors.\nv.",
+      "example_id": "ner_2024_INSC_75_s0000",
+      "document_key": "2024_INSC_75",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0010",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2024_INSC_762_s0003",
+    "data": {
+      "text": "Case Arising From\nCIVIL APPELLATE JURISDICTION: Civil Appeal No.",
+      "example_id": "ner_2024_INSC_762_s0003",
+      "document_key": "2024_INSC_762",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0012",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2024_INSC_757_s0000",
+    "data": {
+      "text": "Bharat Coking Coal Limited & Others\n(Civil Appeal No.",
+      "example_id": "ner_2024_INSC_757_s0000",
+      "document_key": "2024_INSC_757",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0014",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2024_INSC_400_s0001",
+    "data": {
+      "text": "2493 of 2024)\n10 May 2024\n[Sanjiv Khanna and Dipankar Datta, JJ.]\nIssue for Consideration\nWhether the Appellant is entitled to grant of interim bail/release\nduring the pendency of the Appeal challenging his arrest by the\nDirectorate of Enforcement, on account of an intervening factor\ni.e.",
+      "example_id": "ner_2024_INSC_400_s0001",
+      "document_key": "2024_INSC_400",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0008",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 14,
+              "end": 25,
+              "text": "10 May 2024",
+              "labels": [
+                "DATE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2024_INSC_173_s0001",
+    "data": {
+      "text": "Viswanathan, JJ.]\nIssue for Consideration\nThe interpretation of power of Section 20(1) & (2) and Section\n20(3) of the Pre-conception and Pre-Natal Diagnostic Techniques\n(Regulation & Prevention of Misuse) Act, 1994 for cancellation,\nsuspension or suspension in public interest respectively by the\nappropriate authority specified in Section 17 of PC & PNDT Act.",
+      "example_id": "ner_2024_INSC_173_s0001",
+      "document_key": "2024_INSC_173",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0015",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 73,
+              "end": 86,
+              "text": "Section 20(1)",
+              "labels": [
+                "SECTION"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 97,
+              "end": 110,
+              "text": "Section\n20(3)",
+              "labels": [
+                "SECTION"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 332,
+              "end": 342,
+              "text": "Section 17",
+              "labels": [
+                "SECTION"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2024_INSC_458_s0001",
+    "data": {
+      "text": "6458 of 2024)\n16 May 2024\n[Hima Kohli and Ahsanuddin Amanullah, JJ.]\nIssue for Consideration\nWhether the appellant is entitled to additional compensation for\nthe left out portion of land at least @ 5% of the value of the award\nfor a period spreading over 84 months.",
+      "example_id": "ner_2024_INSC_458_s0001",
+      "document_key": "2024_INSC_458",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0018",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 14,
+              "end": 25,
+              "text": "16 May 2024",
+              "labels": [
+                "DATE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2024_INSC_628_s0002",
+    "data": {
+      "text": "34 is\nset aside since nothing perverse in the reasoning of the Arbitrator\nand nor such conclusion against public policy – Judgment of\nthe High Court in so far as it modified claim as regards interest,\nto the extent of rejecting pre-reference interest awarded by the\narbitrator, as upheld by the District Judge u/s.",
+      "example_id": "ner_2024_INSC_628_s0002",
+      "document_key": "2024_INSC_628",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0022",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 138,
+              "end": 148,
+              "text": "High Court",
+              "labels": [
+                "COURT"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2024_INSC_1027_s0001",
+    "data": {
+      "text": "Headnotes†\nConstitution of India – Art.226 – Writ Petition filed seeking\ndirection to discontinue toll charged to users of DND Flyway –\nMaintainability of – High Court rightly entertained the writ\n* Author\n\n1998\b\npetition filed by Respondent No.",
+      "example_id": "ner_2024_INSC_1027_s0001",
+      "document_key": "2024_INSC_1027",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0030",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 157,
+              "end": 167,
+              "text": "High Court",
+              "labels": [
+                "COURT"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2025_INSC_249_s0000",
+    "data": {
+      "text": "Oka* and Augustine George Masih, JJ]\nIssue for Consideration\nI.",
+      "example_id": "ner_2025_INSC_249_s0000",
+      "document_key": "2025_INSC_249",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0004",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2025_INSC_579_s0003",
+    "data": {
+      "text": "Case Arising From\nCRIMINAL APPELLATE JURISDICTION: Criminal Appeal No(s).",
+      "example_id": "ner_2025_INSC_579_s0003",
+      "document_key": "2025_INSC_579",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0006",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2025_INSC_770_s0002",
+    "data": {
+      "text": "[Paras 18, 21-25, 28]\nCase Law Cited\nGMR Warora Energy Ltd. v.",
+      "example_id": "ner_2025_INSC_770_s0002",
+      "document_key": "2025_INSC_770",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0028",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2025_INSC_700_s0003",
+    "data": {
+      "text": "[Paras 23, 24]\nPublic Interest Litigation – Temple Administration –\nAdministrative issues – Maladministration – Intervenor/\nRespondent no.",
+      "example_id": "ner_2025_INSC_700_s0003",
+      "document_key": "2025_INSC_700",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0033",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2025_INSC_300_s0003",
+    "data": {
+      "text": "[Paras 37, 38]\nDisability Rights – Judicial Services – Distinguished/\naccomplished lawyers and judges with disabilities – Exemplary\nachievements of, enumerated – Reasonable accommodations\nfor PwD, necessity.",
+      "example_id": "ner_2025_INSC_300_s0003",
+      "document_key": "2025_INSC_300",
+      "split": "test",
+      "annotation_status": "UNLABELLED_READY_FOR_ANNOTATION",
+      "sampling_stratum": "RAW_UNLABELLED",
+      "gold_sample_id": "gold_test_0036",
+      "assigned_annotator": "annotator_1"
+    }
+  },
+  {
+    "id": "ner_2025_INSC_1016_s0001",
+    "data": {
+      "text": "11008 of 2025)\n22 August 2025\n[Surya Kant* and Ujjal Bhuyan, JJ.]\nIssue for Consideration\nIssue arose as regards the validity of the acquisition of land\nunder Maharashtra Slum Areas (Improvement, Clearance and\nRedevelopment) Act, 1971; whether the High Court rightly rejected\nthe Society’s preliminary objection; whether the 2018 Amendment\nimpacts the law laid down in Tarabai’s case; and whether the High\nCourt rightly set aside the public notice and the order approving\nthe acquisition proposal.",
+      "example_id": "ner_2025_INSC_1016_s0001",
+      "document_key": "2025_INSC_1016",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0002",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 15,
+              "end": 29,
+              "text": "22 August 2025",
+              "labels": [
+                "DATE"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 248,
+              "end": 258,
+              "text": "High Court",
+              "labels": [
+                "COURT"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 456,
+              "end": 471,
+              "text": "order approving",
+              "labels": [
+                "SECTION"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2025_INSC_903_s0001",
+    "data": {
+      "text": "3213 of 2025)\n28 July 2025\n[Sudhanshu Dhulia and Aravind Kumar,* JJ.]\nIssue for Consideration\nIssue arose as regards the correctness of the order passed by the\nHigh Court declining to quash the criminal proceedings initiated\nagainst the appellants-accused on the allegations relating to\nfalsification of birth records for securing benefits and selections\nin age-restricted badminton tournaments.",
+      "example_id": "ner_2025_INSC_903_s0001",
+      "document_key": "2025_INSC_903",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0007",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 14,
+              "end": 26,
+              "text": "28 July 2025",
+              "labels": [
+                "DATE"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 140,
+              "end": 152,
+              "text": "order passed",
+              "labels": [
+                "SECTION"
+              ]
+            }
+          },
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 160,
+              "end": 170,
+              "text": "High Court",
+              "labels": [
+                "COURT"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2025_INSC_1040_s0000",
+    "data": {
+      "text": "8544 of 2024)\n25 August 2025\n[Vikram Nath* and Prasanna B.",
+      "example_id": "ner_2025_INSC_1040_s0000",
+      "document_key": "2025_INSC_1040",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0019",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 14,
+              "end": 28,
+              "text": "25 August 2025",
+              "labels": [
+                "DATE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2025_INSC_1417_s0001",
+    "data": {
+      "text": "259 of 2025)\n11 December 2025\n[Sanjay Karol and Vipul M.",
+      "example_id": "ner_2025_INSC_1417_s0001",
+      "document_key": "2025_INSC_1417",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0023",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 13,
+              "end": 29,
+              "text": "11 December 2025",
+              "labels": [
+                "DATE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ner_2025_INSC_1130_s0001",
+    "data": {
+      "text": "9418-9420 of 2016)\n19 September 2025\n[J.B.",
+      "example_id": "ner_2025_INSC_1130_s0001",
+      "document_key": "2025_INSC_1130",
+      "split": "test",
+      "annotation_status": "PROVISIONAL_HEURISTIC_UNVERIFIED",
+      "sampling_stratum": "PROVISIONAL_SUGGESTIONS",
+      "gold_sample_id": "gold_test_0031",
+      "assigned_annotator": "annotator_1"
+    },
+    "predictions": [
+      {
+        "model_version": "lawlingo_heuristic_suggestions_v1",
+        "result": [
+          {
+            "from_name": "label",
+            "to_name": "text",
+            "type": "labels",
+            "value": {
+              "start": 19,
+              "end": 36,
+              "text": "19 September 2025",
+              "labels": [
+                "DATE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

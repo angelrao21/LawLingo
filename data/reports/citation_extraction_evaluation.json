@@ -1,0 +1,59 @@
+{
+  "benchmark_summary": {
+    "total_sentences": 20,
+    "total_expected_citations": 34,
+    "total_extracted_citations": 34
+  },
+  "exact_raw_text_metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 34,
+    "fp": 0,
+    "fn": 0
+  },
+  "normalized_canonical_metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 34,
+    "fp": 0,
+    "fn": 0
+  },
+  "per_category_metrics": {
+    "CASE_CITATION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 9,
+      "fp": 0,
+      "fn": 0
+    },
+    "STATUTE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 10,
+      "fp": 0,
+      "fn": 0
+    },
+    "SECTION": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "corpus_matching_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "true_positives (exact match to corpus)": 6,
+    "true_negatives (correctly identified external precedent)": 3,
+    "false_positives (hallucinated match)": 0,
+    "false_negatives (missed corpus match)": 0
+  }
+}

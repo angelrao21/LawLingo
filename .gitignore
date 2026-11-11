@@ -1,0 +1,10 @@
+# Large generated retrieval indexes
+data/indexes/bm25/
+data/indexes/semantic/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# macOS files
+.DS_Store

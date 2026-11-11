@@ -1,0 +1,304 @@
+{
+  "production_corpus_status": {
+    "verified_parquet_path": "data/training/verified/ner_test_verified.parquet",
+    "annotation_pool_test_path": "data/annotation/ner/ner_test_tasks.parquet",
+    "verified_rows": 0,
+    "pool_rows": 1504,
+    "human_completed_count": 0,
+    "status": "NOT_EVALUABLE",
+    "reason": "Found 0 human-verified annotations in production test partitions. All records remain in unreviewed / provisional heuristic state."
+  },
+  "benchmark_fixture_status": {
+    "status": "EVALUATED_ON_CONTROLLED_VERIFIED_SLICE",
+    "sample_count": 5,
+    "model_checkpoint": "models/legal_ner_inlegalbert/best_tuned_checkpoint",
+    "device": "mps"
+  },
+  "exact_span_metrics": {
+    "overall_precision": 0.0,
+    "overall_recall": 0.0,
+    "overall_f1": 0.0,
+    "macro_f1": 0.0,
+    "true_positives": 0,
+    "total_predicted": 46,
+    "total_gold": 18,
+    "per_class": {
+      "DATE": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 1
+      },
+      "SECTION": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 4
+      },
+      "COURT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "STATUTE": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "PERSON": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "CASE_CITATION": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "LOCATION": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "ORGANIZATION": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      }
+    }
+  },
+  "lenient_span_metrics": {
+    "overall_precision": 0.2174,
+    "overall_recall": 0.5556,
+    "overall_f1": 0.3125,
+    "true_positives": 10,
+    "total_predicted": 46,
+    "total_gold": 18
+  },
+  "per_class_performance": {
+    "CASE_CITATION": {
+      "support": 2,
+      "predicted_count": 8,
+      "exact_precision": 0.0,
+      "exact_recall": 0.0,
+      "exact_f1": 0.0,
+      "lenient_precision": 0.25,
+      "lenient_recall": 1.0,
+      "lenient_f1": 0.4
+    },
+    "COURT": {
+      "support": 3,
+      "predicted_count": 8,
+      "exact_precision": 0.0,
+      "exact_recall": 0.0,
+      "exact_f1": 0.0,
+      "lenient_precision": 0.25,
+      "lenient_recall": 0.6667,
+      "lenient_f1": 0.3636
+    },
+    "DATE": {
+      "support": 1,
+      "predicted_count": 5,
+      "exact_precision": 0.0,
+      "exact_recall": 0.0,
+      "exact_f1": 0.0,
+      "lenient_precision": 0.2,
+      "lenient_recall": 1.0,
+      "lenient_f1": 0.3333
+    },
+    "LOCATION": {
+      "support": 2,
+      "predicted_count": 2,
+      "exact_precision": 0.0,
+      "exact_recall": 0.0,
+      "exact_f1": 0.0,
+      "lenient_precision": 0.0,
+      "lenient_recall": 0.0,
+      "lenient_f1": 0.0
+    },
+    "ORGANIZATION": {
+      "support": 2,
+      "predicted_count": 1,
+      "exact_precision": 0.0,
+      "exact_recall": 0.0,
+      "exact_f1": 0.0,
+      "lenient_precision": 0.0,
+      "lenient_recall": 0.0,
+      "lenient_f1": 0.0
+    },
+    "PERSON": {
+      "support": 2,
+      "predicted_count": 12,
+      "exact_precision": 0.0,
+      "exact_recall": 0.0,
+      "exact_f1": 0.0,
+      "lenient_precision": 0.1667,
+      "lenient_recall": 1.0,
+      "lenient_f1": 0.2857
+    },
+    "SECTION": {
+      "support": 4,
+      "predicted_count": 8,
+      "exact_precision": 0.0,
+      "exact_recall": 0.0,
+      "exact_f1": 0.0,
+      "lenient_precision": 0.25,
+      "lenient_recall": 0.5,
+      "lenient_f1": 0.3333
+    },
+    "STATUTE": {
+      "support": 2,
+      "predicted_count": 2,
+      "exact_precision": 0.0,
+      "exact_recall": 0.0,
+      "exact_f1": 0.0,
+      "lenient_precision": 0.5,
+      "lenient_recall": 0.5,
+      "lenient_f1": 0.5
+    }
+  },
+  "boundary_error_analysis": [
+    {
+      "class": "DATE",
+      "gold_span": "[101:114] '15 March 2024'",
+      "predicted_span": "[101:103] '15'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    },
+    {
+      "class": "COURT",
+      "gold_span": "[4:26] 'Supreme Court of India'",
+      "predicted_span": "[4:17] 'Supreme Court'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    },
+    {
+      "class": "PERSON",
+      "gold_span": "[0:20] 'Justice Sanjay Kumar'",
+      "predicted_span": "[0:7] 'Justice'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    },
+    {
+      "class": "PERSON",
+      "gold_span": "[25:47] 'Justice C.T. Ravikumar'",
+      "predicted_span": "[25:32] 'Justice'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    },
+    {
+      "class": "CASE_CITATION",
+      "gold_span": "[91:105] '2023 INSC 1004'",
+      "predicted_span": "[94:95] '3'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    },
+    {
+      "class": "SECTION",
+      "gold_span": "[62:88] 'Section 13(1)(d) r/w 13(2)'",
+      "predicted_span": "[79:80] 'r'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    },
+    {
+      "class": "STATUTE",
+      "gold_span": "[96:130] 'Prevention of Corruption Act, 1988'",
+      "predicted_span": "[126:130] '1988'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    },
+    {
+      "class": "CASE_CITATION",
+      "gold_span": "[3:19] 'AIR 1973 SC 1461'",
+      "predicted_span": "[12:14] 'SC'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    },
+    {
+      "class": "SECTION",
+      "gold_span": "[92:102] 'Article 14'",
+      "predicted_span": "[100:102] '14'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    },
+    {
+      "class": "COURT",
+      "gold_span": "[57:77] 'High Court of Bombay'",
+      "predicted_span": "[71:77] 'Bombay'",
+      "error_type": "BOUNDARY_OVERLAP_LENIENT_MATCH"
+    }
+  ],
+  "baseline_comparison": {
+    "baseline_name": "HeuristicLegalNERBaseline",
+    "metrics": {
+      "overall_precision": 1.0,
+      "overall_recall": 0.3889,
+      "overall_f1": 0.56,
+      "macro_f1": 0.3333,
+      "true_positives": 7,
+      "total_predicted": 7,
+      "total_gold": 18,
+      "per_class": {
+        "DATE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "SECTION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        },
+        "COURT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "STATUTE": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        },
+        "PERSON": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "LOCATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "CASE_CITATION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2
+        },
+        "ORGANIZATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      }
+    }
+  },
+  "profiling": {
+    "load_time_seconds": 0.5034,
+    "inference_time_seconds": 0.6476,
+    "latency_ms_per_doc": 129.53,
+    "peak_memory_mb": 669.86,
+    "confidence_distribution": {
+      "mean": 0.089,
+      "std": 0.0171,
+      "min": 0.0651,
+      "max": 0.1647,
+      "median": 0.0855,
+      "count": 128
+    }
+  }
+}

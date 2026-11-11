@@ -1,0 +1,225 @@
+{
+  "dataset_name": "Indian Supreme Court Judgments (AWS Open Data)",
+  "source_url": "https://registry.opendata.aws/indian-supreme-court-judgments/",
+  "years_selected": [
+    2023,
+    2024,
+    2025
+  ],
+  "total_judgments": 2535,
+  "year_breakdown": {
+    "2023": {
+      "year": "2023",
+      "total_judgments": 856,
+      "english_judgments": 856,
+      "date_range": {
+        "start": "01-02-2023",
+        "end": "31-10-2023"
+      },
+      "unique_courts": 1,
+      "courts_list": [
+        "Supreme Court of India"
+      ],
+      "unique_case_ids": 851,
+      "duplicate_case_ids": 5,
+      "duplicate_titles": 3,
+      "missing_counts": {
+        "title": 0,
+        "petitioner": 0,
+        "respondent": 0,
+        "description": 856,
+        "judge": 5,
+        "author_judge": 856,
+        "citation": 0,
+        "case_id": 0,
+        "cnr": 0,
+        "decision_date": 0,
+        "disposal_nature": 11,
+        "court": 0,
+        "available_languages": 0,
+        "year": 0,
+        "path": 0
+      },
+      "judgments_with_citations": 856,
+      "judgments_with_petitioner_respondent": 856,
+      "top_disposal_natures": {
+        "Appeal(s) allowed": 410,
+        "Dismissed": 204,
+        "Disposed off": 143,
+        "Case Partly allowed": 39,
+        "Directions issued": 19
+      },
+      "top_judges": {
+        "M.R. SHAH": 157,
+        "D.Y. CHANDRACHUD": 74,
+        "S. RAVINDRA BHAT": 72,
+        "BHUSHAN RAMKRISHNA GAVAI": 68,
+        "ABHAY S. OKA": 61
+      }
+    },
+    "2024": {
+      "year": "2024",
+      "total_judgments": 782,
+      "english_judgments": 782,
+      "date_range": {
+        "start": "01-02-2024",
+        "end": "31-07-2024"
+      },
+      "unique_courts": 1,
+      "courts_list": [
+        "Supreme Court of India"
+      ],
+      "unique_case_ids": 745,
+      "duplicate_case_ids": 37,
+      "duplicate_titles": 2,
+      "missing_counts": {
+        "title": 0,
+        "petitioner": 6,
+        "respondent": 6,
+        "description": 620,
+        "judge": 4,
+        "author_judge": 782,
+        "citation": 0,
+        "case_id": 37,
+        "cnr": 0,
+        "decision_date": 0,
+        "disposal_nature": 84,
+        "court": 0,
+        "available_languages": 162,
+        "year": 0,
+        "path": 0
+      },
+      "judgments_with_citations": 782,
+      "judgments_with_petitioner_respondent": 776,
+      "top_disposal_natures": {
+        "Appeal(s) allowed": 324,
+        "Dismissed": 164,
+        "Disposed off": 104,
+        "Unspecified / Blank": 84,
+        "Case Partly allowed": 43
+      },
+      "top_judges": {
+        "BHUSHAN RAMKRISHNA GAVAI": 83,
+        "VIKRAM NATH": 82,
+        "D.Y. CHANDRACHUD": 66,
+        "ABHAY S. OKA": 62,
+        "C.T. RAVIKUMAR": 41
+      }
+    },
+    "2025": {
+      "year": "2025",
+      "total_judgments": 897,
+      "english_judgments": 897,
+      "date_range": {
+        "start": "01-01-2025",
+        "end": "31-07-2025"
+      },
+      "unique_courts": 1,
+      "courts_list": [
+        "Supreme Court of India"
+      ],
+      "unique_case_ids": 894,
+      "duplicate_case_ids": 3,
+      "duplicate_titles": 2,
+      "missing_counts": {
+        "title": 0,
+        "petitioner": 11,
+        "respondent": 11,
+        "description": 141,
+        "judge": 1,
+        "author_judge": 897,
+        "citation": 0,
+        "case_id": 0,
+        "cnr": 0,
+        "decision_date": 0,
+        "disposal_nature": 47,
+        "court": 0,
+        "available_languages": 758,
+        "year": 0,
+        "path": 0
+      },
+      "judgments_with_citations": 897,
+      "judgments_with_petitioner_respondent": 886,
+      "top_disposal_natures": {
+        "Appeal(s) allowed": 418,
+        "Dismissed": 193,
+        "Disposed off": 152,
+        "Unspecified / Blank": 47,
+        "Case Partly allowed": 41
+      },
+      "top_judges": {
+        "VIKRAM NATH": 106,
+        "J.B. PARDIWALA": 96,
+        "ABHAY S. OKA": 79,
+        "SUDHANSHU DHULIA": 62,
+        "BHUSHAN RAMKRISHNA GAVAI": 58
+      }
+    }
+  },
+  "combined_missing_analysis": {
+    "title": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "petitioner": {
+      "count": 17,
+      "percentage": 0.67
+    },
+    "respondent": {
+      "count": 17,
+      "percentage": 0.67
+    },
+    "description": {
+      "count": 1617,
+      "percentage": 63.79
+    },
+    "judge": {
+      "count": 10,
+      "percentage": 0.39
+    },
+    "author_judge": {
+      "count": 2535,
+      "percentage": 100.0
+    },
+    "citation": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "case_id": {
+      "count": 37,
+      "percentage": 1.46
+    },
+    "cnr": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "decision_date": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "disposal_nature": {
+      "count": 142,
+      "percentage": 5.6
+    },
+    "court": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "available_languages": {
+      "count": 920,
+      "percentage": 36.29
+    },
+    "year": {
+      "count": 0,
+      "percentage": 0.0
+    },
+    "path": {
+      "count": 0,
+      "percentage": 0.0
+    }
+  },
+  "duplicate_analysis": {
+    "total_duplicate_case_ids": 46,
+    "total_duplicate_titles": 14
+  }
+}

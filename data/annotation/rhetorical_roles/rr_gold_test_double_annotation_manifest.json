@@ -1,0 +1,32 @@
+{
+  "dataset_name": "LawLingo Rhetorical Role Classification Gold Standard Double-Annotation Test Set",
+  "version": "1.0.0",
+  "total_records": 600,
+  "split": "test",
+  "source_split_size": 1870,
+  "sampling_strategy": "Stratified random sample (seed=42): 200 per year (2023, 2024, 2025) across positions 0-4",
+  "classification_paradigm": "Mutually Exclusive Single-Label Classification (verified_primary_label) with optional secondary_labels",
+  "canonical_classes": [
+    "FACTS",
+    "ISSUES",
+    "ARGUMENTS",
+    "EVIDENCE",
+    "REASONING",
+    "DECISION",
+    "PROCEDURAL"
+  ],
+  "double_annotation_protocol": {
+    "annotators_per_example": 2,
+    "adjudication_required": "When annotator_1_primary_label != annotator_2_primary_label",
+    "agreement_metrics": [
+      "Cohen's Kappa (nominal)",
+      "Accuracy / Exact Match",
+      "Per-Class F1"
+    ],
+    "target_agreement": ">= 0.80 Cohen's Kappa"
+  },
+  "files": {
+    "parquet": "data/annotation/rhetorical_roles/rr_gold_test_double_annotation.parquet",
+    "jsonl": "data/annotation/rhetorical_roles/rr_gold_test_double_annotation.jsonl"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "model_checkpoint": "models/rhetorical_roles_inlegalbert/dry_run_test/best_checkpoint",
+  "overall_metrics": {
+    "model_accuracy": 0.1429,
+    "model_macro_f1": 0.0357,
+    "model_weighted_f1": 0.0357,
+    "baseline_accuracy": 0.8571,
+    "baseline_macro_f1": 0.8095,
+    "baseline_weighted_f1": 0.8095
+  },
+  "per_class_comparison": {
+    "FACTS": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 1.0,
+      "baseline_precision": 1.0,
+      "baseline_recall": 1.0,
+      "support": 1
+    },
+    "ISSUES": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 0.0,
+      "baseline_precision": 0.0,
+      "baseline_recall": 0.0,
+      "support": 1
+    },
+    "ARGUMENTS": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 1.0,
+      "baseline_precision": 1.0,
+      "baseline_recall": 1.0,
+      "support": 1
+    },
+    "EVIDENCE": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 1.0,
+      "baseline_precision": 1.0,
+      "baseline_recall": 1.0,
+      "support": 1
+    },
+    "REASONING": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 0.6667,
+      "baseline_precision": 0.5,
+      "baseline_recall": 1.0,
+      "support": 1
+    },
+    "DECISION": {
+      "model_f1": 0.0,
+      "model_precision": 0.0,
+      "model_recall": 0.0,
+      "baseline_f1": 1.0,
+      "baseline_precision": 1.0,
+      "baseline_recall": 1.0,
+      "support": 1
+    },
+    "PROCEDURAL": {
+      "model_f1": 0.25,
+      "model_precision": 0.1429,
+      "model_recall": 1.0,
+      "baseline_f1": 1.0,
+      "baseline_precision": 1.0,
+      "baseline_recall": 1.0,
+      "support": 1
+    }
+  },
+  "confusion_matrix": {
+    "FACTS": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 1
+    },
+    "ISSUES": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 1
+    },
+    "ARGUMENTS": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 1
+    },
+    "EVIDENCE": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 1
+    },
+    "REASONING": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 1
+    },
+    "DECISION": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 1
+    },
+    "PROCEDURAL": {
+      "FACTS": 0,
+      "ISSUES": 0,
+      "ARGUMENTS": 0,
+      "EVIDENCE": 0,
+      "REASONING": 0,
+      "DECISION": 0,
+      "PROCEDURAL": 1
+    }
+  },
+  "weak_categories": [
+    {
+      "role": "FACTS",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Insufficient fine-tuning steps or discursive ambiguity"
+    },
+    {
+      "role": "ISSUES",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Insufficient fine-tuning steps or discursive ambiguity"
+    },
+    {
+      "role": "ARGUMENTS",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Insufficient fine-tuning steps or discursive ambiguity"
+    },
+    {
+      "role": "EVIDENCE",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Insufficient fine-tuning steps or discursive ambiguity"
+    },
+    {
+      "role": "REASONING",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Insufficient fine-tuning steps or discursive ambiguity"
+    },
+    {
+      "role": "DECISION",
+      "f1": 0.0,
+      "support": 1,
+      "reason": "Insufficient fine-tuning steps or discursive ambiguity"
+    },
+    {
+      "role": "PROCEDURAL",
+      "f1": 0.25,
+      "support": 1,
+      "reason": "Insufficient fine-tuning steps or discursive ambiguity"
+    }
+  ],
+  "error_analysis_cases": [
+    {
+      "example_id": "rr_eval_01",
+      "gold_role": "PROCEDURAL",
+      "model_predicted": "PROCEDURAL",
+      "baseline_predicted": "PROCEDURAL",
+      "model_correct": true,
+      "baseline_correct": true,
+      "text_snippet": "CRIMINAL APPELLATE JURISDICTION: Criminal Appeal No. 1204 of 2024. [HON'BLE MR. JUSTICE B.R. GAVAI AND HON'BLE MR. JUSTICE SANDEEP MEHTA, JJ..."
+    },
+    {
+      "example_id": "rr_eval_02",
+      "gold_role": "FACTS",
+      "model_predicted": "PROCEDURAL",
+      "baseline_predicted": "FACTS",
+      "model_correct": false,
+      "baseline_correct": true,
+      "text_snippet": "The prosecution case, in brief, is that on 12.04.2018, the deceased was traveling on his motorcycle when the accused persons intercepted him..."
+    },
+    {
+      "example_id": "rr_eval_03",
+      "gold_role": "ISSUES",
+      "model_predicted": "PROCEDURAL",
+      "baseline_predicted": "REASONING",
+      "model_correct": false,
+      "baseline_correct": false,
+      "text_snippet": "The core question for determination before this Court is whether sanction under Section 19 of the Prevention of Corruption Act was an indisp..."
+    },
+    {
+      "example_id": "rr_eval_04",
+      "gold_role": "ARGUMENTS",
+      "model_predicted": "PROCEDURAL",
+      "baseline_predicted": "ARGUMENTS",
+      "model_correct": false,
+      "baseline_correct": true,
+      "text_snippet": "Learned Senior Counsel appearing for the appellant vehemently contended that the High Court committed a manifest illegality in reversing the..."
+    },
+    {
+      "example_id": "rr_eval_05",
+      "gold_role": "EVIDENCE",
+      "model_predicted": "PROCEDURAL",
+      "baseline_predicted": "EVIDENCE",
+      "model_correct": false,
+      "baseline_correct": true,
+      "text_snippet": "PW-2, the eye-witness, categorically stated in his deposition that he was present at the spot. His testimony is fully corroborated by the po..."
+    },
+    {
+      "example_id": "rr_eval_06",
+      "gold_role": "REASONING",
+      "model_predicted": "PROCEDURAL",
+      "baseline_predicted": "REASONING",
+      "model_correct": false,
+      "baseline_correct": true,
+      "text_snippet": "A statutory provision conferring discretionary power must be construed in light of Article 14 of the Constitution. An arbitrary exercise of ..."
+    },
+    {
+      "example_id": "rr_eval_07",
+      "gold_role": "DECISION",
+      "model_predicted": "PROCEDURAL",
+      "baseline_predicted": "DECISION",
+      "model_correct": false,
+      "baseline_correct": true,
+      "text_snippet": "Held: In the result, the criminal appeal is allowed. The judgment and order of conviction passed by the High Court is set aside, and the app..."
+    }
+  ]
+}

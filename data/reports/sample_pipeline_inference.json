@@ -1,0 +1,6542 @@
+[
+  {
+    "document_id": "2024_INSC_CRIMINAL_APPEAL_1204",
+    "metadata": {
+      "year": 2024,
+      "type": "Criminal Appeal",
+      "jurisdiction": "Supreme Court of India"
+    },
+    "total_paragraphs": 7,
+    "role_distribution_summary": {
+      "PROCEDURAL": 3,
+      "ARGUMENTS": 3,
+      "EVIDENCE": 1
+    },
+    "paragraphs": [
+      {
+        "paragraph_index": 0,
+        "char_start": 0,
+        "char_end": 139,
+        "text": "IN THE SUPREME COURT OF INDIA\nCRIMINAL APPELLATE JURISDICTION\nCriminal Appeal No. 1204 of 2024\n(Arising out of SLP (Crl.) No. 8921 of 2023)",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1561,
+          "distribution": {
+            "FACTS": 0.1373,
+            "ISSUES": 0.1384,
+            "ARGUMENTS": 0.1465,
+            "EVIDENCE": 0.135,
+            "REASONING": 0.1391,
+            "DECISION": 0.1475,
+            "PROCEDURAL": 0.1561
+          }
+        },
+        "entities": [
+          {
+            "label": "COURT",
+            "text": "SUPREME COURT",
+            "start_char": 7,
+            "end_char": 20,
+            "confidence": 0.0856,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "INDIA",
+            "start_char": 24,
+            "end_char": 29,
+            "confidence": 0.0852,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "CRIMINAL",
+            "start_char": 30,
+            "end_char": 38,
+            "confidence": 0.0766,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "APPELLATE",
+            "start_char": 39,
+            "end_char": 48,
+            "confidence": 0.0851,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Criminal",
+            "start_char": 62,
+            "end_char": 70,
+            "confidence": 0.0896,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Appeal",
+            "start_char": 71,
+            "end_char": 77,
+            "confidence": 0.0944,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "No",
+            "start_char": 78,
+            "end_char": 80,
+            "confidence": 0.0951,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "120",
+            "start_char": 82,
+            "end_char": 85,
+            "confidence": 0.0915,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "4",
+            "start_char": 85,
+            "end_char": 86,
+            "confidence": 0.0933,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "202",
+            "start_char": 90,
+            "end_char": 93,
+            "confidence": 0.0818,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "4",
+            "start_char": 93,
+            "end_char": 94,
+            "confidence": 0.0879,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "SL",
+            "start_char": 111,
+            "end_char": 113,
+            "confidence": 0.078,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "Cr",
+            "start_char": 116,
+            "end_char": 118,
+            "confidence": 0.0781,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "l",
+            "start_char": 118,
+            "end_char": 119,
+            "confidence": 0.0645,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "No",
+            "start_char": 122,
+            "end_char": 124,
+            "confidence": 0.0698,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "89",
+            "start_char": 126,
+            "end_char": 128,
+            "confidence": 0.0623,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "21",
+            "start_char": 128,
+            "end_char": 130,
+            "confidence": 0.063,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "202",
+            "start_char": 134,
+            "end_char": 137,
+            "confidence": 0.0632,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "3",
+            "start_char": 137,
+            "end_char": 138,
+            "confidence": 0.0622,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 1,
+        "char_start": 141,
+        "char_end": 371,
+        "text": "[HON'BLE MR. JUSTICE SANJAY KISHAN KAUL AND HON'BLE MR. JUSTICE SUDHANSHU DHULIA, JJ.]\nAppearances:\nMr. Kapil Sibal, Senior Advocate, for the Appellant.\nMr. Tushar Mehta, Solicitor General, for the Respondent State of Maharashtra.",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1628,
+          "distribution": {
+            "FACTS": 0.1363,
+            "ISSUES": 0.1397,
+            "ARGUMENTS": 0.1454,
+            "EVIDENCE": 0.1375,
+            "REASONING": 0.1366,
+            "DECISION": 0.1418,
+            "PROCEDURAL": 0.1628
+          }
+        },
+        "entities": [
+          {
+            "label": "ORGANIZATION",
+            "text": "[",
+            "start_char": 141,
+            "end_char": 142,
+            "confidence": 0.0933,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "HON",
+            "start_char": 142,
+            "end_char": 145,
+            "confidence": 0.0789,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "B",
+            "start_char": 146,
+            "end_char": 147,
+            "confidence": 0.0728,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "LE",
+            "start_char": 147,
+            "end_char": 149,
+            "confidence": 0.0713,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "MR",
+            "start_char": 150,
+            "end_char": 152,
+            "confidence": 0.0826,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 154,
+            "end_char": 161,
+            "confidence": 0.1542,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "SANJAY",
+            "start_char": 162,
+            "end_char": 168,
+            "confidence": 0.0745,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "KI",
+            "start_char": 169,
+            "end_char": 171,
+            "confidence": 0.0656,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "SHAN KAUL",
+            "start_char": 171,
+            "end_char": 180,
+            "confidence": 0.0762,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "AND",
+            "start_char": 181,
+            "end_char": 184,
+            "confidence": 0.0765,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "HON",
+            "start_char": 185,
+            "end_char": 188,
+            "confidence": 0.0825,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "B",
+            "start_char": 189,
+            "end_char": 190,
+            "confidence": 0.0703,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "LE",
+            "start_char": 190,
+            "end_char": 192,
+            "confidence": 0.0677,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "MR",
+            "start_char": 193,
+            "end_char": 195,
+            "confidence": 0.0736,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 197,
+            "end_char": 204,
+            "confidence": 0.1463,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "SUD",
+            "start_char": 205,
+            "end_char": 208,
+            "confidence": 0.067,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "HAN",
+            "start_char": 208,
+            "end_char": 211,
+            "confidence": 0.0671,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "SHU",
+            "start_char": 211,
+            "end_char": 214,
+            "confidence": 0.0652,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "DH",
+            "start_char": 215,
+            "end_char": 217,
+            "confidence": 0.0679,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "ULIA",
+            "start_char": 217,
+            "end_char": 221,
+            "confidence": 0.0686,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "JJ",
+            "start_char": 223,
+            "end_char": 225,
+            "confidence": 0.0677,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Mr",
+            "start_char": 241,
+            "end_char": 243,
+            "confidence": 0.0734,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Kapil Sibal",
+            "start_char": 245,
+            "end_char": 256,
+            "confidence": 0.0753,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Advocate",
+            "start_char": 265,
+            "end_char": 273,
+            "confidence": 0.0773,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "for",
+            "start_char": 275,
+            "end_char": 278,
+            "confidence": 0.0659,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "App",
+            "start_char": 283,
+            "end_char": 286,
+            "confidence": 0.0835,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "ellant",
+            "start_char": 286,
+            "end_char": 292,
+            "confidence": 0.0827,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Mr",
+            "start_char": 294,
+            "end_char": 296,
+            "confidence": 0.071,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "Tu",
+            "start_char": 298,
+            "end_char": 300,
+            "confidence": 0.0694,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "sha",
+            "start_char": 300,
+            "end_char": 303,
+            "confidence": 0.067,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "r Me",
+            "start_char": 303,
+            "end_char": 307,
+            "confidence": 0.066,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "hta",
+            "start_char": 307,
+            "end_char": 310,
+            "confidence": 0.0721,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Solicitor",
+            "start_char": 312,
+            "end_char": 321,
+            "confidence": 0.0901,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Respond",
+            "start_char": 339,
+            "end_char": 346,
+            "confidence": 0.0652,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Maharashtra",
+            "start_char": 359,
+            "end_char": 370,
+            "confidence": 0.0719,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 2,
+        "char_start": 373,
+        "char_end": 681,
+        "text": "The factual background of the case is that on 14 August 2018, the Central Bureau of Investigation registered FIR under Section 120B r/w Section 420 of the Indian Penal Code against the appellant. The allegations pertain to alleged financial irregularities in the allocation of government contracts at Mumbai.",
+        "rhetorical_role": {
+          "primary_role": "ARGUMENTS",
+          "confidence": 0.1505,
+          "distribution": {
+            "FACTS": 0.1384,
+            "ISSUES": 0.1383,
+            "ARGUMENTS": 0.1505,
+            "EVIDENCE": 0.1419,
+            "REASONING": 0.14,
+            "DECISION": 0.1411,
+            "PROCEDURAL": 0.1497
+          }
+        },
+        "entities": [
+          {
+            "label": "DATE",
+            "text": "on 14 August 2018",
+            "start_char": 416,
+            "end_char": 433,
+            "confidence": 0.0913,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Bureau",
+            "start_char": 447,
+            "end_char": 453,
+            "confidence": 0.0864,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "FIR",
+            "start_char": 482,
+            "end_char": 485,
+            "confidence": 0.0794,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Section 120",
+            "start_char": 492,
+            "end_char": 503,
+            "confidence": 0.1063,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "B",
+            "start_char": 503,
+            "end_char": 504,
+            "confidence": 0.0712,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "r",
+            "start_char": 505,
+            "end_char": 506,
+            "confidence": 0.0736,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "420",
+            "start_char": 517,
+            "end_char": 520,
+            "confidence": 0.0781,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "Indian",
+            "start_char": 528,
+            "end_char": 534,
+            "confidence": 0.0725,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "Penal",
+            "start_char": 535,
+            "end_char": 540,
+            "confidence": 0.0746,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "Code",
+            "start_char": 541,
+            "end_char": 545,
+            "confidence": 0.0646,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "app",
+            "start_char": 558,
+            "end_char": 561,
+            "confidence": 0.0866,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "ellant",
+            "start_char": 561,
+            "end_char": 567,
+            "confidence": 0.0844,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "financial",
+            "start_char": 604,
+            "end_char": 613,
+            "confidence": 0.0863,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "allocation",
+            "start_char": 636,
+            "end_char": 646,
+            "confidence": 0.0818,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "government",
+            "start_char": 650,
+            "end_char": 660,
+            "confidence": 0.0807,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Mumbai",
+            "start_char": 674,
+            "end_char": 680,
+            "confidence": 0.0691,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": [
+          {
+            "citation_type": "SECTION",
+            "subtype": "SECTION",
+            "matched_text": "Section 120B",
+            "normalized_text": "Section 120B",
+            "start_char": 492,
+            "end_char": 504,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "provision_type": "Section",
+              "number": "120B",
+              "is_multiple": false
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          },
+          {
+            "citation_type": "SECTION",
+            "subtype": "SECTION",
+            "matched_text": "Section 420",
+            "normalized_text": "Section 420",
+            "start_char": 509,
+            "end_char": 520,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "provision_type": "Section",
+              "number": "420",
+              "is_multiple": false
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          }
+        ]
+      },
+      {
+        "paragraph_index": 3,
+        "char_start": 683,
+        "char_end": 974,
+        "text": "The central issue for determination before this Court is whether the High Court of Bombay was justified in declining pre-arrest bail under Section 438 of the Code of Criminal Procedure, having regard to the principles governing personal liberty under Article 21 of the Constitution of India.",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1509,
+          "distribution": {
+            "FACTS": 0.1333,
+            "ISSUES": 0.1392,
+            "ARGUMENTS": 0.1477,
+            "EVIDENCE": 0.1422,
+            "REASONING": 0.1414,
+            "DECISION": 0.1455,
+            "PROCEDURAL": 0.1509
+          }
+        },
+        "entities": [
+          {
+            "label": "COURT",
+            "text": "High Court",
+            "start_char": 752,
+            "end_char": 762,
+            "confidence": 0.0986,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "Bombay",
+            "start_char": 766,
+            "end_char": 772,
+            "confidence": 0.0856,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "justified",
+            "start_char": 777,
+            "end_char": 786,
+            "confidence": 0.0801,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "pre",
+            "start_char": 800,
+            "end_char": 803,
+            "confidence": 0.0962,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "438",
+            "start_char": 830,
+            "end_char": 833,
+            "confidence": 0.1128,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "Code",
+            "start_char": 841,
+            "end_char": 845,
+            "confidence": 0.0843,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Criminal",
+            "start_char": 849,
+            "end_char": 857,
+            "confidence": 0.0751,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "liberty",
+            "start_char": 920,
+            "end_char": 927,
+            "confidence": 0.0752,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Article",
+            "start_char": 934,
+            "end_char": 941,
+            "confidence": 0.1445,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "21",
+            "start_char": 942,
+            "end_char": 944,
+            "confidence": 0.0715,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "India",
+            "start_char": 968,
+            "end_char": 973,
+            "confidence": 0.0666,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": [
+          {
+            "citation_type": "SECTION",
+            "subtype": "SECTION",
+            "matched_text": "Section 438",
+            "normalized_text": "Section 438",
+            "start_char": 822,
+            "end_char": 833,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "provision_type": "Section",
+              "number": "438",
+              "is_multiple": false
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          },
+          {
+            "citation_type": "SECTION",
+            "subtype": "ARTICLE",
+            "matched_text": "Article 21",
+            "normalized_text": "Article 21",
+            "start_char": 934,
+            "end_char": 944,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "provision_type": "Article",
+              "number": "21",
+              "is_multiple": false,
+              "parent_statute": "Constitution of India",
+              "parent_statute_span": [
+                952,
+                973
+              ]
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          },
+          {
+            "citation_type": "STATUTE",
+            "subtype": "CONSTITUTION",
+            "matched_text": "Constitution of India",
+            "normalized_text": "Constitution of India",
+            "start_char": 952,
+            "end_char": 973,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "act_name": "Constitution of India",
+              "year": 1950,
+              "is_constitution": true
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          }
+        ]
+      },
+      {
+        "paragraph_index": 4,
+        "char_start": 976,
+        "char_end": 1291,
+        "text": "Learned Senior Counsel appearing for the appellant vehemently argued that the entire case is based on documentary evidence which is already in the custody of the investigating agency. It was further submitted that the appellant has cooperated with the investigation on every occasion and there is no risk of flight.",
+        "rhetorical_role": {
+          "primary_role": "ARGUMENTS",
+          "confidence": 0.1554,
+          "distribution": {
+            "FACTS": 0.1392,
+            "ISSUES": 0.1327,
+            "ARGUMENTS": 0.1554,
+            "EVIDENCE": 0.1422,
+            "REASONING": 0.1381,
+            "DECISION": 0.1418,
+            "PROCEDURAL": 0.1508
+          }
+        },
+        "entities": [
+          {
+            "label": "PERSON",
+            "text": "Senior",
+            "start_char": 984,
+            "end_char": 990,
+            "confidence": 0.0943,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "app",
+            "start_char": 1017,
+            "end_char": 1020,
+            "confidence": 0.0858,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "ellant",
+            "start_char": 1020,
+            "end_char": 1026,
+            "confidence": 0.0815,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "already",
+            "start_char": 1108,
+            "end_char": 1115,
+            "confidence": 0.0796,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "agency",
+            "start_char": 1152,
+            "end_char": 1158,
+            "confidence": 0.0806,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "app",
+            "start_char": 1194,
+            "end_char": 1197,
+            "confidence": 0.0841,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "ellant",
+            "start_char": 1197,
+            "end_char": 1203,
+            "confidence": 0.0824,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "every",
+            "start_char": 1245,
+            "end_char": 1250,
+            "confidence": 0.0718,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "occasion",
+            "start_char": 1251,
+            "end_char": 1259,
+            "confidence": 0.0656,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "no",
+            "start_char": 1273,
+            "end_char": 1275,
+            "confidence": 0.0768,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "risk",
+            "start_char": 1276,
+            "end_char": 1280,
+            "confidence": 0.0864,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 5,
+        "char_start": 1293,
+        "char_end": 1550,
+        "text": "PW-1 in his cross-examination categorically conceded that the payments were authorized by the departmental committee and there is no evidence of kickbacks. The forensic audit report Exhibit P-15 also does not attribute any forged signature to the appellant.",
+        "rhetorical_role": {
+          "primary_role": "EVIDENCE",
+          "confidence": 0.1519,
+          "distribution": {
+            "FACTS": 0.1402,
+            "ISSUES": 0.1307,
+            "ARGUMENTS": 0.1496,
+            "EVIDENCE": 0.1519,
+            "REASONING": 0.139,
+            "DECISION": 0.1426,
+            "PROCEDURAL": 0.146
+          }
+        },
+        "entities": [
+          {
+            "label": "PERSON",
+            "text": "P",
+            "start_char": 1293,
+            "end_char": 1294,
+            "confidence": 0.0809,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "1",
+            "start_char": 1296,
+            "end_char": 1297,
+            "confidence": 0.0841,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "cat",
+            "start_char": 1323,
+            "end_char": 1326,
+            "confidence": 0.0707,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "conceded",
+            "start_char": 1337,
+            "end_char": 1345,
+            "confidence": 0.0818,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "authorized",
+            "start_char": 1369,
+            "end_char": 1379,
+            "confidence": 0.0849,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "committee",
+            "start_char": 1400,
+            "end_char": 1409,
+            "confidence": 0.0735,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "no evidence",
+            "start_char": 1423,
+            "end_char": 1434,
+            "confidence": 0.0823,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "forensic",
+            "start_char": 1453,
+            "end_char": 1461,
+            "confidence": 0.0884,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "15",
+            "start_char": 1485,
+            "end_char": 1487,
+            "confidence": 0.0766,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "signature",
+            "start_char": 1523,
+            "end_char": 1532,
+            "confidence": 0.0846,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "app",
+            "start_char": 1540,
+            "end_char": 1543,
+            "confidence": 0.0811,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "ellant",
+            "start_char": 1543,
+            "end_char": 1549,
+            "confidence": 0.0895,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 6,
+        "char_start": 1552,
+        "char_end": 1871,
+        "text": "It is well settled law as laid down in 2023 INSC 1004 and AIR 1973 SC 1461 that the power to grant anticipatory bail is an instrument of personal liberty and must not be exercised in an arbitrary manner. When custodial interrogation is not required, incarceration prior to conviction works as an unwarranted punishment.",
+        "rhetorical_role": {
+          "primary_role": "ARGUMENTS",
+          "confidence": 0.1486,
+          "distribution": {
+            "FACTS": 0.1327,
+            "ISSUES": 0.1411,
+            "ARGUMENTS": 0.1486,
+            "EVIDENCE": 0.145,
+            "REASONING": 0.1408,
+            "DECISION": 0.144,
+            "PROCEDURAL": 0.1477
+          }
+        },
+        "entities": [
+          {
+            "label": "COURT",
+            "text": "well",
+            "start_char": 1558,
+            "end_char": 1562,
+            "confidence": 0.0774,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "law",
+            "start_char": 1571,
+            "end_char": 1574,
+            "confidence": 0.0763,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "202",
+            "start_char": 1591,
+            "end_char": 1594,
+            "confidence": 0.0773,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "3 INS",
+            "start_char": 1594,
+            "end_char": 1599,
+            "confidence": 0.0765,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "C",
+            "start_char": 1599,
+            "end_char": 1600,
+            "confidence": 0.0767,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "100",
+            "start_char": 1601,
+            "end_char": 1604,
+            "confidence": 0.0689,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "4",
+            "start_char": 1604,
+            "end_char": 1605,
+            "confidence": 0.075,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "AIR",
+            "start_char": 1610,
+            "end_char": 1613,
+            "confidence": 0.103,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "1973",
+            "start_char": 1614,
+            "end_char": 1618,
+            "confidence": 0.0797,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "SC",
+            "start_char": 1619,
+            "end_char": 1621,
+            "confidence": 0.1012,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "1",
+            "start_char": 1625,
+            "end_char": 1626,
+            "confidence": 0.064,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "power",
+            "start_char": 1636,
+            "end_char": 1641,
+            "confidence": 0.0867,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "grant",
+            "start_char": 1645,
+            "end_char": 1650,
+            "confidence": 0.0754,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "anti",
+            "start_char": 1651,
+            "end_char": 1655,
+            "confidence": 0.0846,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "ci",
+            "start_char": 1655,
+            "end_char": 1657,
+            "confidence": 0.0732,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "pa",
+            "start_char": 1657,
+            "end_char": 1659,
+            "confidence": 0.0778,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "personal",
+            "start_char": 1689,
+            "end_char": 1697,
+            "confidence": 0.0687,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "liberty",
+            "start_char": 1698,
+            "end_char": 1705,
+            "confidence": 0.0749,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "must",
+            "start_char": 1710,
+            "end_char": 1714,
+            "confidence": 0.0637,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "cu",
+            "start_char": 1761,
+            "end_char": 1763,
+            "confidence": 0.0718,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "sto",
+            "start_char": 1763,
+            "end_char": 1766,
+            "confidence": 0.0771,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "required",
+            "start_char": 1792,
+            "end_char": 1800,
+            "confidence": 0.0632,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "inca",
+            "start_char": 1802,
+            "end_char": 1806,
+            "confidence": 0.0838,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "rce",
+            "start_char": 1806,
+            "end_char": 1809,
+            "confidence": 0.1001,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "ration",
+            "start_char": 1809,
+            "end_char": 1815,
+            "confidence": 0.0826,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "conviction",
+            "start_char": 1825,
+            "end_char": 1835,
+            "confidence": 0.0911,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "works",
+            "start_char": 1836,
+            "end_char": 1841,
+            "confidence": 0.072,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "war",
+            "start_char": 1850,
+            "end_char": 1853,
+            "confidence": 0.067,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "rant",
+            "start_char": 1853,
+            "end_char": 1857,
+            "confidence": 0.0678,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "punishment",
+            "start_char": 1860,
+            "end_char": 1870,
+            "confidence": 0.0769,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": [
+          {
+            "citation_type": "CASE_CITATION",
+            "subtype": "NEUTRAL",
+            "matched_text": "2023 INSC 1004",
+            "normalized_text": "2023 INSC 1004",
+            "start_char": 1591,
+            "end_char": 1605,
+            "match_status": "MATCHED_EXACT",
+            "metadata": {
+              "year": 2023,
+              "journal": "INSC",
+              "number": 1004,
+              "document_key_candidate": "2023_INSC_1004"
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          },
+          {
+            "citation_type": "CASE_CITATION",
+            "subtype": "AIR",
+            "matched_text": "AIR 1973 SC 1461",
+            "normalized_text": "AIR 1973 SC 1461",
+            "start_char": 1610,
+            "end_char": 1626,
+            "match_status": "NOT_IN_CORPUS",
+            "metadata": {
+              "year": 1973,
+              "journal": "AIR",
+              "court": "SC",
+              "page": 1461
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          }
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "label": "COURT",
+        "text": "SUPREME COURT",
+        "normalized_text": "SUPREME COURT",
+        "start_char": 7,
+        "end_char": 20,
+        "confidence": 0.0856,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "INDIA",
+        "normalized_text": "INDIA",
+        "start_char": 24,
+        "end_char": 29,
+        "confidence": 0.0852,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "CRIMINAL",
+        "normalized_text": "CRIMINAL",
+        "start_char": 30,
+        "end_char": 38,
+        "confidence": 0.0766,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "APPELLATE",
+        "normalized_text": "APPELLATE",
+        "start_char": 39,
+        "end_char": 48,
+        "confidence": 0.0851,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "Criminal",
+        "normalized_text": "Criminal",
+        "start_char": 62,
+        "end_char": 70,
+        "confidence": 0.0896,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "Appeal",
+        "normalized_text": "Appeal",
+        "start_char": 71,
+        "end_char": 77,
+        "confidence": 0.0944,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "No",
+        "normalized_text": "No",
+        "start_char": 78,
+        "end_char": 80,
+        "confidence": 0.0951,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "120",
+        "normalized_text": "120",
+        "start_char": 82,
+        "end_char": 85,
+        "confidence": 0.0915,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "4",
+        "normalized_text": "4",
+        "start_char": 85,
+        "end_char": 86,
+        "confidence": 0.0933,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "DATE",
+        "text": "202",
+        "normalized_text": "202",
+        "start_char": 90,
+        "end_char": 93,
+        "confidence": 0.0818,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "4",
+        "normalized_text": "4",
+        "start_char": 93,
+        "end_char": 94,
+        "confidence": 0.0879,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "SL",
+        "normalized_text": "SL",
+        "start_char": 111,
+        "end_char": 113,
+        "confidence": 0.078,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "Cr",
+        "normalized_text": "Cr",
+        "start_char": 116,
+        "end_char": 118,
+        "confidence": 0.0781,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "l",
+        "normalized_text": "l",
+        "start_char": 118,
+        "end_char": 119,
+        "confidence": 0.0645,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "No",
+        "normalized_text": "No",
+        "start_char": 122,
+        "end_char": 124,
+        "confidence": 0.0698,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "89",
+        "normalized_text": "89",
+        "start_char": 126,
+        "end_char": 128,
+        "confidence": 0.0623,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "21",
+        "normalized_text": "21",
+        "start_char": 128,
+        "end_char": 130,
+        "confidence": 0.063,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "202",
+        "normalized_text": "202",
+        "start_char": 134,
+        "end_char": 137,
+        "confidence": 0.0632,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "3",
+        "normalized_text": "3",
+        "start_char": 137,
+        "end_char": 138,
+        "confidence": 0.0622,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "[",
+        "normalized_text": "[",
+        "start_char": 141,
+        "end_char": 142,
+        "confidence": 0.0933,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "HON",
+        "normalized_text": "HON",
+        "start_char": 142,
+        "end_char": 145,
+        "confidence": 0.0789,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "B",
+        "normalized_text": "B",
+        "start_char": 146,
+        "end_char": 147,
+        "confidence": 0.0728,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "DATE",
+        "text": "LE",
+        "normalized_text": "LE",
+        "start_char": 147,
+        "end_char": 149,
+        "confidence": 0.0713,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "MR",
+        "normalized_text": "MR",
+        "start_char": 150,
+        "end_char": 152,
+        "confidence": 0.0826,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "JUSTICE",
+        "normalized_text": "JUSTICE",
+        "start_char": 154,
+        "end_char": 161,
+        "confidence": 0.1542,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "SANJAY",
+        "normalized_text": "SANJAY",
+        "start_char": 162,
+        "end_char": 168,
+        "confidence": 0.0745,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "KI",
+        "normalized_text": "KI",
+        "start_char": 169,
+        "end_char": 171,
+        "confidence": 0.0656,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "SHAN KAUL",
+        "normalized_text": "SHAN KAUL",
+        "start_char": 171,
+        "end_char": 180,
+        "confidence": 0.0762,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "AND",
+        "normalized_text": "AND",
+        "start_char": 181,
+        "end_char": 184,
+        "confidence": 0.0765,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "HON",
+        "normalized_text": "HON",
+        "start_char": 185,
+        "end_char": 188,
+        "confidence": 0.0825,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "B",
+        "normalized_text": "B",
+        "start_char": 189,
+        "end_char": 190,
+        "confidence": 0.0703,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "LE",
+        "normalized_text": "LE",
+        "start_char": 190,
+        "end_char": 192,
+        "confidence": 0.0677,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "MR",
+        "normalized_text": "MR",
+        "start_char": 193,
+        "end_char": 195,
+        "confidence": 0.0736,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "JUSTICE",
+        "normalized_text": "JUSTICE",
+        "start_char": 197,
+        "end_char": 204,
+        "confidence": 0.1463,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "SUD",
+        "normalized_text": "SUD",
+        "start_char": 205,
+        "end_char": 208,
+        "confidence": 0.067,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "HAN",
+        "normalized_text": "HAN",
+        "start_char": 208,
+        "end_char": 211,
+        "confidence": 0.0671,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "SHU",
+        "normalized_text": "SHU",
+        "start_char": 211,
+        "end_char": 214,
+        "confidence": 0.0652,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "DH",
+        "normalized_text": "DH",
+        "start_char": 215,
+        "end_char": 217,
+        "confidence": 0.0679,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "ULIA",
+        "normalized_text": "ULIA",
+        "start_char": 217,
+        "end_char": 221,
+        "confidence": 0.0686,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "JJ",
+        "normalized_text": "JJ",
+        "start_char": 223,
+        "end_char": 225,
+        "confidence": 0.0677,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "Mr",
+        "normalized_text": "Mr",
+        "start_char": 241,
+        "end_char": 243,
+        "confidence": 0.0734,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "Kapil Sibal",
+        "normalized_text": "Kapil Sibal",
+        "start_char": 245,
+        "end_char": 256,
+        "confidence": 0.0753,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "Advocate",
+        "normalized_text": "Advocate",
+        "start_char": 265,
+        "end_char": 273,
+        "confidence": 0.0773,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "for",
+        "normalized_text": "for",
+        "start_char": 275,
+        "end_char": 278,
+        "confidence": 0.0659,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "App",
+        "normalized_text": "App",
+        "start_char": 283,
+        "end_char": 286,
+        "confidence": 0.0835,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "ellant",
+        "normalized_text": "ellant",
+        "start_char": 286,
+        "end_char": 292,
+        "confidence": 0.0827,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "Mr",
+        "normalized_text": "Mr",
+        "start_char": 294,
+        "end_char": 296,
+        "confidence": 0.071,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "Tu",
+        "normalized_text": "Tu",
+        "start_char": 298,
+        "end_char": 300,
+        "confidence": 0.0694,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "sha",
+        "normalized_text": "sha",
+        "start_char": 300,
+        "end_char": 303,
+        "confidence": 0.067,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "r Me",
+        "normalized_text": "r Me",
+        "start_char": 303,
+        "end_char": 307,
+        "confidence": 0.066,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "hta",
+        "normalized_text": "hta",
+        "start_char": 307,
+        "end_char": 310,
+        "confidence": 0.0721,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "Solicitor",
+        "normalized_text": "Solicitor",
+        "start_char": 312,
+        "end_char": 321,
+        "confidence": 0.0901,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "Respond",
+        "normalized_text": "Respond",
+        "start_char": 339,
+        "end_char": 346,
+        "confidence": 0.0652,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "Maharashtra",
+        "normalized_text": "Maharashtra",
+        "start_char": 359,
+        "end_char": 370,
+        "confidence": 0.0719,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "DATE",
+        "text": "on 14 August 2018",
+        "normalized_text": "on 14 August 2018",
+        "start_char": 416,
+        "end_char": 433,
+        "confidence": 0.0913,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "Bureau",
+        "normalized_text": "Bureau",
+        "start_char": 447,
+        "end_char": 453,
+        "confidence": 0.0864,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "FIR",
+        "normalized_text": "FIR",
+        "start_char": 482,
+        "end_char": 485,
+        "confidence": 0.0794,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "Section 120B",
+        "normalized_text": "Section 120B",
+        "start_char": 492,
+        "end_char": 504,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "UNMATCHED"
+      },
+      {
+        "label": "SECTION",
+        "text": "r",
+        "normalized_text": "r",
+        "start_char": 505,
+        "end_char": 506,
+        "confidence": 0.0736,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "Section 420",
+        "normalized_text": "Section 420",
+        "start_char": 509,
+        "end_char": 520,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "UNMATCHED"
+      },
+      {
+        "label": "COURT",
+        "text": "Indian",
+        "normalized_text": "Indian",
+        "start_char": 528,
+        "end_char": 534,
+        "confidence": 0.0725,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "Penal",
+        "normalized_text": "Penal",
+        "start_char": 535,
+        "end_char": 540,
+        "confidence": 0.0746,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "Code",
+        "normalized_text": "Code",
+        "start_char": 541,
+        "end_char": 545,
+        "confidence": 0.0646,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "app",
+        "normalized_text": "app",
+        "start_char": 558,
+        "end_char": 561,
+        "confidence": 0.0866,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "ellant",
+        "normalized_text": "ellant",
+        "start_char": 561,
+        "end_char": 567,
+        "confidence": 0.0844,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "financial",
+        "normalized_text": "financial",
+        "start_char": 604,
+        "end_char": 613,
+        "confidence": 0.0863,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "allocation",
+        "normalized_text": "allocation",
+        "start_char": 636,
+        "end_char": 646,
+        "confidence": 0.0818,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "government",
+        "normalized_text": "government",
+        "start_char": 650,
+        "end_char": 660,
+        "confidence": 0.0807,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "Mumbai",
+        "normalized_text": "Mumbai",
+        "start_char": 674,
+        "end_char": 680,
+        "confidence": 0.0691,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "High Court",
+        "normalized_text": "High Court",
+        "start_char": 752,
+        "end_char": 762,
+        "confidence": 0.0986,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "Bombay",
+        "normalized_text": "Bombay",
+        "start_char": 766,
+        "end_char": 772,
+        "confidence": 0.0856,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "justified",
+        "normalized_text": "justified",
+        "start_char": 777,
+        "end_char": 786,
+        "confidence": 0.0801,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "pre",
+        "normalized_text": "pre",
+        "start_char": 800,
+        "end_char": 803,
+        "confidence": 0.0962,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "Section 438",
+        "normalized_text": "Section 438",
+        "start_char": 822,
+        "end_char": 833,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "UNMATCHED"
+      },
+      {
+        "label": "STATUTE",
+        "text": "Code",
+        "normalized_text": "Code",
+        "start_char": 841,
+        "end_char": 845,
+        "confidence": 0.0843,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "Criminal",
+        "normalized_text": "Criminal",
+        "start_char": 849,
+        "end_char": 857,
+        "confidence": 0.0751,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "liberty",
+        "normalized_text": "liberty",
+        "start_char": 920,
+        "end_char": 927,
+        "confidence": 0.0752,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "Article 21",
+        "normalized_text": "Article 21",
+        "start_char": 934,
+        "end_char": 944,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "UNMATCHED"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "Constitution of India",
+        "normalized_text": "Constitution of India",
+        "start_char": 952,
+        "end_char": 973,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "UNMATCHED"
+      },
+      {
+        "label": "PERSON",
+        "text": "Senior",
+        "normalized_text": "Senior",
+        "start_char": 984,
+        "end_char": 990,
+        "confidence": 0.0943,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "app",
+        "normalized_text": "app",
+        "start_char": 1017,
+        "end_char": 1020,
+        "confidence": 0.0858,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "ellant",
+        "normalized_text": "ellant",
+        "start_char": 1020,
+        "end_char": 1026,
+        "confidence": 0.0815,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "already",
+        "normalized_text": "already",
+        "start_char": 1108,
+        "end_char": 1115,
+        "confidence": 0.0796,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "agency",
+        "normalized_text": "agency",
+        "start_char": 1152,
+        "end_char": 1158,
+        "confidence": 0.0806,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "app",
+        "normalized_text": "app",
+        "start_char": 1194,
+        "end_char": 1197,
+        "confidence": 0.0841,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "ellant",
+        "normalized_text": "ellant",
+        "start_char": 1197,
+        "end_char": 1203,
+        "confidence": 0.0824,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "every",
+        "normalized_text": "every",
+        "start_char": 1245,
+        "end_char": 1250,
+        "confidence": 0.0718,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "occasion",
+        "normalized_text": "occasion",
+        "start_char": 1251,
+        "end_char": 1259,
+        "confidence": 0.0656,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "no",
+        "normalized_text": "no",
+        "start_char": 1273,
+        "end_char": 1275,
+        "confidence": 0.0768,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "risk",
+        "normalized_text": "risk",
+        "start_char": 1276,
+        "end_char": 1280,
+        "confidence": 0.0864,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "P",
+        "normalized_text": "P",
+        "start_char": 1293,
+        "end_char": 1294,
+        "confidence": 0.0809,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "1",
+        "normalized_text": "1",
+        "start_char": 1296,
+        "end_char": 1297,
+        "confidence": 0.0841,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "cat",
+        "normalized_text": "cat",
+        "start_char": 1323,
+        "end_char": 1326,
+        "confidence": 0.0707,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "conceded",
+        "normalized_text": "conceded",
+        "start_char": 1337,
+        "end_char": 1345,
+        "confidence": 0.0818,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "authorized",
+        "normalized_text": "authorized",
+        "start_char": 1369,
+        "end_char": 1379,
+        "confidence": 0.0849,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "committee",
+        "normalized_text": "committee",
+        "start_char": 1400,
+        "end_char": 1409,
+        "confidence": 0.0735,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "no evidence",
+        "normalized_text": "no evidence",
+        "start_char": 1423,
+        "end_char": 1434,
+        "confidence": 0.0823,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "forensic",
+        "normalized_text": "forensic",
+        "start_char": 1453,
+        "end_char": 1461,
+        "confidence": 0.0884,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "15",
+        "normalized_text": "15",
+        "start_char": 1485,
+        "end_char": 1487,
+        "confidence": 0.0766,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "signature",
+        "normalized_text": "signature",
+        "start_char": 1523,
+        "end_char": 1532,
+        "confidence": 0.0846,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "app",
+        "normalized_text": "app",
+        "start_char": 1540,
+        "end_char": 1543,
+        "confidence": 0.0811,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "ellant",
+        "normalized_text": "ellant",
+        "start_char": 1543,
+        "end_char": 1549,
+        "confidence": 0.0895,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "well",
+        "normalized_text": "well",
+        "start_char": 1558,
+        "end_char": 1562,
+        "confidence": 0.0774,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "law",
+        "normalized_text": "law",
+        "start_char": 1571,
+        "end_char": 1574,
+        "confidence": 0.0763,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "2023 INSC 1004",
+        "normalized_text": "2023 INSC 1004",
+        "start_char": 1591,
+        "end_char": 1605,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "MATCHED_EXACT"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "AIR 1973 SC 1461",
+        "normalized_text": "AIR 1973 SC 1461",
+        "start_char": 1610,
+        "end_char": 1626,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "NOT_IN_CORPUS"
+      },
+      {
+        "label": "PERSON",
+        "text": "power",
+        "normalized_text": "power",
+        "start_char": 1636,
+        "end_char": 1641,
+        "confidence": 0.0867,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "grant",
+        "normalized_text": "grant",
+        "start_char": 1645,
+        "end_char": 1650,
+        "confidence": 0.0754,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "anti",
+        "normalized_text": "anti",
+        "start_char": 1651,
+        "end_char": 1655,
+        "confidence": 0.0846,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "ci",
+        "normalized_text": "ci",
+        "start_char": 1655,
+        "end_char": 1657,
+        "confidence": 0.0732,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "pa",
+        "normalized_text": "pa",
+        "start_char": 1657,
+        "end_char": 1659,
+        "confidence": 0.0778,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "personal",
+        "normalized_text": "personal",
+        "start_char": 1689,
+        "end_char": 1697,
+        "confidence": 0.0687,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "liberty",
+        "normalized_text": "liberty",
+        "start_char": 1698,
+        "end_char": 1705,
+        "confidence": 0.0749,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "DATE",
+        "text": "must",
+        "normalized_text": "must",
+        "start_char": 1710,
+        "end_char": 1714,
+        "confidence": 0.0637,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "cu",
+        "normalized_text": "cu",
+        "start_char": 1761,
+        "end_char": 1763,
+        "confidence": 0.0718,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "sto",
+        "normalized_text": "sto",
+        "start_char": 1763,
+        "end_char": 1766,
+        "confidence": 0.0771,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "required",
+        "normalized_text": "required",
+        "start_char": 1792,
+        "end_char": 1800,
+        "confidence": 0.0632,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "inca",
+        "normalized_text": "inca",
+        "start_char": 1802,
+        "end_char": 1806,
+        "confidence": 0.0838,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "rce",
+        "normalized_text": "rce",
+        "start_char": 1806,
+        "end_char": 1809,
+        "confidence": 0.1001,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "ration",
+        "normalized_text": "ration",
+        "start_char": 1809,
+        "end_char": 1815,
+        "confidence": 0.0826,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "conviction",
+        "normalized_text": "conviction",
+        "start_char": 1825,
+        "end_char": 1835,
+        "confidence": 0.0911,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "DATE",
+        "text": "works",
+        "normalized_text": "works",
+        "start_char": 1836,
+        "end_char": 1841,
+        "confidence": 0.072,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "war",
+        "normalized_text": "war",
+        "start_char": 1850,
+        "end_char": 1853,
+        "confidence": 0.067,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "rant",
+        "normalized_text": "rant",
+        "start_char": 1853,
+        "end_char": 1857,
+        "confidence": 0.0678,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "punishment",
+        "normalized_text": "punishment",
+        "start_char": 1860,
+        "end_char": 1870,
+        "confidence": 0.0769,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      }
+    ],
+    "citations": [
+      {
+        "citation_type": "SECTION",
+        "subtype": "SECTION",
+        "matched_text": "Section 120B",
+        "normalized_text": "Section 120B",
+        "start_char": 492,
+        "end_char": 504,
+        "match_status": "UNMATCHED",
+        "metadata": {
+          "provision_type": "Section",
+          "number": "120B",
+          "is_multiple": false
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      },
+      {
+        "citation_type": "SECTION",
+        "subtype": "SECTION",
+        "matched_text": "Section 420",
+        "normalized_text": "Section 420",
+        "start_char": 509,
+        "end_char": 520,
+        "match_status": "UNMATCHED",
+        "metadata": {
+          "provision_type": "Section",
+          "number": "420",
+          "is_multiple": false
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      },
+      {
+        "citation_type": "SECTION",
+        "subtype": "SECTION",
+        "matched_text": "Section 438",
+        "normalized_text": "Section 438",
+        "start_char": 822,
+        "end_char": 833,
+        "match_status": "UNMATCHED",
+        "metadata": {
+          "provision_type": "Section",
+          "number": "438",
+          "is_multiple": false
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      },
+      {
+        "citation_type": "SECTION",
+        "subtype": "ARTICLE",
+        "matched_text": "Article 21",
+        "normalized_text": "Article 21",
+        "start_char": 934,
+        "end_char": 944,
+        "match_status": "UNMATCHED",
+        "metadata": {
+          "provision_type": "Article",
+          "number": "21",
+          "is_multiple": false,
+          "parent_statute": "Constitution of India",
+          "parent_statute_span": [
+            952,
+            973
+          ]
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      },
+      {
+        "citation_type": "STATUTE",
+        "subtype": "CONSTITUTION",
+        "matched_text": "Constitution of India",
+        "normalized_text": "Constitution of India",
+        "start_char": 952,
+        "end_char": 973,
+        "match_status": "UNMATCHED",
+        "metadata": {
+          "act_name": "Constitution of India",
+          "year": 1950,
+          "is_constitution": true
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      },
+      {
+        "citation_type": "CASE_CITATION",
+        "subtype": "NEUTRAL",
+        "matched_text": "2023 INSC 1004",
+        "normalized_text": "2023 INSC 1004",
+        "start_char": 1591,
+        "end_char": 1605,
+        "match_status": "MATCHED_EXACT",
+        "metadata": {
+          "year": 2023,
+          "journal": "INSC",
+          "number": 1004,
+          "document_key_candidate": "2023_INSC_1004"
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      },
+      {
+        "citation_type": "CASE_CITATION",
+        "subtype": "AIR",
+        "matched_text": "AIR 1973 SC 1461",
+        "normalized_text": "AIR 1973 SC 1461",
+        "start_char": 1610,
+        "end_char": 1626,
+        "match_status": "NOT_IN_CORPUS",
+        "metadata": {
+          "year": 1973,
+          "journal": "AIR",
+          "court": "SC",
+          "page": 1461
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      }
+    ],
+    "procedural_paragraphs": [
+      {
+        "paragraph_index": 0,
+        "char_start": 0,
+        "char_end": 139,
+        "text": "IN THE SUPREME COURT OF INDIA\nCRIMINAL APPELLATE JURISDICTION\nCriminal Appeal No. 1204 of 2024\n(Arising out of SLP (Crl.) No. 8921 of 2023)",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1561,
+          "distribution": {
+            "FACTS": 0.1373,
+            "ISSUES": 0.1384,
+            "ARGUMENTS": 0.1465,
+            "EVIDENCE": 0.135,
+            "REASONING": 0.1391,
+            "DECISION": 0.1475,
+            "PROCEDURAL": 0.1561
+          }
+        },
+        "entities": [
+          {
+            "label": "COURT",
+            "text": "SUPREME COURT",
+            "start_char": 7,
+            "end_char": 20,
+            "confidence": 0.0856,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "INDIA",
+            "start_char": 24,
+            "end_char": 29,
+            "confidence": 0.0852,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "CRIMINAL",
+            "start_char": 30,
+            "end_char": 38,
+            "confidence": 0.0766,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "APPELLATE",
+            "start_char": 39,
+            "end_char": 48,
+            "confidence": 0.0851,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Criminal",
+            "start_char": 62,
+            "end_char": 70,
+            "confidence": 0.0896,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Appeal",
+            "start_char": 71,
+            "end_char": 77,
+            "confidence": 0.0944,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "No",
+            "start_char": 78,
+            "end_char": 80,
+            "confidence": 0.0951,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "120",
+            "start_char": 82,
+            "end_char": 85,
+            "confidence": 0.0915,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "4",
+            "start_char": 85,
+            "end_char": 86,
+            "confidence": 0.0933,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "202",
+            "start_char": 90,
+            "end_char": 93,
+            "confidence": 0.0818,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "4",
+            "start_char": 93,
+            "end_char": 94,
+            "confidence": 0.0879,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "SL",
+            "start_char": 111,
+            "end_char": 113,
+            "confidence": 0.078,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "Cr",
+            "start_char": 116,
+            "end_char": 118,
+            "confidence": 0.0781,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "l",
+            "start_char": 118,
+            "end_char": 119,
+            "confidence": 0.0645,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "No",
+            "start_char": 122,
+            "end_char": 124,
+            "confidence": 0.0698,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "89",
+            "start_char": 126,
+            "end_char": 128,
+            "confidence": 0.0623,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "21",
+            "start_char": 128,
+            "end_char": 130,
+            "confidence": 0.063,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "202",
+            "start_char": 134,
+            "end_char": 137,
+            "confidence": 0.0632,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "3",
+            "start_char": 137,
+            "end_char": 138,
+            "confidence": 0.0622,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 1,
+        "char_start": 141,
+        "char_end": 371,
+        "text": "[HON'BLE MR. JUSTICE SANJAY KISHAN KAUL AND HON'BLE MR. JUSTICE SUDHANSHU DHULIA, JJ.]\nAppearances:\nMr. Kapil Sibal, Senior Advocate, for the Appellant.\nMr. Tushar Mehta, Solicitor General, for the Respondent State of Maharashtra.",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1628,
+          "distribution": {
+            "FACTS": 0.1363,
+            "ISSUES": 0.1397,
+            "ARGUMENTS": 0.1454,
+            "EVIDENCE": 0.1375,
+            "REASONING": 0.1366,
+            "DECISION": 0.1418,
+            "PROCEDURAL": 0.1628
+          }
+        },
+        "entities": [
+          {
+            "label": "ORGANIZATION",
+            "text": "[",
+            "start_char": 141,
+            "end_char": 142,
+            "confidence": 0.0933,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "HON",
+            "start_char": 142,
+            "end_char": 145,
+            "confidence": 0.0789,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "B",
+            "start_char": 146,
+            "end_char": 147,
+            "confidence": 0.0728,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "LE",
+            "start_char": 147,
+            "end_char": 149,
+            "confidence": 0.0713,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "MR",
+            "start_char": 150,
+            "end_char": 152,
+            "confidence": 0.0826,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 154,
+            "end_char": 161,
+            "confidence": 0.1542,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "SANJAY",
+            "start_char": 162,
+            "end_char": 168,
+            "confidence": 0.0745,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "KI",
+            "start_char": 169,
+            "end_char": 171,
+            "confidence": 0.0656,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "SHAN KAUL",
+            "start_char": 171,
+            "end_char": 180,
+            "confidence": 0.0762,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "AND",
+            "start_char": 181,
+            "end_char": 184,
+            "confidence": 0.0765,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "HON",
+            "start_char": 185,
+            "end_char": 188,
+            "confidence": 0.0825,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "B",
+            "start_char": 189,
+            "end_char": 190,
+            "confidence": 0.0703,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "LE",
+            "start_char": 190,
+            "end_char": 192,
+            "confidence": 0.0677,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "MR",
+            "start_char": 193,
+            "end_char": 195,
+            "confidence": 0.0736,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 197,
+            "end_char": 204,
+            "confidence": 0.1463,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "SUD",
+            "start_char": 205,
+            "end_char": 208,
+            "confidence": 0.067,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "HAN",
+            "start_char": 208,
+            "end_char": 211,
+            "confidence": 0.0671,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "SHU",
+            "start_char": 211,
+            "end_char": 214,
+            "confidence": 0.0652,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "DH",
+            "start_char": 215,
+            "end_char": 217,
+            "confidence": 0.0679,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "ULIA",
+            "start_char": 217,
+            "end_char": 221,
+            "confidence": 0.0686,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "JJ",
+            "start_char": 223,
+            "end_char": 225,
+            "confidence": 0.0677,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Mr",
+            "start_char": 241,
+            "end_char": 243,
+            "confidence": 0.0734,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Kapil Sibal",
+            "start_char": 245,
+            "end_char": 256,
+            "confidence": 0.0753,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Advocate",
+            "start_char": 265,
+            "end_char": 273,
+            "confidence": 0.0773,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "for",
+            "start_char": 275,
+            "end_char": 278,
+            "confidence": 0.0659,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "App",
+            "start_char": 283,
+            "end_char": 286,
+            "confidence": 0.0835,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "ellant",
+            "start_char": 286,
+            "end_char": 292,
+            "confidence": 0.0827,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Mr",
+            "start_char": 294,
+            "end_char": 296,
+            "confidence": 0.071,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "Tu",
+            "start_char": 298,
+            "end_char": 300,
+            "confidence": 0.0694,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "sha",
+            "start_char": 300,
+            "end_char": 303,
+            "confidence": 0.067,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "r Me",
+            "start_char": 303,
+            "end_char": 307,
+            "confidence": 0.066,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "hta",
+            "start_char": 307,
+            "end_char": 310,
+            "confidence": 0.0721,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Solicitor",
+            "start_char": 312,
+            "end_char": 321,
+            "confidence": 0.0901,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Respond",
+            "start_char": 339,
+            "end_char": 346,
+            "confidence": 0.0652,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Maharashtra",
+            "start_char": 359,
+            "end_char": 370,
+            "confidence": 0.0719,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 3,
+        "char_start": 683,
+        "char_end": 974,
+        "text": "The central issue for determination before this Court is whether the High Court of Bombay was justified in declining pre-arrest bail under Section 438 of the Code of Criminal Procedure, having regard to the principles governing personal liberty under Article 21 of the Constitution of India.",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1509,
+          "distribution": {
+            "FACTS": 0.1333,
+            "ISSUES": 0.1392,
+            "ARGUMENTS": 0.1477,
+            "EVIDENCE": 0.1422,
+            "REASONING": 0.1414,
+            "DECISION": 0.1455,
+            "PROCEDURAL": 0.1509
+          }
+        },
+        "entities": [
+          {
+            "label": "COURT",
+            "text": "High Court",
+            "start_char": 752,
+            "end_char": 762,
+            "confidence": 0.0986,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "Bombay",
+            "start_char": 766,
+            "end_char": 772,
+            "confidence": 0.0856,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "justified",
+            "start_char": 777,
+            "end_char": 786,
+            "confidence": 0.0801,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "pre",
+            "start_char": 800,
+            "end_char": 803,
+            "confidence": 0.0962,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "438",
+            "start_char": 830,
+            "end_char": 833,
+            "confidence": 0.1128,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "Code",
+            "start_char": 841,
+            "end_char": 845,
+            "confidence": 0.0843,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Criminal",
+            "start_char": 849,
+            "end_char": 857,
+            "confidence": 0.0751,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "liberty",
+            "start_char": 920,
+            "end_char": 927,
+            "confidence": 0.0752,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Article",
+            "start_char": 934,
+            "end_char": 941,
+            "confidence": 0.1445,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "21",
+            "start_char": 942,
+            "end_char": 944,
+            "confidence": 0.0715,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "India",
+            "start_char": 968,
+            "end_char": 973,
+            "confidence": 0.0666,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": [
+          {
+            "citation_type": "SECTION",
+            "subtype": "SECTION",
+            "matched_text": "Section 438",
+            "normalized_text": "Section 438",
+            "start_char": 822,
+            "end_char": 833,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "provision_type": "Section",
+              "number": "438",
+              "is_multiple": false
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          },
+          {
+            "citation_type": "SECTION",
+            "subtype": "ARTICLE",
+            "matched_text": "Article 21",
+            "normalized_text": "Article 21",
+            "start_char": 934,
+            "end_char": 944,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "provision_type": "Article",
+              "number": "21",
+              "is_multiple": false,
+              "parent_statute": "Constitution of India",
+              "parent_statute_span": [
+                952,
+                973
+              ]
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          },
+          {
+            "citation_type": "STATUTE",
+            "subtype": "CONSTITUTION",
+            "matched_text": "Constitution of India",
+            "normalized_text": "Constitution of India",
+            "start_char": 952,
+            "end_char": 973,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "act_name": "Constitution of India",
+              "year": 1950,
+              "is_constitution": true
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          }
+        ]
+      }
+    ],
+    "decision_paragraphs": [],
+    "statutory_provisions": [],
+    "cases_cited": [],
+    "processing_time_ms": 1229.93
+  },
+  {
+    "document_id": "2023_INSC_CIVIL_APPEAL_4502",
+    "metadata": {
+      "year": 2023,
+      "type": "Civil Appeal",
+      "jurisdiction": "Supreme Court of India"
+    },
+    "total_paragraphs": 7,
+    "role_distribution_summary": {
+      "PROCEDURAL": 4,
+      "ARGUMENTS": 2,
+      "DECISION": 1
+    },
+    "paragraphs": [
+      {
+        "paragraph_index": 0,
+        "char_start": 0,
+        "char_end": 88,
+        "text": "IN THE SUPREME COURT OF INDIA\nCIVIL APPELLATE JURISDICTION\nCivil Appeal No. 4502 of 2023",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1588,
+          "distribution": {
+            "FACTS": 0.1355,
+            "ISSUES": 0.139,
+            "ARGUMENTS": 0.1467,
+            "EVIDENCE": 0.1316,
+            "REASONING": 0.1393,
+            "DECISION": 0.1491,
+            "PROCEDURAL": 0.1588
+          }
+        },
+        "entities": [
+          {
+            "label": "COURT",
+            "text": "SUPREME COURT",
+            "start_char": 7,
+            "end_char": 20,
+            "confidence": 0.0903,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "INDIA",
+            "start_char": 24,
+            "end_char": 29,
+            "confidence": 0.0803,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "CIVIL",
+            "start_char": 30,
+            "end_char": 35,
+            "confidence": 0.0735,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "APPELLATE",
+            "start_char": 36,
+            "end_char": 45,
+            "confidence": 0.0829,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "JURISDICTION",
+            "start_char": 46,
+            "end_char": 58,
+            "confidence": 0.0707,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Civil",
+            "start_char": 59,
+            "end_char": 64,
+            "confidence": 0.0841,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "Appeal",
+            "start_char": 65,
+            "end_char": 71,
+            "confidence": 0.0916,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "No",
+            "start_char": 72,
+            "end_char": 74,
+            "confidence": 0.0913,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "2",
+            "start_char": 79,
+            "end_char": 80,
+            "confidence": 0.0675,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "202",
+            "start_char": 84,
+            "end_char": 87,
+            "confidence": 0.0827,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "3",
+            "start_char": 87,
+            "end_char": 88,
+            "confidence": 0.0696,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 1,
+        "char_start": 90,
+        "char_end": 196,
+        "text": "[HON'BLE DR. JUSTICE D.Y. CHANDRACHUD, CHIEF JUSTICE OF INDIA AND HON'BLE MR. JUSTICE J.B. PARDIWALA, JJ.]",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1641,
+          "distribution": {
+            "FACTS": 0.138,
+            "ISSUES": 0.139,
+            "ARGUMENTS": 0.1421,
+            "EVIDENCE": 0.1373,
+            "REASONING": 0.1365,
+            "DECISION": 0.143,
+            "PROCEDURAL": 0.1641
+          }
+        },
+        "entities": [
+          {
+            "label": "ORGANIZATION",
+            "text": "[",
+            "start_char": 90,
+            "end_char": 91,
+            "confidence": 0.1176,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "HON",
+            "start_char": 91,
+            "end_char": 94,
+            "confidence": 0.0738,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "B",
+            "start_char": 95,
+            "end_char": 96,
+            "confidence": 0.0681,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "LE",
+            "start_char": 96,
+            "end_char": 98,
+            "confidence": 0.0723,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "DR",
+            "start_char": 99,
+            "end_char": 101,
+            "confidence": 0.0847,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 101,
+            "end_char": 102,
+            "confidence": 0.0787,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 103,
+            "end_char": 110,
+            "confidence": 0.1444,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "D",
+            "start_char": 111,
+            "end_char": 112,
+            "confidence": 0.0688,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".Y",
+            "start_char": 112,
+            "end_char": 114,
+            "confidence": 0.0727,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 114,
+            "end_char": 115,
+            "confidence": 0.0789,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "CHANDRA",
+            "start_char": 116,
+            "end_char": 123,
+            "confidence": 0.088,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "CHU",
+            "start_char": 123,
+            "end_char": 126,
+            "confidence": 0.0871,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "CHIEF",
+            "start_char": 129,
+            "end_char": 134,
+            "confidence": 0.0764,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 135,
+            "end_char": 142,
+            "confidence": 0.1278,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "INDIA",
+            "start_char": 146,
+            "end_char": 151,
+            "confidence": 0.0833,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "HON",
+            "start_char": 156,
+            "end_char": 159,
+            "confidence": 0.0818,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "'B",
+            "start_char": 159,
+            "end_char": 161,
+            "confidence": 0.0715,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "LE",
+            "start_char": 161,
+            "end_char": 163,
+            "confidence": 0.0689,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "MR",
+            "start_char": 164,
+            "end_char": 166,
+            "confidence": 0.0749,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 166,
+            "end_char": 167,
+            "confidence": 0.076,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 168,
+            "end_char": 175,
+            "confidence": 0.1314,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "J",
+            "start_char": 176,
+            "end_char": 177,
+            "confidence": 0.064,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".B",
+            "start_char": 177,
+            "end_char": 179,
+            "confidence": 0.07,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 179,
+            "end_char": 180,
+            "confidence": 0.0748,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "PAR",
+            "start_char": 181,
+            "end_char": 184,
+            "confidence": 0.0744,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "DI",
+            "start_char": 184,
+            "end_char": 186,
+            "confidence": 0.0685,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "WALA",
+            "start_char": 186,
+            "end_char": 190,
+            "confidence": 0.0722,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JJ",
+            "start_char": 192,
+            "end_char": 194,
+            "confidence": 0.0626,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 194,
+            "end_char": 195,
+            "confidence": 0.0767,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "]",
+            "start_char": 195,
+            "end_char": 196,
+            "confidence": 0.0917,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 2,
+        "char_start": 198,
+        "char_end": 471,
+        "text": "The Reserve Bank of India issued circular notifications under Section 35A of the Banking Regulation Act, 1949 directing scheduled commercial banks to enforce mandatory disclosures. The State Bank of India challenged the circular before the High Court of Delhi at New Delhi.",
+        "rhetorical_role": {
+          "primary_role": "ARGUMENTS",
+          "confidence": 0.1499,
+          "distribution": {
+            "FACTS": 0.1354,
+            "ISSUES": 0.1376,
+            "ARGUMENTS": 0.1499,
+            "EVIDENCE": 0.1416,
+            "REASONING": 0.1423,
+            "DECISION": 0.1466,
+            "PROCEDURAL": 0.1466
+          }
+        },
+        "entities": [
+          {
+            "label": "COURT",
+            "text": "India",
+            "start_char": 218,
+            "end_char": 223,
+            "confidence": 0.0754,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "circular notification",
+            "start_char": 231,
+            "end_char": 252,
+            "confidence": 0.0792,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "s",
+            "start_char": 252,
+            "end_char": 253,
+            "confidence": 0.0888,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "35",
+            "start_char": 268,
+            "end_char": 270,
+            "confidence": 0.0947,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "Banking",
+            "start_char": 279,
+            "end_char": 286,
+            "confidence": 0.0696,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "Regulation",
+            "start_char": 287,
+            "end_char": 297,
+            "confidence": 0.0681,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "1949",
+            "start_char": 303,
+            "end_char": 307,
+            "confidence": 0.0832,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "commercial",
+            "start_char": 328,
+            "end_char": 338,
+            "confidence": 0.0697,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "banks",
+            "start_char": 339,
+            "end_char": 344,
+            "confidence": 0.071,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "mandatory",
+            "start_char": 356,
+            "end_char": 365,
+            "confidence": 0.0765,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "disclosure",
+            "start_char": 366,
+            "end_char": 376,
+            "confidence": 0.0884,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "India",
+            "start_char": 397,
+            "end_char": 402,
+            "confidence": 0.0693,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "before",
+            "start_char": 427,
+            "end_char": 433,
+            "confidence": 0.0707,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "High",
+            "start_char": 438,
+            "end_char": 442,
+            "confidence": 0.0693,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "Court",
+            "start_char": 443,
+            "end_char": 448,
+            "confidence": 0.0802,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Delhi",
+            "start_char": 452,
+            "end_char": 457,
+            "confidence": 0.0688,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "New",
+            "start_char": 461,
+            "end_char": 464,
+            "confidence": 0.0644,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Delhi",
+            "start_char": 465,
+            "end_char": 470,
+            "confidence": 0.0663,
+            "paragraph_index": 2,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": [
+          {
+            "citation_type": "SECTION",
+            "subtype": "SECTION",
+            "matched_text": "Section 35A",
+            "normalized_text": "Section 35A",
+            "start_char": 260,
+            "end_char": 271,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "provision_type": "Section",
+              "number": "35A",
+              "is_multiple": false,
+              "parent_statute": "Banking Regulation Act, 1949",
+              "parent_statute_span": [
+                279,
+                307
+              ]
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          },
+          {
+            "citation_type": "STATUTE",
+            "subtype": "FULL_ACT",
+            "matched_text": "Banking Regulation Act, 1949",
+            "normalized_text": "Banking Regulation Act, 1949",
+            "start_char": 279,
+            "end_char": 307,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "act_name": "Banking Regulation Act",
+              "year": 1949,
+              "is_abbreviation_expansion": false
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          }
+        ]
+      },
+      {
+        "paragraph_index": 3,
+        "char_start": 473,
+        "char_end": 660,
+        "text": "The question of law is whether the regulatory directions issued by the Reserve Bank of India violate the fundamental rights guaranteed under Article 19(1)(g) of the Constitution of India.",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1503,
+          "distribution": {
+            "FACTS": 0.1359,
+            "ISSUES": 0.1394,
+            "ARGUMENTS": 0.147,
+            "EVIDENCE": 0.1377,
+            "REASONING": 0.1435,
+            "DECISION": 0.1462,
+            "PROCEDURAL": 0.1503
+          }
+        },
+        "entities": [
+          {
+            "label": "SECTION",
+            "text": "question",
+            "start_char": 477,
+            "end_char": 485,
+            "confidence": 0.0847,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "law",
+            "start_char": 489,
+            "end_char": 492,
+            "confidence": 0.0773,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "whether",
+            "start_char": 496,
+            "end_char": 503,
+            "confidence": 0.0868,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "regulatory",
+            "start_char": 508,
+            "end_char": 518,
+            "confidence": 0.0925,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "Bank",
+            "start_char": 552,
+            "end_char": 556,
+            "confidence": 0.0749,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "India",
+            "start_char": 560,
+            "end_char": 565,
+            "confidence": 0.0771,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "rights",
+            "start_char": 590,
+            "end_char": 596,
+            "confidence": 0.0865,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "guaranteed",
+            "start_char": 597,
+            "end_char": 607,
+            "confidence": 0.0851,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Article 19",
+            "start_char": 614,
+            "end_char": 624,
+            "confidence": 0.1133,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "1",
+            "start_char": 625,
+            "end_char": 626,
+            "confidence": 0.072,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "g",
+            "start_char": 628,
+            "end_char": 629,
+            "confidence": 0.0894,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "Constitution",
+            "start_char": 638,
+            "end_char": 650,
+            "confidence": 0.0732,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "India",
+            "start_char": 654,
+            "end_char": 659,
+            "confidence": 0.078,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": [
+          {
+            "citation_type": "SECTION",
+            "subtype": "ARTICLE",
+            "matched_text": "Article 19(1)(g)",
+            "normalized_text": "Article 19(1)(g)",
+            "start_char": 614,
+            "end_char": 630,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "provision_type": "Article",
+              "number": "19(1)(g)",
+              "is_multiple": false,
+              "parent_statute": "Constitution of India",
+              "parent_statute_span": [
+                638,
+                659
+              ]
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          },
+          {
+            "citation_type": "STATUTE",
+            "subtype": "CONSTITUTION",
+            "matched_text": "Constitution of India",
+            "normalized_text": "Constitution of India",
+            "start_char": 638,
+            "end_char": 659,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "act_name": "Constitution of India",
+              "year": 1950,
+              "is_constitution": true
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          }
+        ]
+      },
+      {
+        "paragraph_index": 4,
+        "char_start": 662,
+        "char_end": 939,
+        "text": "Counsel for the petitioner contended that the directions impose an unreasonable restriction on commercial autonomy. On the other hand, Senior Counsel appearing for the Union of India submitted that the directions were framed in public interest to safeguard financial stability.",
+        "rhetorical_role": {
+          "primary_role": "ARGUMENTS",
+          "confidence": 0.1527,
+          "distribution": {
+            "FACTS": 0.1393,
+            "ISSUES": 0.1382,
+            "ARGUMENTS": 0.1527,
+            "EVIDENCE": 0.1424,
+            "REASONING": 0.1402,
+            "DECISION": 0.1406,
+            "PROCEDURAL": 0.1465
+          }
+        },
+        "entities": [
+          {
+            "label": "ORGANIZATION",
+            "text": "petitioner",
+            "start_char": 678,
+            "end_char": 688,
+            "confidence": 0.0856,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "autonomy",
+            "start_char": 768,
+            "end_char": 776,
+            "confidence": 0.0867,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Senior",
+            "start_char": 797,
+            "end_char": 803,
+            "confidence": 0.0846,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "Counsel",
+            "start_char": 804,
+            "end_char": 811,
+            "confidence": 0.0785,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "Union",
+            "start_char": 830,
+            "end_char": 835,
+            "confidence": 0.0738,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "India",
+            "start_char": 839,
+            "end_char": 844,
+            "confidence": 0.0799,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "directions",
+            "start_char": 864,
+            "end_char": 874,
+            "confidence": 0.098,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "interest",
+            "start_char": 897,
+            "end_char": 905,
+            "confidence": 0.1185,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "financial",
+            "start_char": 919,
+            "end_char": 928,
+            "confidence": 0.0801,
+            "paragraph_index": 4,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 5,
+        "char_start": 941,
+        "char_end": 1110,
+        "text": "The data presented by the central bank in Exhibit R-1 demonstrates that non-performing assets decreased significantly following the adoption of the regulatory framework.",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1468,
+          "distribution": {
+            "FACTS": 0.1373,
+            "ISSUES": 0.1402,
+            "ARGUMENTS": 0.1444,
+            "EVIDENCE": 0.1454,
+            "REASONING": 0.1407,
+            "DECISION": 0.1453,
+            "PROCEDURAL": 0.1468
+          }
+        },
+        "entities": [
+          {
+            "label": "CASE_CITATION",
+            "text": "central",
+            "start_char": 967,
+            "end_char": 974,
+            "confidence": 0.0779,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "bank",
+            "start_char": 975,
+            "end_char": 979,
+            "confidence": 0.0771,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "R",
+            "start_char": 991,
+            "end_char": 992,
+            "confidence": 0.0831,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "-",
+            "start_char": 992,
+            "end_char": 993,
+            "confidence": 0.0746,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "1",
+            "start_char": 993,
+            "end_char": 994,
+            "confidence": 0.0915,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "-",
+            "start_char": 1016,
+            "end_char": 1017,
+            "confidence": 0.0731,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "significantly",
+            "start_char": 1045,
+            "end_char": 1058,
+            "confidence": 0.0788,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "adoption",
+            "start_char": 1073,
+            "end_char": 1081,
+            "confidence": 0.0873,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "regulatory",
+            "start_char": 1089,
+            "end_char": 1099,
+            "confidence": 0.0799,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 6,
+        "char_start": 1112,
+        "char_end": 1295,
+        "text": "An economic regulatory policy formulated by an expert statutory body like the central bank is entitled to judicial deference unless shown to be palpably arbitrary or unconstitutional.",
+        "rhetorical_role": {
+          "primary_role": "DECISION",
+          "confidence": 0.1466,
+          "distribution": {
+            "FACTS": 0.1361,
+            "ISSUES": 0.1419,
+            "ARGUMENTS": 0.1445,
+            "EVIDENCE": 0.141,
+            "REASONING": 0.1446,
+            "DECISION": 0.1466,
+            "PROCEDURAL": 0.1452
+          }
+        },
+        "entities": [
+          {
+            "label": "STATUTE",
+            "text": "regulatory",
+            "start_char": 1124,
+            "end_char": 1134,
+            "confidence": 0.0844,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "expert",
+            "start_char": 1159,
+            "end_char": 1165,
+            "confidence": 0.087,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "statutory",
+            "start_char": 1166,
+            "end_char": 1175,
+            "confidence": 0.0887,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "central",
+            "start_char": 1190,
+            "end_char": 1197,
+            "confidence": 0.0727,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "bank",
+            "start_char": 1198,
+            "end_char": 1202,
+            "confidence": 0.0747,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "entitled",
+            "start_char": 1206,
+            "end_char": 1214,
+            "confidence": 0.1034,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "judicial",
+            "start_char": 1218,
+            "end_char": 1226,
+            "confidence": 0.1033,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "pal",
+            "start_char": 1256,
+            "end_char": 1259,
+            "confidence": 0.0718,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "unconstitutional",
+            "start_char": 1278,
+            "end_char": 1294,
+            "confidence": 0.1023,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      }
+    ],
+    "entities": [
+      {
+        "label": "COURT",
+        "text": "SUPREME COURT",
+        "normalized_text": "SUPREME COURT",
+        "start_char": 7,
+        "end_char": 20,
+        "confidence": 0.0903,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "INDIA",
+        "normalized_text": "INDIA",
+        "start_char": 24,
+        "end_char": 29,
+        "confidence": 0.0803,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "CIVIL",
+        "normalized_text": "CIVIL",
+        "start_char": 30,
+        "end_char": 35,
+        "confidence": 0.0735,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "APPELLATE",
+        "normalized_text": "APPELLATE",
+        "start_char": 36,
+        "end_char": 45,
+        "confidence": 0.0829,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "JURISDICTION",
+        "normalized_text": "JURISDICTION",
+        "start_char": 46,
+        "end_char": 58,
+        "confidence": 0.0707,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "Civil",
+        "normalized_text": "Civil",
+        "start_char": 59,
+        "end_char": 64,
+        "confidence": 0.0841,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "Appeal",
+        "normalized_text": "Appeal",
+        "start_char": 65,
+        "end_char": 71,
+        "confidence": 0.0916,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "No",
+        "normalized_text": "No",
+        "start_char": 72,
+        "end_char": 74,
+        "confidence": 0.0913,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "2",
+        "normalized_text": "2",
+        "start_char": 79,
+        "end_char": 80,
+        "confidence": 0.0675,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "DATE",
+        "text": "202",
+        "normalized_text": "202",
+        "start_char": 84,
+        "end_char": 87,
+        "confidence": 0.0827,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "3",
+        "normalized_text": "3",
+        "start_char": 87,
+        "end_char": 88,
+        "confidence": 0.0696,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "[",
+        "normalized_text": "[",
+        "start_char": 90,
+        "end_char": 91,
+        "confidence": 0.1176,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "HON",
+        "normalized_text": "HON",
+        "start_char": 91,
+        "end_char": 94,
+        "confidence": 0.0738,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "B",
+        "normalized_text": "B",
+        "start_char": 95,
+        "end_char": 96,
+        "confidence": 0.0681,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "LE",
+        "normalized_text": "LE",
+        "start_char": 96,
+        "end_char": 98,
+        "confidence": 0.0723,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "DR",
+        "normalized_text": "DR",
+        "start_char": 99,
+        "end_char": 101,
+        "confidence": 0.0847,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": ".",
+        "normalized_text": ".",
+        "start_char": 101,
+        "end_char": 102,
+        "confidence": 0.0787,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "JUSTICE",
+        "normalized_text": "JUSTICE",
+        "start_char": 103,
+        "end_char": 110,
+        "confidence": 0.1444,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "D",
+        "normalized_text": "D",
+        "start_char": 111,
+        "end_char": 112,
+        "confidence": 0.0688,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": ".Y",
+        "normalized_text": ".Y",
+        "start_char": 112,
+        "end_char": 114,
+        "confidence": 0.0727,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": ".",
+        "normalized_text": ".",
+        "start_char": 114,
+        "end_char": 115,
+        "confidence": 0.0789,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "CHANDRA",
+        "normalized_text": "CHANDRA",
+        "start_char": 116,
+        "end_char": 123,
+        "confidence": 0.088,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "CHU",
+        "normalized_text": "CHU",
+        "start_char": 123,
+        "end_char": 126,
+        "confidence": 0.0871,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "CHIEF",
+        "normalized_text": "CHIEF",
+        "start_char": 129,
+        "end_char": 134,
+        "confidence": 0.0764,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "JUSTICE",
+        "normalized_text": "JUSTICE",
+        "start_char": 135,
+        "end_char": 142,
+        "confidence": 0.1278,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "INDIA",
+        "normalized_text": "INDIA",
+        "start_char": 146,
+        "end_char": 151,
+        "confidence": 0.0833,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "HON",
+        "normalized_text": "HON",
+        "start_char": 156,
+        "end_char": 159,
+        "confidence": 0.0818,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "'B",
+        "normalized_text": "'B",
+        "start_char": 159,
+        "end_char": 161,
+        "confidence": 0.0715,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "DATE",
+        "text": "LE",
+        "normalized_text": "LE",
+        "start_char": 161,
+        "end_char": 163,
+        "confidence": 0.0689,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "MR",
+        "normalized_text": "MR",
+        "start_char": 164,
+        "end_char": 166,
+        "confidence": 0.0749,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": ".",
+        "normalized_text": ".",
+        "start_char": 166,
+        "end_char": 167,
+        "confidence": 0.076,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "JUSTICE",
+        "normalized_text": "JUSTICE",
+        "start_char": 168,
+        "end_char": 175,
+        "confidence": 0.1314,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "J",
+        "normalized_text": "J",
+        "start_char": 176,
+        "end_char": 177,
+        "confidence": 0.064,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": ".B",
+        "normalized_text": ".B",
+        "start_char": 177,
+        "end_char": 179,
+        "confidence": 0.07,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": ".",
+        "normalized_text": ".",
+        "start_char": 179,
+        "end_char": 180,
+        "confidence": 0.0748,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "PAR",
+        "normalized_text": "PAR",
+        "start_char": 181,
+        "end_char": 184,
+        "confidence": 0.0744,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "DI",
+        "normalized_text": "DI",
+        "start_char": 184,
+        "end_char": 186,
+        "confidence": 0.0685,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "WALA",
+        "normalized_text": "WALA",
+        "start_char": 186,
+        "end_char": 190,
+        "confidence": 0.0722,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "JJ",
+        "normalized_text": "JJ",
+        "start_char": 192,
+        "end_char": 194,
+        "confidence": 0.0626,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": ".",
+        "normalized_text": ".",
+        "start_char": 194,
+        "end_char": 195,
+        "confidence": 0.0767,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "]",
+        "normalized_text": "]",
+        "start_char": 195,
+        "end_char": 196,
+        "confidence": 0.0917,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "India",
+        "normalized_text": "India",
+        "start_char": 218,
+        "end_char": 223,
+        "confidence": 0.0754,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "circular notification",
+        "normalized_text": "circular notification",
+        "start_char": 231,
+        "end_char": 252,
+        "confidence": 0.0792,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "s",
+        "normalized_text": "s",
+        "start_char": 252,
+        "end_char": 253,
+        "confidence": 0.0888,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "Section 35A",
+        "normalized_text": "Section 35A",
+        "start_char": 260,
+        "end_char": 271,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "UNMATCHED"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "Banking Regulation Act, 1949",
+        "normalized_text": "Banking Regulation Act, 1949",
+        "start_char": 279,
+        "end_char": 307,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "UNMATCHED"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "commercial",
+        "normalized_text": "commercial",
+        "start_char": 328,
+        "end_char": 338,
+        "confidence": 0.0697,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "banks",
+        "normalized_text": "banks",
+        "start_char": 339,
+        "end_char": 344,
+        "confidence": 0.071,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "mandatory",
+        "normalized_text": "mandatory",
+        "start_char": 356,
+        "end_char": 365,
+        "confidence": 0.0765,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "disclosure",
+        "normalized_text": "disclosure",
+        "start_char": 366,
+        "end_char": 376,
+        "confidence": 0.0884,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "India",
+        "normalized_text": "India",
+        "start_char": 397,
+        "end_char": 402,
+        "confidence": 0.0693,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "DATE",
+        "text": "before",
+        "normalized_text": "before",
+        "start_char": 427,
+        "end_char": 433,
+        "confidence": 0.0707,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "High",
+        "normalized_text": "High",
+        "start_char": 438,
+        "end_char": 442,
+        "confidence": 0.0693,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "Court",
+        "normalized_text": "Court",
+        "start_char": 443,
+        "end_char": 448,
+        "confidence": 0.0802,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "Delhi",
+        "normalized_text": "Delhi",
+        "start_char": 452,
+        "end_char": 457,
+        "confidence": 0.0688,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "DATE",
+        "text": "New",
+        "normalized_text": "New",
+        "start_char": 461,
+        "end_char": 464,
+        "confidence": 0.0644,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "Delhi",
+        "normalized_text": "Delhi",
+        "start_char": 465,
+        "end_char": 470,
+        "confidence": 0.0663,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "question",
+        "normalized_text": "question",
+        "start_char": 477,
+        "end_char": 485,
+        "confidence": 0.0847,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "law",
+        "normalized_text": "law",
+        "start_char": 489,
+        "end_char": 492,
+        "confidence": 0.0773,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "whether",
+        "normalized_text": "whether",
+        "start_char": 496,
+        "end_char": 503,
+        "confidence": 0.0868,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "regulatory",
+        "normalized_text": "regulatory",
+        "start_char": 508,
+        "end_char": 518,
+        "confidence": 0.0925,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "Bank",
+        "normalized_text": "Bank",
+        "start_char": 552,
+        "end_char": 556,
+        "confidence": 0.0749,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "India",
+        "normalized_text": "India",
+        "start_char": 560,
+        "end_char": 565,
+        "confidence": 0.0771,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "rights",
+        "normalized_text": "rights",
+        "start_char": 590,
+        "end_char": 596,
+        "confidence": 0.0865,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "guaranteed",
+        "normalized_text": "guaranteed",
+        "start_char": 597,
+        "end_char": 607,
+        "confidence": 0.0851,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "Article 19(1)(g)",
+        "normalized_text": "Article 19(1)(g)",
+        "start_char": 614,
+        "end_char": 630,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "UNMATCHED"
+      },
+      {
+        "label": "LEGAL_REFERENCE",
+        "text": "Constitution of India",
+        "normalized_text": "Constitution of India",
+        "start_char": 638,
+        "end_char": 659,
+        "confidence": 1.0,
+        "source": "citation_extractor",
+        "match_status": "UNMATCHED"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "petitioner",
+        "normalized_text": "petitioner",
+        "start_char": 678,
+        "end_char": 688,
+        "confidence": 0.0856,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "autonomy",
+        "normalized_text": "autonomy",
+        "start_char": 768,
+        "end_char": 776,
+        "confidence": 0.0867,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "Senior",
+        "normalized_text": "Senior",
+        "start_char": 797,
+        "end_char": 803,
+        "confidence": 0.0846,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "Counsel",
+        "normalized_text": "Counsel",
+        "start_char": 804,
+        "end_char": 811,
+        "confidence": 0.0785,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "Union",
+        "normalized_text": "Union",
+        "start_char": 830,
+        "end_char": 835,
+        "confidence": 0.0738,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "India",
+        "normalized_text": "India",
+        "start_char": 839,
+        "end_char": 844,
+        "confidence": 0.0799,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "directions",
+        "normalized_text": "directions",
+        "start_char": 864,
+        "end_char": 874,
+        "confidence": 0.098,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "interest",
+        "normalized_text": "interest",
+        "start_char": 897,
+        "end_char": 905,
+        "confidence": 0.1185,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "financial",
+        "normalized_text": "financial",
+        "start_char": 919,
+        "end_char": 928,
+        "confidence": 0.0801,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "CASE_CITATION",
+        "text": "central",
+        "normalized_text": "central",
+        "start_char": 967,
+        "end_char": 974,
+        "confidence": 0.0779,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "bank",
+        "normalized_text": "bank",
+        "start_char": 975,
+        "end_char": 979,
+        "confidence": 0.0771,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "R",
+        "normalized_text": "R",
+        "start_char": 991,
+        "end_char": 992,
+        "confidence": 0.0831,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "-",
+        "normalized_text": "-",
+        "start_char": 992,
+        "end_char": 993,
+        "confidence": 0.0746,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "1",
+        "normalized_text": "1",
+        "start_char": 993,
+        "end_char": 994,
+        "confidence": 0.0915,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "-",
+        "normalized_text": "-",
+        "start_char": 1016,
+        "end_char": 1017,
+        "confidence": 0.0731,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "LOCATION",
+        "text": "significantly",
+        "normalized_text": "significantly",
+        "start_char": 1045,
+        "end_char": 1058,
+        "confidence": 0.0788,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "adoption",
+        "normalized_text": "adoption",
+        "start_char": 1073,
+        "end_char": 1081,
+        "confidence": 0.0873,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "regulatory",
+        "normalized_text": "regulatory",
+        "start_char": 1089,
+        "end_char": 1099,
+        "confidence": 0.0799,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "STATUTE",
+        "text": "regulatory",
+        "normalized_text": "regulatory",
+        "start_char": 1124,
+        "end_char": 1134,
+        "confidence": 0.0844,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "expert",
+        "normalized_text": "expert",
+        "start_char": 1159,
+        "end_char": 1165,
+        "confidence": 0.087,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "statutory",
+        "normalized_text": "statutory",
+        "start_char": 1166,
+        "end_char": 1175,
+        "confidence": 0.0887,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "central",
+        "normalized_text": "central",
+        "start_char": 1190,
+        "end_char": 1197,
+        "confidence": 0.0727,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "bank",
+        "normalized_text": "bank",
+        "start_char": 1198,
+        "end_char": 1202,
+        "confidence": 0.0747,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "SECTION",
+        "text": "entitled",
+        "normalized_text": "entitled",
+        "start_char": 1206,
+        "end_char": 1214,
+        "confidence": 0.1034,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "COURT",
+        "text": "judicial",
+        "normalized_text": "judicial",
+        "start_char": 1218,
+        "end_char": 1226,
+        "confidence": 0.1033,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "ORGANIZATION",
+        "text": "pal",
+        "normalized_text": "pal",
+        "start_char": 1256,
+        "end_char": 1259,
+        "confidence": 0.0718,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      },
+      {
+        "label": "PERSON",
+        "text": "unconstitutional",
+        "normalized_text": "unconstitutional",
+        "start_char": 1278,
+        "end_char": 1294,
+        "confidence": 0.1023,
+        "source": "neural_ner",
+        "match_status": "UNVERIFIED_MODEL_PREDICTION"
+      }
+    ],
+    "citations": [
+      {
+        "citation_type": "SECTION",
+        "subtype": "SECTION",
+        "matched_text": "Section 35A",
+        "normalized_text": "Section 35A",
+        "start_char": 260,
+        "end_char": 271,
+        "match_status": "UNMATCHED",
+        "metadata": {
+          "provision_type": "Section",
+          "number": "35A",
+          "is_multiple": false,
+          "parent_statute": "Banking Regulation Act, 1949",
+          "parent_statute_span": [
+            279,
+            307
+          ]
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      },
+      {
+        "citation_type": "STATUTE",
+        "subtype": "FULL_ACT",
+        "matched_text": "Banking Regulation Act, 1949",
+        "normalized_text": "Banking Regulation Act, 1949",
+        "start_char": 279,
+        "end_char": 307,
+        "match_status": "UNMATCHED",
+        "metadata": {
+          "act_name": "Banking Regulation Act",
+          "year": 1949,
+          "is_abbreviation_expansion": false
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      },
+      {
+        "citation_type": "SECTION",
+        "subtype": "ARTICLE",
+        "matched_text": "Article 19(1)(g)",
+        "normalized_text": "Article 19(1)(g)",
+        "start_char": 614,
+        "end_char": 630,
+        "match_status": "UNMATCHED",
+        "metadata": {
+          "provision_type": "Article",
+          "number": "19(1)(g)",
+          "is_multiple": false,
+          "parent_statute": "Constitution of India",
+          "parent_statute_span": [
+            638,
+            659
+          ]
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      },
+      {
+        "citation_type": "STATUTE",
+        "subtype": "CONSTITUTION",
+        "matched_text": "Constitution of India",
+        "normalized_text": "Constitution of India",
+        "start_char": 638,
+        "end_char": 659,
+        "match_status": "UNMATCHED",
+        "metadata": {
+          "act_name": "Constitution of India",
+          "year": 1950,
+          "is_constitution": true
+        },
+        "source": "citation_extractor",
+        "confidence": 1.0
+      }
+    ],
+    "procedural_paragraphs": [
+      {
+        "paragraph_index": 0,
+        "char_start": 0,
+        "char_end": 88,
+        "text": "IN THE SUPREME COURT OF INDIA\nCIVIL APPELLATE JURISDICTION\nCivil Appeal No. 4502 of 2023",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1588,
+          "distribution": {
+            "FACTS": 0.1355,
+            "ISSUES": 0.139,
+            "ARGUMENTS": 0.1467,
+            "EVIDENCE": 0.1316,
+            "REASONING": 0.1393,
+            "DECISION": 0.1491,
+            "PROCEDURAL": 0.1588
+          }
+        },
+        "entities": [
+          {
+            "label": "COURT",
+            "text": "SUPREME COURT",
+            "start_char": 7,
+            "end_char": 20,
+            "confidence": 0.0903,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "INDIA",
+            "start_char": 24,
+            "end_char": 29,
+            "confidence": 0.0803,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "CIVIL",
+            "start_char": 30,
+            "end_char": 35,
+            "confidence": 0.0735,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "APPELLATE",
+            "start_char": 36,
+            "end_char": 45,
+            "confidence": 0.0829,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "JURISDICTION",
+            "start_char": 46,
+            "end_char": 58,
+            "confidence": 0.0707,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Civil",
+            "start_char": 59,
+            "end_char": 64,
+            "confidence": 0.0841,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "Appeal",
+            "start_char": 65,
+            "end_char": 71,
+            "confidence": 0.0916,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "No",
+            "start_char": 72,
+            "end_char": 74,
+            "confidence": 0.0913,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "2",
+            "start_char": 79,
+            "end_char": 80,
+            "confidence": 0.0675,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "202",
+            "start_char": 84,
+            "end_char": 87,
+            "confidence": 0.0827,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "3",
+            "start_char": 87,
+            "end_char": 88,
+            "confidence": 0.0696,
+            "paragraph_index": 0,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 1,
+        "char_start": 90,
+        "char_end": 196,
+        "text": "[HON'BLE DR. JUSTICE D.Y. CHANDRACHUD, CHIEF JUSTICE OF INDIA AND HON'BLE MR. JUSTICE J.B. PARDIWALA, JJ.]",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1641,
+          "distribution": {
+            "FACTS": 0.138,
+            "ISSUES": 0.139,
+            "ARGUMENTS": 0.1421,
+            "EVIDENCE": 0.1373,
+            "REASONING": 0.1365,
+            "DECISION": 0.143,
+            "PROCEDURAL": 0.1641
+          }
+        },
+        "entities": [
+          {
+            "label": "ORGANIZATION",
+            "text": "[",
+            "start_char": 90,
+            "end_char": 91,
+            "confidence": 0.1176,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "HON",
+            "start_char": 91,
+            "end_char": 94,
+            "confidence": 0.0738,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "B",
+            "start_char": 95,
+            "end_char": 96,
+            "confidence": 0.0681,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "LE",
+            "start_char": 96,
+            "end_char": 98,
+            "confidence": 0.0723,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "DR",
+            "start_char": 99,
+            "end_char": 101,
+            "confidence": 0.0847,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 101,
+            "end_char": 102,
+            "confidence": 0.0787,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 103,
+            "end_char": 110,
+            "confidence": 0.1444,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "D",
+            "start_char": 111,
+            "end_char": 112,
+            "confidence": 0.0688,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".Y",
+            "start_char": 112,
+            "end_char": 114,
+            "confidence": 0.0727,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 114,
+            "end_char": 115,
+            "confidence": 0.0789,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "CHANDRA",
+            "start_char": 116,
+            "end_char": 123,
+            "confidence": 0.088,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "CHU",
+            "start_char": 123,
+            "end_char": 126,
+            "confidence": 0.0871,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "CHIEF",
+            "start_char": 129,
+            "end_char": 134,
+            "confidence": 0.0764,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 135,
+            "end_char": 142,
+            "confidence": 0.1278,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "INDIA",
+            "start_char": 146,
+            "end_char": 151,
+            "confidence": 0.0833,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "HON",
+            "start_char": 156,
+            "end_char": 159,
+            "confidence": 0.0818,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "'B",
+            "start_char": 159,
+            "end_char": 161,
+            "confidence": 0.0715,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "DATE",
+            "text": "LE",
+            "start_char": 161,
+            "end_char": 163,
+            "confidence": 0.0689,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "MR",
+            "start_char": 164,
+            "end_char": 166,
+            "confidence": 0.0749,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 166,
+            "end_char": 167,
+            "confidence": 0.076,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JUSTICE",
+            "start_char": 168,
+            "end_char": 175,
+            "confidence": 0.1314,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "J",
+            "start_char": 176,
+            "end_char": 177,
+            "confidence": 0.064,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".B",
+            "start_char": 177,
+            "end_char": 179,
+            "confidence": 0.07,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 179,
+            "end_char": 180,
+            "confidence": 0.0748,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "PAR",
+            "start_char": 181,
+            "end_char": 184,
+            "confidence": 0.0744,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "DI",
+            "start_char": 184,
+            "end_char": 186,
+            "confidence": 0.0685,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "WALA",
+            "start_char": 186,
+            "end_char": 190,
+            "confidence": 0.0722,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "JJ",
+            "start_char": 192,
+            "end_char": 194,
+            "confidence": 0.0626,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": ".",
+            "start_char": 194,
+            "end_char": 195,
+            "confidence": 0.0767,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "]",
+            "start_char": 195,
+            "end_char": 196,
+            "confidence": 0.0917,
+            "paragraph_index": 1,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      },
+      {
+        "paragraph_index": 3,
+        "char_start": 473,
+        "char_end": 660,
+        "text": "The question of law is whether the regulatory directions issued by the Reserve Bank of India violate the fundamental rights guaranteed under Article 19(1)(g) of the Constitution of India.",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1503,
+          "distribution": {
+            "FACTS": 0.1359,
+            "ISSUES": 0.1394,
+            "ARGUMENTS": 0.147,
+            "EVIDENCE": 0.1377,
+            "REASONING": 0.1435,
+            "DECISION": 0.1462,
+            "PROCEDURAL": 0.1503
+          }
+        },
+        "entities": [
+          {
+            "label": "SECTION",
+            "text": "question",
+            "start_char": 477,
+            "end_char": 485,
+            "confidence": 0.0847,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "law",
+            "start_char": 489,
+            "end_char": 492,
+            "confidence": 0.0773,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "whether",
+            "start_char": 496,
+            "end_char": 503,
+            "confidence": 0.0868,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "regulatory",
+            "start_char": 508,
+            "end_char": 518,
+            "confidence": 0.0925,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "Bank",
+            "start_char": 552,
+            "end_char": 556,
+            "confidence": 0.0749,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "India",
+            "start_char": 560,
+            "end_char": 565,
+            "confidence": 0.0771,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "rights",
+            "start_char": 590,
+            "end_char": 596,
+            "confidence": 0.0865,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "guaranteed",
+            "start_char": 597,
+            "end_char": 607,
+            "confidence": 0.0851,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "Article 19",
+            "start_char": 614,
+            "end_char": 624,
+            "confidence": 0.1133,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "1",
+            "start_char": 625,
+            "end_char": 626,
+            "confidence": 0.072,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "g",
+            "start_char": 628,
+            "end_char": 629,
+            "confidence": 0.0894,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "Constitution",
+            "start_char": 638,
+            "end_char": 650,
+            "confidence": 0.0732,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          },
+          {
+            "label": "CASE_CITATION",
+            "text": "India",
+            "start_char": 654,
+            "end_char": 659,
+            "confidence": 0.078,
+            "paragraph_index": 3,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": [
+          {
+            "citation_type": "SECTION",
+            "subtype": "ARTICLE",
+            "matched_text": "Article 19(1)(g)",
+            "normalized_text": "Article 19(1)(g)",
+            "start_char": 614,
+            "end_char": 630,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "provision_type": "Article",
+              "number": "19(1)(g)",
+              "is_multiple": false,
+              "parent_statute": "Constitution of India",
+              "parent_statute_span": [
+                638,
+                659
+              ]
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          },
+          {
+            "citation_type": "STATUTE",
+            "subtype": "CONSTITUTION",
+            "matched_text": "Constitution of India",
+            "normalized_text": "Constitution of India",
+            "start_char": 638,
+            "end_char": 659,
+            "match_status": "UNMATCHED",
+            "metadata": {
+              "act_name": "Constitution of India",
+              "year": 1950,
+              "is_constitution": true
+            },
+            "source": "citation_extractor",
+            "confidence": 1.0
+          }
+        ]
+      },
+      {
+        "paragraph_index": 5,
+        "char_start": 941,
+        "char_end": 1110,
+        "text": "The data presented by the central bank in Exhibit R-1 demonstrates that non-performing assets decreased significantly following the adoption of the regulatory framework.",
+        "rhetorical_role": {
+          "primary_role": "PROCEDURAL",
+          "confidence": 0.1468,
+          "distribution": {
+            "FACTS": 0.1373,
+            "ISSUES": 0.1402,
+            "ARGUMENTS": 0.1444,
+            "EVIDENCE": 0.1454,
+            "REASONING": 0.1407,
+            "DECISION": 0.1453,
+            "PROCEDURAL": 0.1468
+          }
+        },
+        "entities": [
+          {
+            "label": "CASE_CITATION",
+            "text": "central",
+            "start_char": 967,
+            "end_char": 974,
+            "confidence": 0.0779,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "bank",
+            "start_char": 975,
+            "end_char": 979,
+            "confidence": 0.0771,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "R",
+            "start_char": 991,
+            "end_char": 992,
+            "confidence": 0.0831,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "-",
+            "start_char": 992,
+            "end_char": 993,
+            "confidence": 0.0746,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "1",
+            "start_char": 993,
+            "end_char": 994,
+            "confidence": 0.0915,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "-",
+            "start_char": 1016,
+            "end_char": 1017,
+            "confidence": 0.0731,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "LOCATION",
+            "text": "significantly",
+            "start_char": 1045,
+            "end_char": 1058,
+            "confidence": 0.0788,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "adoption",
+            "start_char": 1073,
+            "end_char": 1081,
+            "confidence": 0.0873,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          },
+          {
+            "label": "STATUTE",
+            "text": "regulatory",
+            "start_char": 1089,
+            "end_char": 1099,
+            "confidence": 0.0799,
+            "paragraph_index": 5,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      }
+    ],
+    "decision_paragraphs": [
+      {
+        "paragraph_index": 6,
+        "char_start": 1112,
+        "char_end": 1295,
+        "text": "An economic regulatory policy formulated by an expert statutory body like the central bank is entitled to judicial deference unless shown to be palpably arbitrary or unconstitutional.",
+        "rhetorical_role": {
+          "primary_role": "DECISION",
+          "confidence": 0.1466,
+          "distribution": {
+            "FACTS": 0.1361,
+            "ISSUES": 0.1419,
+            "ARGUMENTS": 0.1445,
+            "EVIDENCE": 0.141,
+            "REASONING": 0.1446,
+            "DECISION": 0.1466,
+            "PROCEDURAL": 0.1452
+          }
+        },
+        "entities": [
+          {
+            "label": "STATUTE",
+            "text": "regulatory",
+            "start_char": 1124,
+            "end_char": 1134,
+            "confidence": 0.0844,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "expert",
+            "start_char": 1159,
+            "end_char": 1165,
+            "confidence": 0.087,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "statutory",
+            "start_char": 1166,
+            "end_char": 1175,
+            "confidence": 0.0887,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "central",
+            "start_char": 1190,
+            "end_char": 1197,
+            "confidence": 0.0727,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "bank",
+            "start_char": 1198,
+            "end_char": 1202,
+            "confidence": 0.0747,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "SECTION",
+            "text": "entitled",
+            "start_char": 1206,
+            "end_char": 1214,
+            "confidence": 0.1034,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "COURT",
+            "text": "judicial",
+            "start_char": 1218,
+            "end_char": 1226,
+            "confidence": 0.1033,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "ORGANIZATION",
+            "text": "pal",
+            "start_char": 1256,
+            "end_char": 1259,
+            "confidence": 0.0718,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          },
+          {
+            "label": "PERSON",
+            "text": "unconstitutional",
+            "start_char": 1278,
+            "end_char": 1294,
+            "confidence": 0.1023,
+            "paragraph_index": 6,
+            "source": "neural_ner"
+          }
+        ],
+        "citations": []
+      }
+    ],
+    "statutory_provisions": [],
+    "cases_cited": [],
+    "processing_time_ms": 142.15
+  }
+]

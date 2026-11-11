@@ -1,0 +1,43 @@
+<View>
+  <!-- LawLingo Rhetorical Role Classification (Strictly Single-Label) -->
+  <Header value="LawLingo Rhetorical Role Classification (Indian Supreme Court)"/>
+  
+  <View style="border: 1px solid #d9d9d9; padding: 15px; border-radius: 4px; margin-top: 10px; background: #fafafa; font-size: 15px; line-height: 1.6;">
+    <Text name="text" value="$text"/>
+  </View>
+
+  <!-- Strictly Single-Label Primary Rhetorical Role -->
+  <View style="margin-top: 20px; padding: 12px; background: #f0f5ff; border: 1px solid #adc6ff; border-radius: 4px;">
+    <Header size="4" value="1. Primary Rhetorical Role (Mandatory - Select Exactly One)"/>
+    <Choices name="rhetorical_role" toName="text" choice="single" showInline="true" required="true">
+      <Choice value="FACTS" hotkey="1" hint="Background events, FIR details, lower court chronology"/>
+      <Choice value="ISSUES" hotkey="2" hint="Questions framed for determination by the court"/>
+      <Choice value="ARGUMENTS" hotkey="3" hint="Submissions, contentions, and pleas by counsel"/>
+      <Choice value="EVIDENCE" hotkey="4" hint="Witness testimony, documents, exhibits, medical reports"/>
+      <Choice value="REASONING" hotkey="5" hint="Court's legal analysis, statutory interpretation, precedent synthesis"/>
+      <Choice value="DECISION" hotkey="6" hint="Operative ruling, decree, disposal, bail grant/rejection, sentence"/>
+      <Choice value="PROCEDURAL" hotkey="7" hint="Bench/coram, appearances, title, procedural directions, citations list"/>
+    </Choices>
+  </View>
+
+  <!-- Auxiliary Secondary Roles for Multi-Discursive Paragraphs (Optional, Not Used in Loss) -->
+  <View style="margin-top: 15px; padding: 12px; background: #fbfbfb; border: 1px solid #e8e8e8; border-radius: 4px;">
+    <Header size="5" value="2. Secondary Role(s) (Optional - Auxiliary Context Only)"/>
+    <Choices name="secondary_roles" toName="text" choice="multiple" showInline="true">
+      <Choice value="FACTS"/>
+      <Choice value="ISSUES"/>
+      <Choice value="ARGUMENTS"/>
+      <Choice value="EVIDENCE"/>
+      <Choice value="REASONING"/>
+      <Choice value="DECISION"/>
+      <Choice value="PROCEDURAL"/>
+    </Choices>
+  </View>
+
+  <!-- Annotator Notes & Confidence Flag -->
+  <View style="margin-top: 15px;">
+    <Header size="5" value="3. Annotation Notes &amp; Boundary Uncertainty"/>
+    <TextArea name="notes" toName="text" placeholder="Record reasons for overriding suggestions, boundary blending notes, or difficult classifications..." rows="2" editable="true"/>
+  </View>
+</View>
+

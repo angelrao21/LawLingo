@@ -1,0 +1,4 @@
+"""
+LawLingo Models Package.
+"""
+

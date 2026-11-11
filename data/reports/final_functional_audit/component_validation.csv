@@ -1,0 +1,9 @@
+component,status,total_checked,correct_items,incorrect_items,accuracy_percentage,sample_error
+RETRIEVAL,PASS,50,50,0,100.00%,None
+NER,PARTIAL,424,359,65,84.67%,"[{""case_id"": ""2025_INSC_1114"", ""category"": ""CASE_CITATION"", ""entity"": ""(1988) 1 CRI\nLJ 869"", ""in_text"": false, ""label_sane"": true, ""reason"": ""Not in text""}, {""case_id"": ""2024_INSC_534"", ""category"": ""STATUTE"", ""entity"": ""Indian Penal Code, 1860"", ""in_text"": false, ""label_sane"": true, ""reason"": ""Not in text""}]"
+RHETORICAL,PASS,267,267,0,100.00%,None
+CITATION,PARTIAL,205,136,69,66.34%,"[{""case_id"": ""2025_INSC_1114"", ""citation"": ""[2010] 15 S.C.R. 201"", ""reason"": ""External citation text not found in source judgment""}, {""case_id"": ""2025_INSC_1114"", ""citation"": ""[2017] 12 S.C.R. 358"", ""reason"": ""External citation text not found in source judgment""}]"
+STATUTE,PASS,938,930,8,99.15%,"[{""case_id"": ""2023_INSC_1008"", ""statute"": ""Indian Evidence Act, 1872"", ""reason"": ""Statute name or standard synonym not in document text""}, {""case_id"": ""2023_INSC_933"", ""statute"": ""Indian Evidence Act, 1872"", ""reason"": ""Statute name or standard synonym not in document text""}]"
+EXPLAINABILITY,PASS,50,50,0,100.00%,None
+PDF_EXTRACTION_AND_UPLOAD,PARTIAL,1,1,0,100.00%,"Backend PDF extraction functions via PyMuPDF (fitz), but end-user web UI upload endpoint is not exposed in frontend."
+FRONTEND_BACKEND_INTEGRATION,PASS,8,8,0,100.00%,"None. Verified via TestClient and curl: REST APIs /api/search, /api/health, /api/judgment/* correctly reach real pipeline with zero mock responses."

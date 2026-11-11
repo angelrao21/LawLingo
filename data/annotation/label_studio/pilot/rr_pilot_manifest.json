@@ -1,0 +1,51 @@
+{
+  "task": "RhetoricalRoles",
+  "pilot_size": 30,
+  "annotator_1_file": "data/annotation/label_studio/pilot/rr_pilot_annotator_1.json",
+  "annotator_2_file": "data/annotation/label_studio/pilot/rr_pilot_annotator_2.json",
+  "sample_ids": [
+    "rr_2023_INSC_558_p0000",
+    "rr_2023_INSC_678_p0000",
+    "rr_2023_INSC_865_p0001",
+    "rr_2023_INSC_1085_p0001",
+    "rr_2023_INSC_381_p0002",
+    "rr_2023_INSC_1075_p0002",
+    "rr_2023_INSC_149_p0003",
+    "rr_2023_INSC_140_p0003",
+    "rr_2023_INSC_250_p0004",
+    "rr_2023_INSC_870_p0004",
+    "rr_2024_INSC_484_p0000",
+    "rr_2024_INSC_669_p0000",
+    "rr_2024_INSC_315_p0001",
+    "rr_2024_INSC_269_p0001",
+    "rr_2024_INSC_290_p0002",
+    "rr_2024_INSC_662_p0002",
+    "rr_2024_INSC_750_p0003",
+    "rr_2024_INSC_1059_p0003",
+    "rr_2024_INSC_135_p0004",
+    "rr_2024_INSC_1100_p0004",
+    "rr_2025_INSC_754_p0000",
+    "rr_2025_INSC_182_p0000",
+    "rr_2025_INSC_961_p0001",
+    "rr_2025_INSC_302_p0001",
+    "rr_2025_INSC_36_p0002",
+    "rr_2025_INSC_1074_p0002",
+    "rr_2025_INSC_471_p0003",
+    "rr_2025_INSC_841_p0003",
+    "rr_2025_INSC_249_p0004",
+    "rr_2025_INSC_1107_p0004"
+  ],
+  "years": [
+    2023,
+    2024,
+    2025
+  ],
+  "positions": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tasks_per_cell": 2
+}

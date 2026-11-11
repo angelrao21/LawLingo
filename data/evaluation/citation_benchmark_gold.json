@@ -1,0 +1,325 @@
+[
+  {
+    "id": "gold_eval_001",
+    "text": "In Moturu Nalini Kanth (2023 INSC 1004), the Supreme Court reversed the High Court decree.",
+    "expected_citations": [
+      {
+        "citation_type": "CASE_CITATION",
+        "raw_text": "2023 INSC 1004",
+        "normalized": "2023 INSC 1004",
+        "matched_document_key": "2023_INSC_1004"
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_002",
+    "text": "The judgment is officially reported as [2023] 16 S.C.R. 644 in the law reports.",
+    "expected_citations": [
+      {
+        "citation_type": "CASE_CITATION",
+        "raw_text": "[2023] 16 S.C.R. 644",
+        "normalized": "[2023] 16 S.C.R. 644",
+        "matched_document_key": "2023_INSC_1004"
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_003",
+    "text": "State of Telangana and Another, 2024 INSC 953 : [2024] 12 SCR 559 : 2024 SCC OnLine SC 3682.",
+    "expected_citations": [
+      {
+        "citation_type": "CASE_CITATION",
+        "raw_text": "2024 INSC 953",
+        "normalized": "2024 INSC 953",
+        "matched_document_key": "2024_INSC_953"
+      },
+      {
+        "citation_type": "CASE_CITATION",
+        "raw_text": "[2024] 12 SCR 559",
+        "normalized": "[2024] 12 S.C.R. 559",
+        "matched_document_key": "2024_INSC_953"
+      },
+      {
+        "citation_type": "CASE_CITATION",
+        "raw_text": "2024 SCC OnLine SC 3682",
+        "normalized": "2024 SCC OnLine SC 3682",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_004",
+    "text": "The principles laid down in (2014) 15 SCC 578 were distinguished by the division bench.",
+    "expected_citations": [
+      {
+        "citation_type": "CASE_CITATION",
+        "raw_text": "(2014) 15 SCC 578",
+        "normalized": "(2014) 15 SCC 578",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_005",
+    "text": "As held by the Constitution Bench in AIR 1967 SC 1643, procedural laws are handmaids of justice.",
+    "expected_citations": [
+      {
+        "citation_type": "CASE_CITATION",
+        "raw_text": "AIR 1967 SC 1643",
+        "normalized": "AIR 1967 SC 1643",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_006",
+    "text": "The accused was prosecuted under the Prevention of Corruption Act, 1988 for pecuniary advantage.",
+    "expected_citations": [
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "Prevention of Corruption Act, 1988",
+        "normalized": "Prevention of Corruption Act, 1988",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_007",
+    "text": "Proceedings initiated under PMLA and IPC cannot run parallel without predicate offence.",
+    "expected_citations": [
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "PMLA",
+        "normalized": "Prevention of Money Laundering Act, 2002",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "IPC",
+        "normalized": "Indian Penal Code, 1860",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_008",
+    "text": "The right to life is protected under Article 21 and Article 39A of the Constitution of India.",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Article 21",
+        "normalized": "Article 21",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Article 39A",
+        "normalized": "Article 39A",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "Constitution of India",
+        "normalized": "Constitution of India",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_009",
+    "text": "Offences alleged u/s. 13(2) r/w 13(1)(d) and Section 302 of the IPC were charged in the FIR.",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "u/s. 13(2) r/w 13(1)(d)",
+        "normalized": "Section 13(2) r/w 13(1)(d)",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Section 302",
+        "normalized": "Section 302",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "IPC",
+        "normalized": "Indian Penal Code, 1860",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_010",
+    "text": "The defendant filed an application under Order VII Rule 11 of the CPC seeking rejection of plaint.",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Order VII Rule 11",
+        "normalized": "Order VII Rule 11",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "CPC",
+        "normalized": "Code of Civil Procedure, 1908",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_011",
+    "text": "Under Order 39 Rule 1, temporary injunction was granted subject to compliance with Rule 9(2).",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Order 39 Rule 1",
+        "normalized": "Order XXXIX Rule 1",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Rule 9(2)",
+        "normalized": "Rule 9(2)",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_012",
+    "text": "The High Court exercised jurisdiction under Article 226 while setting aside the tribunal order.",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Article 226",
+        "normalized": "Article 226",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_013",
+    "text": "In Tarun Kumar, 2023 INSC 1006, reported at [2023] 14 S.C.R. 813, bail was rejected under Section 45.",
+    "expected_citations": [
+      {
+        "citation_type": "CASE_CITATION",
+        "raw_text": "2023 INSC 1006",
+        "normalized": "2023 INSC 1006",
+        "matched_document_key": "2023_INSC_1006"
+      },
+      {
+        "citation_type": "CASE_CITATION",
+        "raw_text": "[2023] 14 S.C.R. 813",
+        "normalized": "[2023] 14 S.C.R. 813",
+        "matched_document_key": "2023_INSC_1006"
+      },
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Section 45",
+        "normalized": "Section 45",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_014",
+    "text": "Sections 420, 465, 467, 468, 471 were invoked in the charge sheet along with Section 120B.",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Sections 420, 465, 467, 468, 471",
+        "normalized": "Sections 420, 465, 467, 468, 471",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Section 120B",
+        "normalized": "Section 120B",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_015",
+    "text": "The appellant contended that the act of the respondent did not constitute any contempt of court.",
+    "expected_citations": []
+  },
+  {
+    "id": "gold_eval_016",
+    "text": "A petition under Section 11 of the Arbitration and Conciliation Act, 1996 was moved for arbitrator appointment.",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Section 11",
+        "normalized": "Section 11",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "Arbitration and Conciliation Act, 1996",
+        "normalized": "Arbitration and Conciliation Act, 1996",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_017",
+    "text": "The complaint filed under Section 138 of the NI Act was dismissed for non-prosecution by the magistrate.",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Section 138",
+        "normalized": "Section 138",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "NI Act",
+        "normalized": "Negotiable Instruments Act, 1881",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_018",
+    "text": "The bench examined the statutory bar under Section 43D(5) of the UAPA.",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Section 43D(5)",
+        "normalized": "Section 43D(5)",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "UAPA",
+        "normalized": "Unlawful Activities (Prevention) Act, 1967",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_019",
+    "text": "The High Court dismissed the petition seeking quashing under Section 482 of the CrPC.",
+    "expected_citations": [
+      {
+        "citation_type": "SECTION",
+        "raw_text": "Section 482",
+        "normalized": "Section 482",
+        "matched_document_key": null
+      },
+      {
+        "citation_type": "STATUTE",
+        "raw_text": "CrPC",
+        "normalized": "Code of Criminal Procedure, 1973",
+        "matched_document_key": null
+      }
+    ]
+  },
+  {
+    "id": "gold_eval_020",
+    "text": "The court heard learned counsel for the parties at length and reserved judgment.",
+    "expected_citations": []
+  }
+]
+

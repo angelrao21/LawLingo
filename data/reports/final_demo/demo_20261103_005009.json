@@ -1,0 +1,175 @@
+{
+  "demo_timestamp": "20261103_005009",
+  "query": "anticipatory bail and personal liberty",
+  "stage_results": {
+    "dataset_verification": "PASS",
+    "model_checkpoint_loading": "PASS",
+    "legalner_inference": "PASS",
+    "rhetorical_inference": "PASS",
+    "model_evaluation": "NOT EVALUABLE (Production) / VERIFIED (Controlled)",
+    "retrieval_evaluation": "FAIL",
+    "legal_intelligence": "PASS",
+    "live_hybrid_search": "PASS",
+    "actual_judgment_retrieval": "PASS",
+    "explainable_search": "PARTIAL"
+  },
+  "retrieved_judgments": [
+    {
+      "rank": 1,
+      "document_key": "2025_INSC_1114",
+      "case_name": "ANNA WAMAN BHALERAO versus STATE OF MAHARASHTRA",
+      "judgment_year": 2025,
+      "rrf_score": 0.032787,
+      "bm25_rank": 1,
+      "semantic_rank": 1,
+      "citation": "[2025] 9 S.C.R. 982",
+      "source_verified": true
+    },
+    {
+      "rank": 2,
+      "document_key": "2023_INSC_1008",
+      "case_name": "PRIYA INDORIA versus STATE OF KARNATAKA AND ORS. ETC.",
+      "judgment_year": 2023,
+      "rrf_score": 0.032258,
+      "bm25_rank": 2,
+      "semantic_rank": 2,
+      "citation": "[2023] 15 S.C.R. 525",
+      "source_verified": true
+    },
+    {
+      "rank": 3,
+      "document_key": "2024_INSC_669",
+      "case_name": "DHANRAJ ASWANI versus AMAR S. MULCHANDANI & ANR.",
+      "judgment_year": 2024,
+      "rrf_score": 0.03055,
+      "bm25_rank": 4,
+      "semantic_rank": 7,
+      "citation": "[2024] 9 S.C.R. 257",
+      "source_verified": true
+    },
+    {
+      "rank": 4,
+      "document_key": "2024_INSC_625",
+      "case_name": "SHAJAN SKARIA versus THE STATE OF KERALA & ANR.",
+      "judgment_year": 2024,
+      "rrf_score": 0.029857,
+      "bm25_rank": 8,
+      "semantic_rank": 6,
+      "citation": "[2024] 8 S.C.R. 1086",
+      "source_verified": true
+    },
+    {
+      "rank": 5,
+      "document_key": "2023_INSC_612",
+      "case_name": "PRATIBHA MANCHANDA & ANR versus STATE OF HARYANA & ANR",
+      "judgment_year": 2023,
+      "rrf_score": 0.02879,
+      "bm25_rank": 11,
+      "semantic_rank": 8,
+      "citation": "[2023] 10 S.C.R. 411",
+      "source_verified": true
+    }
+  ],
+  "stage_logs": {
+    "stage1": {
+      "status": "PASS"
+    },
+    "stage2_ner": {
+      "checkpoint": "models/legal_ner_inlegalbert/best_tuned_checkpoint",
+      "entities": [
+        {
+          "label": "PERSON",
+          "text": "India"
+        },
+        {
+          "label": "ORGANIZATION",
+          "text": "ya"
+        },
+        {
+          "label": "SECTION",
+          "text": "438"
+        },
+        {
+          "label": "STATUTE",
+          "text": "Code"
+        },
+        {
+          "label": "PERSON",
+          "text": "Criminal"
+        },
+        {
+          "label": "PERSON",
+          "text": "1973"
+        },
+        {
+          "label": "STATUTE",
+          "text": "ci"
+        },
+        {
+          "label": "PERSON",
+          "text": "Justice"
+        },
+        {
+          "label": "PERSON",
+          "text": "Y"
+        },
+        {
+          "label": "PERSON",
+          "text": "Justice Ab"
+        },
+        {
+          "label": "ORGANIZATION",
+          "text": "hay"
+        },
+        {
+          "label": "STATUTE",
+          "text": "Ok"
+        },
+        {
+          "label": "ORGANIZATION",
+          "text": "a"
+        },
+        {
+          "label": "PERSON",
+          "text": "16"
+        },
+        {
+          "label": "DATE",
+          "text": "October 202"
+        },
+        {
+          "label": "PERSON",
+          "text": "3"
+        },
+        {
+          "label": "SECTION",
+          "text": "Article 21"
+        },
+        {
+          "label": "PERSON",
+          "text": "India"
+        },
+        {
+          "label": "LOCATION",
+          "text": "liberty"
+        }
+      ],
+      "latency_ms": 529.5
+    },
+    "stage2_rr": {
+      "samples_classified": 4
+    },
+    "stage3": {
+      "status": "NOT EVALUABLE (Production) / VERIFIED (Controlled)"
+    },
+    "stage5": {
+      "status": "PASS",
+      "citations_extracted": 3
+    },
+    "stage6": {
+      "status": "PASS",
+      "retrieved": 5,
+      "ret_ms": 2294
+    }
+  }
+}
