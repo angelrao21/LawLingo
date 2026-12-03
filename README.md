@@ -114,6 +114,7 @@ HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 python3 -m unittest discover tests
 ## Documentation Index (`docs/`)
 
 - [Project Report](docs/PROJECT_REPORT.md) — Full academic report (abstract, literature review, methodology, results, limitations)
+- [Phase 10 Research Report](docs/PHASE_10_RESEARCH_REPORT.md) — Phase 10 model improvements, hard-negative study & validation results
 - [System Architecture](docs/ARCHITECTURE.md) — Mermaid diagrams for system, NLP, training, retrieval & storage pipelines
 - [NLP Concepts Mapping](docs/NLP_CONCEPTS.md) — Course syllabus alignment mapped to exact source files
 - [Model Training](docs/MODEL_TRAINING.md) — Genuine training splits, hyperparameters, loss curves & evaluation metrics

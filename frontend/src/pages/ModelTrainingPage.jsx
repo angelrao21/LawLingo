@@ -197,6 +197,82 @@ export default function ModelTrainingPage() {
         </div>
       )}
 
+      {/* Phase 10 Original vs Improved Comparison (Rendered from real JSON when present) */}
+      {data.phase10_improvements && (
+        <div className="legal-card border-brass-300 p-5 space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="font-serif text-base font-semibold text-navy-900">
+              Phase 10 Before vs. After Model Improvements ({data.phase10_improvements.backbone})
+            </h3>
+            <span className="px-2.5 py-0.5 rounded-full bg-brass-50 text-brass-700 border border-brass-200 font-mono text-[11px]">
+              Hardware: {data.phase10_improvements.hardware}
+            </span>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left">
+              <thead className="bg-ivory-100 text-navy-700 border-b border-ivory-300">
+                <tr>
+                  <th className="py-2 px-3">Model</th>
+                  <th className="py-2 px-3">Metric</th>
+                  <th className="py-2 px-3">Previous</th>
+                  <th className="py-2 px-3">Phase 10 Improved</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-ivory-200 font-mono">
+                {data.phase10_improvements.classical_rhetorical_tuned && (
+                  <tr>
+                    <td className="py-2 px-3 font-sans font-medium text-navy-900">
+                      Classical RR ({data.phase10_improvements.classical_rhetorical_tuned.best_model_name})
+                    </td>
+                    <td className="py-2 px-3">Acc / Macro-F1</td>
+                    <td className="py-2 px-3">
+                      {data.classical_baselines?.rhetorical_role_baselines?.logistic_regression?.accuracy} /{" "}
+                      {data.classical_baselines?.rhetorical_role_baselines?.logistic_regression?.macro_f1}
+                    </td>
+                    <td className="py-2 px-3 font-semibold text-teal-700">
+                      {data.phase10_improvements.classical_rhetorical_tuned.test_evaluation?.accuracy} /{" "}
+                      {data.phase10_improvements.classical_rhetorical_tuned.test_evaluation?.macro_f1}
+                    </td>
+                  </tr>
+                )}
+                {data.phase10_improvements.rhetorical_roles_phase10?.test_evaluation && (
+                  <tr>
+                    <td className="py-2 px-3 font-sans font-medium text-navy-900">
+                      Rhetorical Roles MiniLM (Full Train)
+                    </td>
+                    <td className="py-2 px-3">Acc / Macro-F1</td>
+                    <td className="py-2 px-3">
+                      {data.rhetorical_roles?.evaluation?.test_evaluation?.accuracy} /{" "}
+                      {data.rhetorical_roles?.evaluation?.test_evaluation?.macro_f1}
+                    </td>
+                    <td className="py-2 px-3 font-semibold text-teal-700">
+                      {data.phase10_improvements.rhetorical_roles_phase10.test_evaluation.accuracy} /{" "}
+                      {data.phase10_improvements.rhetorical_roles_phase10.test_evaluation.macro_f1}
+                    </td>
+                  </tr>
+                )}
+                {data.phase10_improvements.legal_ner_phase10?.test_evaluation && (
+                  <tr>
+                    <td className="py-2 px-3 font-sans font-medium text-navy-900">
+                      LegalNER MiniLM (Precision-Balanced)
+                    </td>
+                    <td className="py-2 px-3">Micro-F1 / Macro-F1</td>
+                    <td className="py-2 px-3">
+                      {data.legal_ner?.evaluation?.test_evaluation?.overall_f1} /{" "}
+                      {data.legal_ner?.evaluation?.test_evaluation?.macro_f1}
+                    </td>
+                    <td className="py-2 px-3 font-semibold text-teal-700">
+                      {data.phase10_improvements.legal_ner_phase10.test_evaluation.overall_f1} /{" "}
+                      {data.phase10_improvements.legal_ner_phase10.test_evaluation.macro_f1}
+                    </td>
+                  </tr>
+                )}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+
       {/* Confusion Matrix */}
       {confMatrix && (
         <div className="bg-white rounded-xl border border-slate-200 p-5">

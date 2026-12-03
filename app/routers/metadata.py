@@ -38,6 +38,7 @@ async def get_models_metadata():
     reranker = _load_json_safe("data/reports/model_evaluation/reranker_training_summary.json")
     ner_meta = _load_json_safe("models/legal_ner_inlegalbert/best_tuned_checkpoint/model_metadata.json")
     rr_meta = _load_json_safe("models/rhetorical_roles_inlegalbert/best_tuned_checkpoint/model_metadata.json")
+    phase10_models = _load_json_safe("data/reports/model_evaluation/phase10_model_improvements.json")
 
     payload = {
         "success": True,
@@ -46,6 +47,7 @@ async def get_models_metadata():
             "rhetorical_roles": {"metadata": rr_meta, "evaluation": rr_eval},
             "classical_baselines": classical,
             "precedent_reranker": reranker,
+            "phase10_improvements": phase10_models,
         },
     }
     engine.cache.set("meta:models", payload)
@@ -65,11 +67,13 @@ async def get_benchmarks():
     phase3 = _load_json_safe("data/reports/retrieval_evaluation/phase3_nlp_benchmark.json")
     phase4 = _load_json_safe("data/reports/retrieval_evaluation/phase4_nlp_vs_llm_comparison.json")
     phase7 = _load_json_safe("data/reports/retrieval_evaluation/phase7_research_validation.json")
+    phase10 = _load_json_safe("data/reports/retrieval_evaluation/phase10_retrieval_validation.json")
     payload = {
         "success": True,
         "phase3_nlp_benchmark": phase3,
         "phase4_nlp_vs_llm": phase4,
         "phase7_research_validation": phase7,
+        "phase10_research_validation": phase10,
     }
     engine.cache.set("meta:benchmarks", payload)
     return payload

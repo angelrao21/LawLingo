@@ -1,0 +1,414 @@
+{
+  "backbone": "sentence-transformers/all-MiniLM-L6-v2",
+  "hardware": "CPU",
+  "classical_rhetorical_tuned": {
+    "best_model_name": "tfidf30k_logreg_C2",
+    "test_evaluation": {
+      "accuracy": 0.6495,
+      "macro_precision": 0.5927,
+      "macro_recall": 0.6554,
+      "macro_f1": 0.6152,
+      "weighted_f1": 0.6575,
+      "confusion_matrix": [
+        [
+          385,
+          7,
+          20,
+          0,
+          118,
+          7,
+          44
+        ],
+        [
+          3,
+          41,
+          0,
+          0,
+          3,
+          0,
+          4
+        ],
+        [
+          24,
+          1,
+          43,
+          0,
+          31,
+          2,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          236,
+          7,
+          90,
+          0,
+          814,
+          23,
+          71
+        ],
+        [
+          4,
+          0,
+          2,
+          0,
+          11,
+          71,
+          4
+        ],
+        [
+          97,
+          4,
+          17,
+          0,
+          159,
+          17,
+          523
+        ]
+      ]
+    }
+  },
+  "rhetorical_roles_phase10": {
+    "checkpoint": "models/rhetorical_roles_minilm/phase10_checkpoint/best_checkpoint",
+    "test_evaluation": {
+      "accuracy": 0.7024,
+      "macro_precision": 0.6746,
+      "macro_recall": 0.6665,
+      "macro_f1": 0.6668,
+      "weighted_f1": 0.7038,
+      "per_class": {
+        "FACTS": {
+          "precision": 0.5793,
+          "recall": 0.685,
+          "f1": 0.6278,
+          "support": 581
+        },
+        "ISSUES": {
+          "precision": 0.7222,
+          "recall": 0.7647,
+          "f1": 0.7429,
+          "support": 51
+        },
+        "ARGUMENTS": {
+          "precision": 0.4457,
+          "recall": 0.3796,
+          "f1": 0.41,
+          "support": 108
+        },
+        "EVIDENCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "REASONING": {
+          "precision": 0.707,
+          "recall": 0.7623,
+          "f1": 0.7336,
+          "support": 1241
+        },
+        "DECISION": {
+          "precision": 0.734,
+          "recall": 0.75,
+          "f1": 0.7419,
+          "support": 92
+        },
+        "PROCEDURAL": {
+          "precision": 0.8592,
+          "recall": 0.6573,
+          "f1": 0.7448,
+          "support": 817
+        }
+      },
+      "confusion_matrix": [
+        [
+          398,
+          6,
+          6,
+          0,
+          141,
+          1,
+          29
+        ],
+        [
+          1,
+          39,
+          0,
+          0,
+          10,
+          0,
+          1
+        ],
+        [
+          15,
+          0,
+          41,
+          0,
+          44,
+          2,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          183,
+          7,
+          41,
+          0,
+          946,
+          13,
+          51
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          20,
+          69,
+          1
+        ],
+        [
+          88,
+          2,
+          4,
+          0,
+          177,
+          9,
+          537
+        ]
+      ]
+    }
+  },
+  "legal_ner_phase10": {
+    "model_architecture": "sentence-transformers/all-MiniLM-L6-v2",
+    "best_epoch": 2,
+    "best_val_f1": 0.4037,
+    "hyperparameters": {
+      "learning_rate": 4e-05,
+      "weight_decay": 0.01,
+      "batch_size": 32,
+      "epochs": 2,
+      "warmup_ratio": 0.1,
+      "seed": 42,
+      "patience": 2,
+      "use_class_weights": false,
+      "class_weight_mode": "none"
+    },
+    "training_logs": [
+      {
+        "epoch": 1,
+        "train_loss": 1.1209,
+        "val_loss": 0.4759,
+        "val_precision": 0.2723,
+        "val_recall": 0.3515,
+        "val_f1": 0.3069,
+        "val_macro_f1": 0.1991
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.4297,
+        "val_loss": 0.3627,
+        "val_precision": 0.3561,
+        "val_recall": 0.4659,
+        "val_f1": 0.4037,
+        "val_macro_f1": 0.2885
+      }
+    ],
+    "test_evaluation": {
+      "overall_precision": 0.3177,
+      "overall_recall": 0.451,
+      "overall_f1": 0.3728,
+      "macro_f1": 0.2846,
+      "true_positives": 846,
+      "total_predicted": 2663,
+      "total_gold": 1876,
+      "per_class": {
+        "CASE_CITATION": {
+          "precision": 0.2139,
+          "recall": 0.4329,
+          "f1": 0.2863,
+          "support": 298
+        },
+        "STATUTE": {
+          "precision": 0.1611,
+          "recall": 0.2387,
+          "f1": 0.1924,
+          "support": 222
+        },
+        "PERSON": {
+          "precision": 0.3896,
+          "recall": 0.7978,
+          "f1": 0.5235,
+          "support": 356
+        },
+        "LOCATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 183
+        },
+        "SECTION": {
+          "precision": 0.3558,
+          "recall": 0.655,
+          "f1": 0.4611,
+          "support": 258
+        },
+        "DATE": {
+          "precision": 0.6116,
+          "recall": 0.9009,
+          "f1": 0.7286,
+          "support": 222
+        },
+        "ORGANIZATION": {
+          "precision": 0.0296,
+          "recall": 0.0252,
+          "f1": 0.0272,
+          "support": 159
+        },
+        "COURT": {
+          "precision": 0.1077,
+          "recall": 0.0393,
+          "f1": 0.0576,
+          "support": 178
+        }
+      }
+    },
+    "baseline_comparison": {
+      "overall_precision": 0.6548,
+      "overall_recall": 0.1466,
+      "overall_f1": 0.2395,
+      "macro_f1": 0.1625,
+      "true_positives": 275,
+      "total_predicted": 420,
+      "total_gold": 1876,
+      "per_class": {
+        "STATUTE": {
+          "precision": 0.8381,
+          "recall": 0.3964,
+          "f1": 0.5382,
+          "support": 222
+        },
+        "CASE_CITATION": {
+          "precision": 0.0779,
+          "recall": 0.0201,
+          "f1": 0.032,
+          "support": 298
+        },
+        "PERSON": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 356
+        },
+        "LOCATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 183
+        },
+        "DATE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 222
+        },
+        "SECTION": {
+          "precision": 0.7605,
+          "recall": 0.7016,
+          "f1": 0.7298,
+          "support": 258
+        },
+        "COURT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 178
+        },
+        "ORGANIZATION": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 159
+        }
+      }
+    },
+    "error_analysis": {
+      "overall_f1": 0.3728,
+      "classes_needing_improvement": [
+        {
+          "class": "CASE_CITATION",
+          "f1": 0.2863,
+          "precision": 0.2139,
+          "recall": 0.4329,
+          "support": 298
+        },
+        {
+          "class": "STATUTE",
+          "f1": 0.1924,
+          "precision": 0.1611,
+          "recall": 0.2387,
+          "support": 222
+        },
+        {
+          "class": "PERSON",
+          "f1": 0.5235,
+          "precision": 0.3896,
+          "recall": 0.7978,
+          "support": 356
+        },
+        {
+          "class": "LOCATION",
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 183
+        },
+        {
+          "class": "SECTION",
+          "f1": 0.4611,
+          "precision": 0.3558,
+          "recall": 0.655,
+          "support": 258
+        },
+        {
+          "class": "ORGANIZATION",
+          "f1": 0.0272,
+          "precision": 0.0296,
+          "recall": 0.0252,
+          "support": 159
+        },
+        {
+          "class": "COURT",
+          "f1": 0.0576,
+          "precision": 0.1077,
+          "recall": 0.0393,
+          "support": 178
+        }
+      ],
+      "total_gold_entities": 1876,
+      "total_predicted_entities": 2663
+    },
+    "training_time_seconds": 119.21,
+    "dataset_counts": {
+      "train": 4000,
+      "val": 1394,
+      "test": 949
+    }
+  }
+}

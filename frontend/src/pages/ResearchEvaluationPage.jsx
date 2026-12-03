@@ -254,12 +254,71 @@ export default function ResearchEvaluationPage() {
           </div>
           {Object.keys(coefs).length > 0 && (
             <div className="pt-2 border-t border-slate-100 text-[11px] font-mono text-slate-500">
-              LR Reranker top weights: lexical_jaccard ({coefs.lexical_jaccard}), section_overlap (
+              LR Reranker v1 top weights: lexical_jaccard ({coefs.lexical_jaccard}), section_overlap (
               {coefs.section_overlap}), rrf_norm ({coefs.rrf_score_norm})
             </div>
           )}
         </div>
       </div>
+
+      {/* Phase 10 Retrieval Improvements & Reranker v2 */}
+      {bench.phase10_research_validation && (
+        <div className="legal-card border-brass-300 p-5 space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="font-serif text-base font-semibold text-navy-900">
+              Phase 10 Retrieval Tuning &amp; Reranker v2 (10 Held-Out Disjoint Queries)
+            </h3>
+            <span className="px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-mono text-[11px]">
+              Reranker v2 Test AUC: {bench.phase10_research_validation.reranker_v2?.test_pairwise_roc_auc}
+            </span>
+          </div>
+          <p className="text-xs text-navy-600">
+            Validation-only RRF tuning (best{" "}
+            <code>
+              k={bench.phase10_research_validation.rrf_validation_tuning?.best_config?.rrf_k},{" "}
+              {bench.phase10_research_validation.rrf_validation_tuning?.best_config?.w_bm25}:
+              {bench.phase10_research_validation.rrf_validation_tuning?.best_config?.w_sem}
+            </code>
+            , Val NDCG@10={bench.phase10_research_validation.rrf_validation_tuning?.best_val_ndcg_at_10}) and Reranker
+            v2 (<code>{bench.phase10_research_validation.reranker_v2?.best_model_name}</code>).{" "}
+            {bench.phase10_research_validation.benchmark_audit?.human_annotation_queue_rows} unverified candidate pairs
+            exported for human review.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs text-left">
+              <thead className="bg-ivory-100 text-navy-700 border-b border-ivory-300">
+                <tr>
+                  <th className="py-2 px-3">Method</th>
+                  <th className="py-2 px-3">P@5</th>
+                  <th className="py-2 px-3">R@5</th>
+                  <th className="py-2 px-3">MRR</th>
+                  <th className="py-2 px-3">MAP</th>
+                  <th className="py-2 px-3">NDCG@5</th>
+                  <th className="py-2 px-3">NDCG@10</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-ivory-200 font-mono">
+                {(bench.phase10_research_validation.held_out_test_comparison || []).map((row) => (
+                  <tr
+                    key={row.method}
+                    className={
+                      row.method.includes("Phase 7") || row.method.includes("v2") ? "bg-teal-50/50 font-semibold" : ""
+                    }
+                  >
+                    <td className="py-1.5 px-3 font-sans text-navy-900">{row.method}</td>
+                    <td className="py-1.5 px-3">{row.precision_at_5}</td>
+                    <td className="py-1.5 px-3">{row.recall_at_5}</td>
+                    <td className="py-1.5 px-3">{row.mrr}</td>
+                    <td className="py-1.5 px-3">{row.map}</td>
+                    <td className="py-1.5 px-3">{row.ndcg_at_5}</td>
+                    <td className="py-1.5 px-3">{row.ndcg_at_10}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
