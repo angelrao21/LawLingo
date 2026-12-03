@@ -1,6 +1,15 @@
-# Large generated retrieval indexes
+# Large generated retrieval indexes & raw judgment PDFs
 data/indexes/bm25/
 data/indexes/semantic/
+data/raw/judgments/
+
+# Redundant / experimental model checkpoints (active MiniLM, Reranker v2 & baselines remain tracked)
+models/legal_ner_inlegalbert/
+models/rhetorical_roles_inlegalbert/
+models/legal_ner_minilm/phase10_checkpoint/
+
+# Frontend build output (rebuilt via cd frontend && npm run build)
+frontend/dist/
 
 # Python cache & build artifacts
 __pycache__/
