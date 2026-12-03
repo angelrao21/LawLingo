@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" fill="none" role="img" aria-label="LawLingo — Justice is complex. Understanding it shouldn't be.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111510"/>
+      <stop offset="55%" stop-color="#1A2018"/>
+      <stop offset="100%" stop-color="#20251E"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C9B58A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C9B58A" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#C9B58A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="16.5" stroke="#C9B58A" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Subtle architectural arch grid on right -->
+  <circle cx="980" cy="160" r="126" stroke="#C9B58A" stroke-opacity="0.16" stroke-width="1.2"/>
+  <circle cx="980" cy="160" r="98" stroke="#C9B58A" stroke-opacity="0.12" stroke-dasharray="4 6" stroke-width="1"/>
+  <path d="M980 68V225" stroke="#C9B58A" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="980" cy="64" r="4.5" fill="#C9B58A"/>
+  <path d="M902 98C928 98 954 90 980 84C1006 90 1032 98 1058 98" stroke="#C9B58A" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M902 98L882 152H922L902 98Z" stroke="#DFCFA8" stroke-opacity="0.85" stroke-width="1.6"/>
+  <path d="M880 152C886 168 918 168 924 152H880Z" fill="#C9B58A" fill-opacity="0.22" stroke="#C9B58A" stroke-width="1.8"/>
+  <path d="M1058 98L1038 152H1078L1058 98Z" stroke="#DFCFA8" stroke-opacity="0.85" stroke-width="1.6"/>
+  <path d="M1036 152C1042 168 1074 168 1080 152H1036Z" fill="#C9B58A" fill-opacity="0.22" stroke="#C9B58A" stroke-width="1.8"/>
+  <path d="M926 205C944 194 962 195 980 206C998 195 1016 194 1034 205V242C1016 232 998 233 980 243C962 233 944 232 926 242V205Z" fill="#F2EDE1" fill-opacity="0.1" stroke="#F2EDE1" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M980 206V243" stroke="#C9B58A" stroke-width="1.8"/>
+
+  <!-- Left Editorial Typography -->
+  <rect x="64" y="54" width="320" height="26" rx="13" fill="#20251E" stroke="#C9B58A" stroke-opacity="0.45"/>
+  <text x="80" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1.6" fill="#C9B58A">SUPREME COURT OF INDIA · LEGAL AI</text>
+
+  <text x="64" y="148" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="bold" fill="#F2EDE1">LawLingo</text>
+  <text x="66" y="192" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#C9B58A">Justice is complex. Understanding it shouldn't be.</text>
+
+  <rect x="64" y="218" width="660" height="1.5" fill="url(#goldLine)"/>
+
+  <text x="64" y="256" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" fill="#B4B8AE">
+    Dual-Pipeline Precedent Retrieval · 2,488 Judgments · 70,711 Passages · Grounded Citations
+  </text>
+</svg>

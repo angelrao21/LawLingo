@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="298" viewBox="0 0 760 298">
+<rect width="100%" height="100%" fill="#FDFBF7" rx="10"/>
+<text x="20" y="28" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#0B192C">Phase 10 Before vs. After Model Performance</text>
+<text x="20" y="46" font-family="sans-serif" font-size="11" fill="#486581">Held-Out LegalEval Test Splits (Accuracy for RR, Micro-F1 for LegalNER)</text>
+<text x="20" y="81" font-family="sans-serif" font-size="11" fill="#102A43">Classical RR LogReg (Orig)</text>
+<rect x="240" y="68" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="68" width="353.0" height="18" rx="4" fill="#486581"/>
+<text x="601.0" y="81" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.6346</text>
+<text x="20" y="115" font-family="sans-serif" font-size="11" fill="#102A43">Classical RR Tuned (Phase 10)</text>
+<rect x="240" y="102" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="102" width="361.3" height="18" rx="4" fill="#C59B27"/>
+<text x="609.3" y="115" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.6495</text>
+<text x="20" y="149" font-family="sans-serif" font-size="11" fill="#102A43">Transformer RR MiniLM (8k Orig)</text>
+<rect x="240" y="136" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="136" width="373.6" height="18" rx="4" fill="#486581"/>
+<text x="621.6" y="149" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.6716</text>
+<text x="20" y="183" font-family="sans-serif" font-size="11" fill="#102A43">Transformer RR MiniLM (25.4k P10)</text>
+<rect x="240" y="170" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="170" width="390.7" height="18" rx="4" fill="#0D9488"/>
+<text x="638.7" y="183" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.7024</text>
+<text x="20" y="217" font-family="sans-serif" font-size="11" fill="#102A43">LegalNER MiniLM (sqrt Orig F1)</text>
+<rect x="240" y="204" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="204" width="344.9" height="18" rx="4" fill="#486581"/>
+<text x="592.9" y="217" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.6201</text>
+<text x="20" y="251" font-family="sans-serif" font-size="11" fill="#102A43">LegalNER MiniLM (unweighted P10 F1)</text>
+<rect x="240" y="238" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="238" width="207.4" height="18" rx="4" fill="#0D9488"/>
+<text x="455.4" y="251" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.3728</text>
+</svg>

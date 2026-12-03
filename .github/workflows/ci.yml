@@ -1,0 +1,54 @@
+name: LawLingo CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  frontend-build:
+    name: Frontend Production Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: npm ci --legacy-peer-deps
+      - name: Build production bundle
+        working-directory: frontend
+        run: npm run build
+
+  python-syntax-and-repo-hygiene:
+    name: Python Syntax, Docs Links & Secret Hygiene
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify Python syntax across app, src, scripts, and tests
+        run: python -m compileall -q app src scripts tests
+      - name: Verify README relative asset links resolve on disk
+        run: |
+          python - <<'PY'
+          import os, re
+          text = open("README.md", encoding="utf-8").read()
+          paths = set(re.findall(r'(?:src|href)="([^"]+)"', text))
+          paths.update(re.findall(r'\]\(([^)#]+)\)', text))
+          rel_paths = [p for p in sorted(paths) if not p.startswith(("http://", "https://", "mailto:", "#"))]
+          missing = [p for p in rel_paths if not os.path.exists(p)]
+          assert not missing, f"Missing README paths: {missing}"
+          print(f"Verified {len(rel_paths)} relative README paths.")
+          PY
+      - name: Check for accidental local paths or API key patterns in README
+        run: |
+          if grep -nE "(/Users/|AIzaSy|sk-proj-|gsk_)" README.md; then
+            echo "Found forbidden local path or secret pattern in README.md"
+            exit 1
+          fi

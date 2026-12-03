@@ -1,0 +1,11 @@
+{
+  "task": "LegalNER",
+  "actual_architecture": "sentence-transformers/all-MiniLM-L6-v2",
+  "hidden_size": 384,
+  "num_hidden_layers": 6,
+  "intended_colab_architecture": "law-ai/InLegalBERT",
+  "colab_notebook": "notebooks/train_inlegalbert_colab.ipynb",
+  "legacy_compatibility_path": "models/legal_ner_inlegalbert/best_tuned_checkpoint",
+  "canonical_path": "models/legal_ner_minilm/best_tuned_checkpoint",
+  "note": "Trained locally on LegalEval 2023 dataset using MiniLM-L6-v2; legacy *_inlegalbert path retained for API/test backward compatibility."
+}

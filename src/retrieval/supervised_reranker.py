@@ -85,6 +85,7 @@ class SupervisedPrecedentReranker:
         scaler: Optional[StandardScaler] = None,
         classifier: Optional[LogisticRegression] = None,
         feature_names: Optional[List[str]] = None,
+        rrf_config: Optional[Dict[str, Any]] = None,
     ):
         self.hybrid = hybrid_retriever
         self.rr_service = rhetorical_service
@@ -93,6 +94,7 @@ class SupervisedPrecedentReranker:
             C=1.0, max_iter=1000, class_weight="balanced", random_state=42
         )
         self.feature_names = feature_names or list(FEATURE_NAMES)
+        self.rrf_config = rrf_config
 
     def fit(self, X: np.ndarray, y: np.ndarray) -> Dict[str, Any]:
         X_scaled = self.scaler.fit_transform(X)
@@ -134,7 +136,48 @@ class SupervisedPrecedentReranker:
             scaler=payload["scaler"],
             classifier=payload["classifier"],
             feature_names=payload.get("feature_names"),
+            rrf_config=payload.get("rrf_config"),
         )
+
+    def _build_tuned_rrf_candidates(self, clean_query: str, pool_k: int = 30) -> List[Dict[str, Any]]:
+        from collections import defaultdict
+
+        cfg = self.rrf_config or {"rrf_k": 40, "w_bm25": 1.2, "w_sem": 0.8}
+        rrf_k = int(cfg.get("rrf_k", 40))
+        w_bm25 = float(cfg.get("w_bm25", 1.2))
+        w_sem = float(cfg.get("w_sem", 0.8))
+
+        bm25_cands = self.hybrid.bm25.retrieve(clean_query, top_k=60, mode="chunk", diversify=True)
+        sem_cands = self.hybrid.semantic.retrieve(clean_query, top_k=60, mode="chunk", diversify=True, min_similarity=None)
+
+        scores: Dict[str, float] = defaultdict(float)
+        meta: Dict[str, Dict[str, Any]] = {}
+        bm25_map: Dict[str, float] = {}
+        sem_map: Dict[str, float] = {}
+
+        for rank, r in enumerate(bm25_cands, start=1):
+            dk = r["document_key"]
+            scores[dk] += w_bm25 / (rrf_k + rank)
+            bm25_map[dk] = max(bm25_map.get(dk, 0.0), float(r.get("bm25_score") or r.get("score") or 0.0))
+            if dk not in meta:
+                meta[dk] = r
+
+        for rank, r in enumerate(sem_cands, start=1):
+            dk = r["document_key"]
+            scores[dk] += w_sem / (rrf_k + rank)
+            sem_map[dk] = max(sem_map.get(dk, 0.0), float(r.get("semantic_score") or r.get("score") or 0.0))
+            if dk not in meta:
+                meta[dk] = r
+
+        ranked = sorted(scores.items(), key=lambda x: -x[1])[:pool_k]
+        out = []
+        for rank, (dk, sc) in enumerate(ranked, start=1):
+            item = dict(meta[dk])
+            item["rrf_score"] = sc
+            item["bm25_score"] = bm25_map.get(dk, 0.0)
+            item["semantic_score"] = sem_map.get(dk, 0.0)
+            out.append(item)
+        return out
 
     def retrieve(
         self,
@@ -153,15 +196,18 @@ class SupervisedPrecedentReranker:
         clean_query = query.strip()
         query_signals = extract_statutes_and_sections(clean_query)
 
-        candidates = self.hybrid.retrieve(
-            query=clean_query,
-            top_k=candidate_depth,
-            mode="chunk",
-            candidate_depth=candidate_depth,
-            diversify=True,
-            max_per_case=1,
-            min_similarity=None,
-        )
+        if self.rrf_config:
+            candidates = self._build_tuned_rrf_candidates(clean_query, pool_k=30)
+        else:
+            candidates = self.hybrid.retrieve(
+                query=clean_query,
+                top_k=candidate_depth,
+                mode="chunk",
+                candidate_depth=candidate_depth,
+                diversify=True,
+                max_per_case=1,
+                min_similarity=None,
+            )
 
         filtered = [
             c for c in candidates

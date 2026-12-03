@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+<rect width="100%" height="100%" fill="#FDFBF7" rx="10"/>
+<text x="20" y="28" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#0B192C">Phase 10 Precedent Retrieval Comparison (NDCG@10)</text>
+<text x="20" y="46" font-family="sans-serif" font-size="11" fill="#486581">10 Query-Disjoint Held-Out Test Queries (Deduplicated, NDCG <= 1.0)</text>
+<text x="20" y="81" font-family="sans-serif" font-size="11" fill="#102A43">1. BoW Baseline</text>
+<rect x="240" y="68" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="68" width="90.2" height="18" rx="4" fill="#243B53"/>
+<text x="338.2" y="81" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.0507</text>
+<text x="20" y="115" font-family="sans-serif" font-size="11" fill="#102A43">2. TF-IDF Baseline</text>
+<rect x="240" y="102" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="102" width="217.0" height="18" rx="4" fill="#243B53"/>
+<text x="465.0" y="115" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.1219</text>
+<text x="20" y="149" font-family="sans-serif" font-size="11" fill="#102A43">3. BM25 (legal_tokenize)</text>
+<rect x="240" y="136" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="136" width="290.7" height="18" rx="4" fill="#243B53"/>
+<text x="538.7" y="149" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.1633</text>
+<text x="20" y="183" font-family="sans-serif" font-size="11" fill="#102A43">4. Pretrained SBERT (MiniLM)</text>
+<rect x="240" y="170" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="170" width="343.4" height="18" rx="4" fill="#243B53"/>
+<text x="591.4" y="183" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.1929</text>
+<text x="20" y="217" font-family="sans-serif" font-size="11" fill="#102A43">5. BM25 + SBERT + RRF (k=60)</text>
+<rect x="240" y="204" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="204" width="364.0" height="18" rx="4" fill="#243B53"/>
+<text x="612.0" y="217" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.2045</text>
+<text x="20" y="251" font-family="sans-serif" font-size="11" fill="#102A43">6. Supervised Reranker v1 (Orig)</text>
+<rect x="240" y="238" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="238" width="281.8" height="18" rx="4" fill="#243B53"/>
+<text x="529.8" y="251" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.1583</text>
+<text x="20" y="285" font-family="sans-serif" font-size="11" fill="#102A43">7. RR + Entity Hybrid (Phase 7)</text>
+<rect x="240" y="272" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="272" width="386.3" height="18" rx="4" fill="#0D9488"/>
+<text x="634.3" y="285" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.2170</text>
+<text x="20" y="319" font-family="sans-serif" font-size="11" fill="#102A43">8. Tuned RRF (k=40, 1.2:0.8)</text>
+<rect x="240" y="306" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="306" width="357.1" height="18" rx="4" fill="#243B53"/>
+<text x="605.1" y="319" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.2006</text>
+<text x="20" y="353" font-family="sans-serif" font-size="11" fill="#102A43">9. Supervised Reranker v2 (logreg_C0.05_pure)</text>
+<rect x="240" y="340" width="445" height="18" rx="4" fill="#F3ECE0"/>
+<rect x="240" y="340" width="357.1" height="18" rx="4" fill="#C59B27"/>
+<text x="605.1" y="353" font-family="monospace" font-size="11" font-weight="bold" fill="#0B192C">0.2006</text>
+</svg>

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use LawLingo in academic research or coursework, please cite it using the metadata below."
+title: "LawLingo: Grounded Dual-Pipeline Legal AI & Precedent Intelligence for Indian Supreme Court Judgments"
+type: software
+authors:
+  - alias: "angelrao21"
+repository-code: "https://github.com/angelrao21/LawLingo"
+keywords:
+  - legal-nlp
+  - precedent-retrieval
+  - indian-supreme-court
+  - rhetorical-roles
+  - legal-ner
+  - bm25
+  - sentence-transformers
+  - fastapi
+  - react
+abstract: >-
+  LawLingo is a dual-pipeline legal judgment retrieval and document intelligence
+  platform over 2,488 Supreme Court of India judgments (2023-2025), comparing
+  seven deterministic LLM-free NLP retrievers and fine-tuned legal transformers
+  against an independent 3-stage Google Gemini pipeline.
+date-released: "2026-12-04"

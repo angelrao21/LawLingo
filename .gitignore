@@ -32,3 +32,6 @@ node_modules/
 # Logs and temporary files
 *.log
 *.tmp
+
+# Local annotation scratch workspace
+label_studio_data/

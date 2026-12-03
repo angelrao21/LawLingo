@@ -1,0 +1,65 @@
+{
+  "runtime_reranker_v2_10q_aligned": {
+    "precision_at_5": 0.14,
+    "recall_at_5": 0.1667,
+    "mrr": 0.225,
+    "map": 0.1583,
+    "ndcg_at_5": 0.1923,
+    "ndcg_at_10": 0.2006,
+    "mean_latency_ms": 492.75
+  },
+  "matched_8_query_comparison": {
+    "matched_query_ids": [
+      "Q002",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009",
+      "Q015",
+      "Q016",
+      "Q018"
+    ],
+    "nlp_rr_entity_hybrid": {
+      "precision_at_5": 0.15,
+      "recall_at_5": 0.1458,
+      "mrr": 0.1823,
+      "map": 0.1376,
+      "ndcg_at_5": 0.1419,
+      "ndcg_at_10": 0.168,
+      "mean_latency_ms": 574.07,
+      "num_queries": 8
+    },
+    "nlp_supervised_reranker_v2": {
+      "precision_at_5": 0.15,
+      "recall_at_5": 0.1458,
+      "mrr": 0.1562,
+      "map": 0.1354,
+      "ndcg_at_5": 0.1371,
+      "ndcg_at_10": 0.1475,
+      "mean_latency_ms": 492.75,
+      "num_queries": 8
+    },
+    "llm_live_gemini": {
+      "precision_at_5": 0.15,
+      "recall_at_5": 0.1458,
+      "mrr": 0.1708,
+      "map": 0.1177,
+      "ndcg_at_5": 0.1341,
+      "ndcg_at_10": 0.1495,
+      "num_queries": 8,
+      "mean_latency_ms": 15886.92,
+      "total_tokens": 39094
+    },
+    "llm_offline_fallback_unmatched_2q": {
+      "precision_at_5": 0.1,
+      "recall_at_5": 0.25,
+      "mrr": 0.5,
+      "map": 0.25,
+      "ndcg_at_5": 0.4131,
+      "ndcg_at_10": 0.4131,
+      "num_queries": 2,
+      "mean_latency_ms": 28804.32,
+      "total_tokens": 507
+    }
+  }
+}
