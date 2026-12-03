@@ -1,289 +1,355 @@
 {
-  "production_corpus_status": {
-    "verified_parquet_path": "data/training/verified/rr_test_verified.parquet",
-    "annotation_pool_test_path": "data/annotation/rhetorical_roles/rr_test_tasks.parquet",
-    "verified_rows": 0,
-    "pool_rows": 1870,
-    "human_completed_count": 0,
-    "status": "NOT_EVALUABLE",
-    "reason": "Found 0 human-verified annotations in production test partitions. All records remain in unreviewed / provisional heuristic state."
+  "model_architecture": "sentence-transformers/all-MiniLM-L6-v2",
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.6523,
+  "hyperparameters": {
+    "learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "epochs": 3,
+    "warmup_ratio": 0.1,
+    "seed": 42,
+    "patience": 2,
+    "use_class_weights": true,
+    "class_weight_mode": "sqrt"
   },
-  "benchmark_fixture_status": {
-    "status": "EVALUATED_ON_CONTROLLED_VERIFIED_SLICE",
-    "sample_count": 7,
-    "model_checkpoint": "models/rhetorical_roles_inlegalbert/best_tuned_checkpoint",
-    "device": "mps"
-  },
-  "sequence_metrics": {
-    "accuracy": 0.5714,
-    "macro_f1": 0.4857,
-    "weighted_f1": 0.4857,
-    "total_samples": 7,
-    "correct_predictions": 4
-  },
-  "per_class_performance": {
-    "FACTS": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "support": 1
-    },
-    "ISSUES": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "support": 1
-    },
-    "ARGUMENTS": {
-      "precision": 0.25,
-      "recall": 1.0,
-      "f1": 0.4,
-      "support": 1
-    },
-    "EVIDENCE": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "support": 1
-    },
-    "REASONING": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "support": 1
-    },
-    "DECISION": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "support": 1
-    },
-    "PROCEDURAL": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "support": 1
-    }
-  },
-  "confusion_matrix": {
-    "FACTS": {
-      "FACTS": 0,
-      "ISSUES": 0,
-      "ARGUMENTS": 1,
-      "EVIDENCE": 0,
-      "REASONING": 0,
-      "DECISION": 0,
-      "PROCEDURAL": 0
-    },
-    "ISSUES": {
-      "FACTS": 0,
-      "ISSUES": 0,
-      "ARGUMENTS": 1,
-      "EVIDENCE": 0,
-      "REASONING": 0,
-      "DECISION": 0,
-      "PROCEDURAL": 0
-    },
-    "ARGUMENTS": {
-      "FACTS": 0,
-      "ISSUES": 0,
-      "ARGUMENTS": 1,
-      "EVIDENCE": 0,
-      "REASONING": 0,
-      "DECISION": 0,
-      "PROCEDURAL": 0
-    },
-    "EVIDENCE": {
-      "FACTS": 0,
-      "ISSUES": 0,
-      "ARGUMENTS": 0,
-      "EVIDENCE": 1,
-      "REASONING": 0,
-      "DECISION": 0,
-      "PROCEDURAL": 0
-    },
-    "REASONING": {
-      "FACTS": 0,
-      "ISSUES": 0,
-      "ARGUMENTS": 1,
-      "EVIDENCE": 0,
-      "REASONING": 0,
-      "DECISION": 0,
-      "PROCEDURAL": 0
-    },
-    "DECISION": {
-      "FACTS": 0,
-      "ISSUES": 0,
-      "ARGUMENTS": 0,
-      "EVIDENCE": 0,
-      "REASONING": 0,
-      "DECISION": 1,
-      "PROCEDURAL": 0
-    },
-    "PROCEDURAL": {
-      "FACTS": 0,
-      "ISSUES": 0,
-      "ARGUMENTS": 0,
-      "EVIDENCE": 0,
-      "REASONING": 0,
-      "DECISION": 0,
-      "PROCEDURAL": 1
-    }
-  },
-  "misclassifications": [
+  "training_logs": [
     {
-      "example_id": "rr_test_02",
-      "gold_label": "FACTS",
-      "predicted_label": "ARGUMENTS",
-      "error_type": "CONFUSED_FACTS_AS_ARGUMENTS",
-      "text_snippet": "The prosecution case, in brief, is that on 12.04.2018, the deceased was traveling on his motorcycle when the accused persons intercepted him and assaulted him with iron rods."
+      "epoch": 1,
+      "train_loss": 1.5589,
+      "val_loss": 1.3112,
+      "val_accuracy": 0.6037,
+      "val_macro_f1": 0.473,
+      "val_weighted_f1": 0.561
     },
     {
-      "example_id": "rr_test_03",
-      "gold_label": "ISSUES",
-      "predicted_label": "ARGUMENTS",
-      "error_type": "CONFUSED_ISSUES_AS_ARGUMENTS",
-      "text_snippet": "The core question for determination before this Court is whether sanction under Section 19 of the Prevention of Corruption Act was an indispensable condition precedent for cognizance."
+      "epoch": 2,
+      "train_loss": 1.1004,
+      "val_loss": 1.1882,
+      "val_accuracy": 0.6284,
+      "val_macro_f1": 0.5768,
+      "val_weighted_f1": 0.6189
     },
     {
-      "example_id": "rr_test_06",
-      "gold_label": "REASONING",
-      "predicted_label": "ARGUMENTS",
-      "error_type": "CONFUSED_REASONING_AS_ARGUMENTS",
-      "text_snippet": "A statutory provision conferring discretionary power must be construed in light of Article 14 of the Constitution. An arbitrary exercise of power vitiates the administrative order."
+      "epoch": 3,
+      "train_loss": 0.9212,
+      "val_loss": 1.1465,
+      "val_accuracy": 0.6385,
+      "val_macro_f1": 0.6523,
+      "val_weighted_f1": 0.6345
     }
   ],
-  "baseline_comparison": {
-    "baseline_name": "PositionHeuristicRhetoricalBaseline",
-    "metrics": {
-      "accuracy": 0.8571,
-      "macro_f1": 0.8095,
-      "weighted_f1": 0.8095,
-      "total_samples": 7,
-      "correct_predictions": 6,
-      "per_class": {
-        "FACTS": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "support": 1
-        },
-        "ISSUES": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "support": 1
-        },
-        "ARGUMENTS": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "support": 1
-        },
-        "EVIDENCE": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "support": 1
-        },
-        "REASONING": {
-          "precision": 0.5,
-          "recall": 1.0,
-          "f1": 0.6667,
-          "support": 1
-        },
-        "DECISION": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "support": 1
-        },
-        "PROCEDURAL": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "support": 1
-        }
+  "test_evaluation": {
+    "accuracy": 0.6716,
+    "macro_f1": 0.646,
+    "weighted_f1": 0.6729,
+    "total_samples": 2890,
+    "correct_predictions": 1941,
+    "per_class": {
+      "FACTS": {
+        "precision": 0.5393,
+        "recall": 0.7091,
+        "f1": 0.6126,
+        "support": 581
       },
-      "confusion_matrix": {
-        "FACTS": {
-          "FACTS": 1,
-          "ISSUES": 0,
-          "ARGUMENTS": 0,
-          "EVIDENCE": 0,
-          "REASONING": 0,
-          "DECISION": 0,
-          "PROCEDURAL": 0
-        },
-        "ISSUES": {
-          "FACTS": 0,
-          "ISSUES": 0,
-          "ARGUMENTS": 0,
-          "EVIDENCE": 0,
-          "REASONING": 1,
-          "DECISION": 0,
-          "PROCEDURAL": 0
-        },
-        "ARGUMENTS": {
-          "FACTS": 0,
-          "ISSUES": 0,
-          "ARGUMENTS": 1,
-          "EVIDENCE": 0,
-          "REASONING": 0,
-          "DECISION": 0,
-          "PROCEDURAL": 0
-        },
-        "EVIDENCE": {
-          "FACTS": 0,
-          "ISSUES": 0,
-          "ARGUMENTS": 0,
-          "EVIDENCE": 1,
-          "REASONING": 0,
-          "DECISION": 0,
-          "PROCEDURAL": 0
-        },
-        "REASONING": {
-          "FACTS": 0,
-          "ISSUES": 0,
-          "ARGUMENTS": 0,
-          "EVIDENCE": 0,
-          "REASONING": 1,
-          "DECISION": 0,
-          "PROCEDURAL": 0
-        },
-        "DECISION": {
-          "FACTS": 0,
-          "ISSUES": 0,
-          "ARGUMENTS": 0,
-          "EVIDENCE": 0,
-          "REASONING": 0,
-          "DECISION": 1,
-          "PROCEDURAL": 0
-        },
-        "PROCEDURAL": {
-          "FACTS": 0,
-          "ISSUES": 0,
-          "ARGUMENTS": 0,
-          "EVIDENCE": 0,
-          "REASONING": 0,
-          "DECISION": 0,
-          "PROCEDURAL": 1
-        }
+      "ISSUES": {
+        "precision": 0.7333,
+        "recall": 0.4314,
+        "f1": 0.5432,
+        "support": 51
+      },
+      "ARGUMENTS": {
+        "precision": 0.4156,
+        "recall": 0.2963,
+        "f1": 0.3459,
+        "support": 108
+      },
+      "EVIDENCE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 0
+      },
+      "REASONING": {
+        "precision": 0.6891,
+        "recall": 0.7413,
+        "f1": 0.7143,
+        "support": 1241
+      },
+      "DECISION": {
+        "precision": 0.5161,
+        "recall": 0.6957,
+        "f1": 0.5926,
+        "support": 92
+      },
+      "PROCEDURAL": {
+        "precision": 0.8768,
+        "recall": 0.601,
+        "f1": 0.7131,
+        "support": 817
+      }
+    },
+    "confusion_matrix": {
+      "FACTS": {
+        "FACTS": 412,
+        "ISSUES": 3,
+        "ARGUMENTS": 8,
+        "EVIDENCE": 0,
+        "REASONING": 134,
+        "DECISION": 8,
+        "PROCEDURAL": 16
+      },
+      "ISSUES": {
+        "FACTS": 0,
+        "ISSUES": 22,
+        "ARGUMENTS": 0,
+        "EVIDENCE": 0,
+        "REASONING": 13,
+        "DECISION": 14,
+        "PROCEDURAL": 2
+      },
+      "ARGUMENTS": {
+        "FACTS": 12,
+        "ISSUES": 0,
+        "ARGUMENTS": 32,
+        "EVIDENCE": 0,
+        "REASONING": 57,
+        "DECISION": 5,
+        "PROCEDURAL": 2
+      },
+      "EVIDENCE": {
+        "FACTS": 0,
+        "ISSUES": 0,
+        "ARGUMENTS": 0,
+        "EVIDENCE": 0,
+        "REASONING": 0,
+        "DECISION": 0,
+        "PROCEDURAL": 0
+      },
+      "REASONING": {
+        "FACTS": 218,
+        "ISSUES": 2,
+        "ARGUMENTS": 32,
+        "EVIDENCE": 0,
+        "REASONING": 920,
+        "DECISION": 22,
+        "PROCEDURAL": 47
+      },
+      "DECISION": {
+        "FACTS": 3,
+        "ISSUES": 0,
+        "ARGUMENTS": 0,
+        "EVIDENCE": 0,
+        "REASONING": 23,
+        "DECISION": 64,
+        "PROCEDURAL": 2
+      },
+      "PROCEDURAL": {
+        "FACTS": 119,
+        "ISSUES": 3,
+        "ARGUMENTS": 5,
+        "EVIDENCE": 0,
+        "REASONING": 188,
+        "DECISION": 11,
+        "PROCEDURAL": 491
       }
     }
   },
-  "profiling": {
-    "load_time_seconds": 0.148,
-    "inference_time_seconds": 0.9085,
-    "latency_ms_per_para": 129.78,
-    "peak_memory_mb": 669.86,
-    "confidence_distribution": {
-      "mean": 0.1531,
-      "std": 0.0056,
-      "min": 0.1474,
-      "max": 0.1655,
-      "median": 0.1521,
-      "count": 7
+  "baseline_comparison": {
+    "accuracy": 0.4329,
+    "macro_f1": 0.1298,
+    "weighted_f1": 0.2766,
+    "total_samples": 2890,
+    "correct_predictions": 1251,
+    "per_class": {
+      "FACTS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 581
+      },
+      "ISSUES": {
+        "precision": 1.0,
+        "recall": 0.0392,
+        "f1": 0.0755,
+        "support": 51
+      },
+      "ARGUMENTS": {
+        "precision": 0.25,
+        "recall": 0.0093,
+        "f1": 0.0179,
+        "support": 108
+      },
+      "EVIDENCE": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "REASONING": {
+        "precision": 0.431,
+        "recall": 0.9847,
+        "f1": 0.5996,
+        "support": 1241
+      },
+      "DECISION": {
+        "precision": 0.8182,
+        "recall": 0.0978,
+        "f1": 0.1748,
+        "support": 92
+      },
+      "PROCEDURAL": {
+        "precision": 0.9444,
+        "recall": 0.0208,
+        "f1": 0.0407,
+        "support": 817
+      }
+    },
+    "confusion_matrix": {
+      "FACTS": {
+        "FACTS": 0,
+        "ISSUES": 0,
+        "ARGUMENTS": 0,
+        "EVIDENCE": 4,
+        "REASONING": 577,
+        "DECISION": 0,
+        "PROCEDURAL": 0
+      },
+      "ISSUES": {
+        "FACTS": 0,
+        "ISSUES": 2,
+        "ARGUMENTS": 0,
+        "EVIDENCE": 0,
+        "REASONING": 49,
+        "DECISION": 0,
+        "PROCEDURAL": 0
+      },
+      "ARGUMENTS": {
+        "FACTS": 0,
+        "ISSUES": 0,
+        "ARGUMENTS": 1,
+        "EVIDENCE": 0,
+        "REASONING": 107,
+        "DECISION": 0,
+        "PROCEDURAL": 0
+      },
+      "EVIDENCE": {
+        "FACTS": 0,
+        "ISSUES": 0,
+        "ARGUMENTS": 0,
+        "EVIDENCE": 0,
+        "REASONING": 0,
+        "DECISION": 0,
+        "PROCEDURAL": 0
+      },
+      "REASONING": {
+        "FACTS": 0,
+        "ISSUES": 0,
+        "ARGUMENTS": 3,
+        "EVIDENCE": 15,
+        "REASONING": 1222,
+        "DECISION": 0,
+        "PROCEDURAL": 1
+      },
+      "DECISION": {
+        "FACTS": 0,
+        "ISSUES": 0,
+        "ARGUMENTS": 0,
+        "EVIDENCE": 0,
+        "REASONING": 83,
+        "DECISION": 9,
+        "PROCEDURAL": 0
+      },
+      "PROCEDURAL": {
+        "FACTS": 0,
+        "ISSUES": 0,
+        "ARGUMENTS": 0,
+        "EVIDENCE": 1,
+        "REASONING": 797,
+        "DECISION": 2,
+        "PROCEDURAL": 17
+      }
     }
+  },
+  "misclassification_summary": {
+    "total_errors": 949,
+    "error_samples": [
+      {
+        "example_id": "legaleval_rr_4180_s0003",
+        "gold_label": "PROCEDURAL",
+        "predicted_label": "FACTS",
+        "error_type": "CONFUSED_PROCEDURAL_AS_FACTS",
+        "text_snippet": "It\nentered into transactions in the nature of forward\ntransactions with parties at Bhatinda (in the Patiala State\noutside the taxable territories of British India) in which\nit suffered losses."
+      },
+      {
+        "example_id": "legaleval_rr_4180_s0004",
+        "gold_label": "PROCEDURAL",
+        "predicted_label": "FACTS",
+        "error_type": "CONFUSED_PROCEDURAL_AS_FACTS",
+        "text_snippet": "The assessee claimed deduction of these\nlosses in the computation of its income."
+      },
+      {
+        "example_id": "legaleval_rr_4180_s0005",
+        "gold_label": "PROCEDURAL",
+        "predicted_label": "REASONING",
+        "error_type": "CONFUSED_PROCEDURAL_AS_REASONING",
+        "text_snippet": "Held, that the losses incurred in Bhatinda could not be\ntaken into account in computing the income of the assessee\nin British India."
+      },
+      {
+        "example_id": "legaleval_rr_4180_s0007",
+        "gold_label": "PROCEDURAL",
+        "predicted_label": "REASONING",
+        "error_type": "CONFUSED_PROCEDURAL_AS_REASONING",
+        "text_snippet": ", that part of the business of\nthe assessee in which the losses occurred at Bhatinda was to\nbe deemed to be a separate business, and consequently the\nlosses incurred in non-taxable territory could not..."
+      },
+      {
+        "example_id": "legaleval_rr_4180_s0008",
+        "gold_label": "PROCEDURAL",
+        "predicted_label": "REASONING",
+        "error_type": "CONFUSED_PROCEDURAL_AS_REASONING",
+        "text_snippet": "The\nlanguage of the third proviso to s. 5 was one of exclusion\nand made the Act inapplicable to profits etc. of the part of\nthe business which arose in non-taxable territories."
+      },
+      {
+        "example_id": "legaleval_rr_4180_s0009",
+        "gold_label": "PROCEDURAL",
+        "predicted_label": "ARGUMENTS",
+        "error_type": "CONFUSED_PROCEDURAL_AS_ARGUMENTS",
+        "text_snippet": "Commissioner of Income-tax v. Karamchand Premchand Ltd.,\n(1960) 40 1. T. R. 106, relied on."
+      },
+      {
+        "example_id": "legaleval_rr_4180_s0010",
+        "gold_label": "REASONING",
+        "predicted_label": "PROCEDURAL",
+        "error_type": "CONFUSED_REASONING_AS_PROCEDURAL",
+        "text_snippet": "JUDGMENT:\nCIVIL APPELLATE JURISDICTION .- Civil Appeals Nos. 39 and 40 of 1960."
+      },
+      {
+        "example_id": "legaleval_rr_4180_s0019",
+        "gold_label": "FACTS",
+        "predicted_label": "REASONING",
+        "error_type": "CONFUSED_FACTS_AS_REASONING",
+        "text_snippet": "The relevant facts are these."
+      },
+      {
+        "example_id": "legaleval_rr_4180_s0028",
+        "gold_label": "FACTS",
+        "predicted_label": "REASONING",
+        "error_type": "CONFUSED_FACTS_AS_REASONING",
+        "text_snippet": "Apparently , no delivery was intended to be taken or was taken of the bars bought or sold ; nor did the firm have any branch or agent at Bhatinda."
+      },
+      {
+        "example_id": "legaleval_rr_4180_s0030",
+        "gold_label": "FACTS",
+        "predicted_label": "REASONING",
+        "error_type": "CONFUSED_FACTS_AS_REASONING",
+        "text_snippet": "This was the nature of the transactions Which resulted in the losses for which the firm claimed deduction."
+      }
+    ]
+  },
+  "training_time_seconds": 462.91,
+  "dataset_counts": {
+    "train": 8000,
+    "val": 3568,
+    "test": 2890
   }
 }

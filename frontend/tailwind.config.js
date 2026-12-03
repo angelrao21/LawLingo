@@ -1,42 +1,50 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
-  ],
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
       colors: {
-        legal: {
-          navy: '#0B132B',
-          dark: '#070D1E',
-          card: '#111C3A',
-          border: '#1E2D56',
-          gold: '#D4AF37',
-          goldLight: '#F5DE88',
-          goldDark: '#9E7E1D',
-          charcoal: '#121824',
-          ivory: '#F8F9FA',
-          parchment: '#F5E6CA',
-          crimson: '#881337',
+        navy: {
+          50: "#F0F4F8",
+          100: "#D9E2EC",
+          200: "#BCCCDC",
+          500: "#486581",
+          600: "#334E68",
+          700: "#243B53",
+          800: "#102A43",
+          900: "#0B192C",
+          950: "#06101E",
+        },
+        ivory: {
+          50: "#FDFBF7",
+          100: "#FAF6EE",
+          200: "#F3ECE0",
+          300: "#E8DEC9",
+        },
+        brass: {
+          50: "#FBF7EA",
+          100: "#F4E8C1",
+          200: "#E8CE85",
+          400: "#D4AF37",
+          500: "#C59B27",
+          600: "#A67C1B",
+          700: "#855F13",
+        },
+        teal: {
+          50: "#F0FDFA",
+          100: "#CCFBF1",
+          500: "#14B8A6",
+          600: "#0D9488",
+          700: "#0F766E",
+          800: "#115E59",
         },
       },
       fontFamily: {
-        serif: ['Cinzel', 'Playfair Display', 'Georgia', 'serif'],
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
-      },
-      boxShadow: {
-        'gold-glow': '0 0 20px -3px rgba(212, 175, 55, 0.35)',
-        'blue-glow': '0 0 25px -5px rgba(59, 130, 246, 0.3)',
-      },
-      backgroundImage: {
-        'court-pattern': "radial-gradient(ellipse at top, #1C2B54 0%, #0B132B 65%, #050A18 100%)",
-        'card-gradient': "linear-gradient(135deg, rgba(28, 43, 84, 0.6) 0%, rgba(11, 19, 43, 0.8) 100%)",
-        'gold-gradient': "linear-gradient(135deg, #F5DE88 0%, #D4AF37 50%, #9E7E1D 100%)",
+        serif: ["Playfair Display", "Georgia", "Times New Roman", "serif"],
+        sans: ["Inter", "Noto Sans Devanagari", "system-ui", "-apple-system", "sans-serif"],
+        mono: ["JetBrains Mono", "ui-monospace", "monospace"],
       },
     },
   },
   plugins: [],
-}
-
+};

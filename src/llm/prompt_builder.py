@@ -144,3 +144,49 @@ class LegalPromptBuilder:
         )
 
         return "\n".join(lines)
+
+    def build_query_extraction_prompt(self, query: str) -> str:
+        """
+        Builds prompt for Stage 1: extracting legal facts, issues, statutes, and search queries.
+        """
+        return (
+            "Analyze the following legal query or case description from Indian law and extract "
+            "structured search signals in strict JSON format with keys: "
+            '"facts" (list of strings), "legal_issues" (list of strings), '
+            '"statutes" (list of strings), and "search_queries" (list of 2-3 concise keyword/doctrinal search strings).\n'
+            f"Query:\n\"\"\"{query}\"\"\"\n"
+            "Return ONLY valid JSON."
+        )
+
+    def build_rerank_prompt(
+        self,
+        query: str,
+        extracted_analysis: Dict[str, Any],
+        candidates: List[Dict[str, Any]],
+    ) -> str:
+        """
+        Builds prompt for Stage 3: LLM-based relevance assessment and reranking of candidate judgments.
+        """
+        lines = [
+            f"Original Query: {query}",
+            f"Extracted Issues: {', '.join(extracted_analysis.get('legal_issues', [])[:3]) or 'N/A'}",
+            f"Extracted Statutes: {', '.join(extracted_analysis.get('statutes', [])[:5]) or 'N/A'}",
+            "\nCandidate Supreme Court Judgments (assess ONLY from these):",
+        ]
+        for idx, c in enumerate(candidates, start=1):
+            snippet = (c.get("snippet") or c.get("evidence_chunk_snippet") or c.get("chunk_text") or "")[:500].replace("\n", " ")
+            lines.append(
+                f"{idx}. document_key={c.get('document_key')} | case_name={c.get('case_name')} | "
+                f"citation={c.get('citation')} | date={c.get('decision_date') or c.get('judgment_year')}\n"
+                f"   excerpt: \"{snippet}\""
+            )
+
+        lines.append(
+            "\nScore each candidate's legal relevance to the query from 0.0 to 10.0 and provide a 1-2 sentence "
+            "relevance_reasoning grounded strictly in its excerpt. "
+            "Return ONLY a JSON array of objects with keys: "
+            '"document_key", "relevance_score", "relevance_reasoning". '
+            "NEVER invent a document_key not listed above."
+        )
+        return "\n".join(lines)
+

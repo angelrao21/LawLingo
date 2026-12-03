@@ -1,0 +1,37 @@
+query_id,query_text,domain,document_key,relevance_grade,notes
+Q002,Article 21 right to life and personal liberty,Constitutional Law,2023_INSC_4,2,Kaushal Kishor v. State of UP: 5-Judge Constitution Bench enforcing Art 19/21 horizontally
+Q002,Article 21 right to life and personal liberty,Constitutional Law,2024_INSC_280,2,M.K. Ranjitsinh v. Union of India: Expanding Article 21 to include right against adverse climate change
+Q002,Article 21 right to life and personal liberty,Constitutional Law,2023_INSC_920,2,Supriyo v. Union of India: 5-Judge Constitution Bench on personal liberty and autonomy
+Q002,Article 21 right to life and personal liberty,Constitutional Law,2025_INSC_1304,2,R. Rajendran v. Kamar Nisha: Article 21 privacy and bodily autonomy in DNA paternity mandates
+Q002,Article 21 right to life and personal liberty,Constitutional Law,2023_INSC_324,2,Madhyamam Broadcasting v. Union of India: Procedural fairness and sealed-cover bar under Art 21
+Q002,Article 21 right to life and personal liberty,Constitutional Law,2025_INSC_781,1,K. Umadevi v. Govt of Tamil Nadu: Fundamental freedom and service pension entitlements
+Q002,Article 21 right to life and personal liberty,Constitutional Law,2024_INSC_953,0,Control: Dara Lakshmi Narayana (Section 482 quashing of matrimonial dispute)
+Q006,twin conditions for bail under Section 45 PMLA,Special Statutes,2024_INSC_687,2,Arvind Kejriwal v. CBI: Rigorous scrutiny of Section 45 PMLA twin conditions vs Article 21 liberty
+Q006,twin conditions for bail under Section 45 PMLA,Special Statutes,2023_INSC_311,2,Mohd Muslim v. State: Section 45 PMLA and Section 37 NDPS twin conditions and speedy trial
+Q006,twin conditions for bail under Section 45 PMLA,Special Statutes,2025_INSC_477,2,SFIO v. Aditya Sarda: Interplay of statutory bail bars and personal liberty in economic offences
+Q006,twin conditions for bail under Section 45 PMLA,Special Statutes,2025_INSC_100,1,Mohd. Tahir Hussain v. State: Consideration of financial crime predicate offence in bail
+Q006,twin conditions for bail under Section 45 PMLA,Special Statutes,2023_INSC_433,0,Control: Rakesh Raman v. Kavita (Hindu Marriage Act divorce)
+Q007,bail under Section 37 NDPS Act commercial quantity,Special Statutes,2023_INSC_311,2,Mohd Muslim v. State: Section 37 NDPS Act statutory limitations and prolonged incarceration
+Q007,bail under Section 37 NDPS Act commercial quantity,Special Statutes,2024_INSC_669,2,Dhanraj Aswani: Statutory bars under special penal statutes and bail maintainability
+Q007,bail under Section 37 NDPS Act commercial quantity,Special Statutes,2025_INSC_768,1,Kasireddy Upender Reddy: Distinguishing general bail from special statutory restrictions
+Q007,bail under Section 37 NDPS Act commercial quantity,Special Statutes,2024_INSC_953,0,Control: Dara Lakshmi Narayana (Matrimonial quashing)
+Q008,appointment of sole arbitrator under Section 11 Arbitration Act,Commercial & Arbitration,2024_INSC_280,1,Appointment and referral standards in arbitration agreements
+Q008,appointment of sole arbitrator under Section 11 Arbitration Act,Commercial & Arbitration,2023_INSC_324,1,Arbitrability of disputes and judicial referral standards
+Q008,appointment of sole arbitrator under Section 11 Arbitration Act,Commercial & Arbitration,2025_INSC_182,0,Control: Criminal quashing under Section 482 CrPC
+Q009,setting aside arbitral award under Section 34 patent illegality,Commercial & Arbitration,2023_INSC_324,1,Judicial review standards and public policy exceptions in arbitration
+Q009,setting aside arbitral award under Section 34 patent illegality,Commercial & Arbitration,2024_INSC_1039,1,Procedural finality and patent illegality doctrine in civil awards
+Q009,setting aside arbitral award under Section 34 patent illegality,Commercial & Arbitration,2023_INSC_1008,0,Control: Anticipatory bail under CrPC
+Q015,electronic evidence certificate under Section 65B Indian Evidence Act,Evidence Law,2023_INSC_324,2,Mandatory requirement of Section 65B certificate for secondary electronic records
+Q015,electronic evidence certificate under Section 65B Indian Evidence Act,Evidence Law,2024_INSC_750,1,Admissibility of electronic messages and printouts in criminal trial
+Q015,electronic evidence certificate under Section 65B Indian Evidence Act,Evidence Law,2023_INSC_433,0,Control: Hindu Marriage Act civil dispute
+Q016,rejection of plaint under Order VII Rule 11 CPC,Civil Procedure,2024_INSC_750,2,Parameters for rejecting plaint: reading plaint averments as a whole without defence
+Q016,rejection of plaint under Order VII Rule 11 CPC,Civil Procedure,2025_INSC_182,1,Bar of suit under statutory limitation and rejection at threshold
+Q016,rejection of plaint under Order VII Rule 11 CPC,Civil Procedure,2024_INSC_687,0,Control: CBI bail under PMLA
+Q018,adverse possession animus possidendi and permissive possession,Civil Law,2024_INSC_846,1,Animus possidendi requirement against true owner for 12 years
+Q018,adverse possession animus possidendi and permissive possession,Civil Law,2023_INSC_920,0,Control: Constitutional personal autonomy
+Q035,DNA test to determine paternity and right to privacy of child,Family & Constitutional,2025_INSC_1304,2,R. Rajendran: DNA test cannot be directed routinely; child right not to be bastardized
+Q035,DNA test to determine paternity and right to privacy of child,Family & Constitutional,2023_INSC_4,1,Horizontal application of constitutional privacy protections
+Q035,DNA test to determine paternity and right to privacy of child,Family & Constitutional,2023_INSC_1008,0,Control: Transit anticipatory bail
+Q041,Prevention of Corruption Act demand and acceptance of bribe,Criminal Law,2023_INSC_338,2,Proof of demand of illegal gratification is sine qua non under PC Act Section 7
+Q041,Prevention of Corruption Act demand and acceptance of bribe,Criminal Law,2025_INSC_477,1,Trap proceedings and corroboration of tainted currency recovery
+Q041,Prevention of Corruption Act demand and acceptance of bribe,Criminal Law,2023_INSC_433,0,Control: Divorce on cruelty grounds

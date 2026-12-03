@@ -35,14 +35,16 @@ class TestLLMProviderConfig(unittest.TestCase):
         self.assertIn("openai", detected)
         self.assertIn("groq", detected)
 
+    @patch.object(LLMProviderConfig, "_load_dotenv_safely")
     @patch.dict(os.environ, {"GEMINI_API_KEY": "test-key-123", "OPENAI_API_KEY": ""}, clear=True)
-    def test_key_resolution_gemini(self):
+    def test_key_resolution_gemini(self, _mock_dotenv):
         key = LLMProviderConfig.get_api_key("gemini")
         self.assertEqual(key, "test-key-123")
         self.assertEqual(LLMProviderConfig.get_default_provider(), "gemini")
 
+    @patch.object(LLMProviderConfig, "_load_dotenv_safely")
     @patch.dict(os.environ, {"OPENAI_API_KEY": "sk-test-456", "GEMINI_API_KEY": ""}, clear=True)
-    def test_key_resolution_openai(self):
+    def test_key_resolution_openai(self, _mock_dotenv):
         key = LLMProviderConfig.get_api_key("openai")
         self.assertEqual(key, "sk-test-456")
         self.assertEqual(LLMProviderConfig.get_default_provider(), "openai")
@@ -258,3 +260,4 @@ class TestFastAPILLMEndpoints(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

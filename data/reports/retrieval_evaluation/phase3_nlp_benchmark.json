@@ -1,0 +1,257 @@
+{
+  "benchmark_a_disjoint_10_queries": {
+    "description": "10 strictly query-disjoint held-out queries (36 graded pairs). Fair comparison including Supervised LR Reranker.",
+    "disclosure": "Incomplete relevance judgments (avg ~3.6 graded docs/query) and small test size (10 queries); Precision@K is bounded by known relevant docs per query.",
+    "results": [
+      {
+        "method": "1. BoW Baseline",
+        "num_queries": 10,
+        "MRR": 0.05,
+        "MAP": 0.035,
+        "mean_latency_ms": 16.43,
+        "P@5": 0.06,
+        "R@5": 0.05,
+        "NDCG@5": 0.0491,
+        "P@10": 0.04,
+        "R@10": 0.0667,
+        "NDCG@10": 0.0506
+      },
+      {
+        "method": "2. TF-IDF Baseline",
+        "num_queries": 10,
+        "MRR": 0.1167,
+        "MAP": 0.0619,
+        "mean_latency_ms": 14.64,
+        "P@5": 0.08,
+        "R@5": 0.1167,
+        "NDCG@5": 0.1051,
+        "P@10": 0.06,
+        "R@10": 0.1833,
+        "NDCG@10": 0.1219
+      },
+      {
+        "method": "3. BM25",
+        "num_queries": 10,
+        "MRR": 0.175,
+        "MAP": 0.1095,
+        "mean_latency_ms": 209.99,
+        "P@5": 0.1,
+        "R@5": 0.1333,
+        "NDCG@5": 0.1363,
+        "P@10": 0.08,
+        "R@10": 0.2167,
+        "NDCG@10": 0.1633
+      },
+      {
+        "method": "4. Pretrained SBERT",
+        "num_queries": 10,
+        "MRR": 0.2333,
+        "MAP": 0.1444,
+        "mean_latency_ms": 93.3,
+        "P@5": 0.14,
+        "R@5": 0.1667,
+        "NDCG@5": 0.1962,
+        "P@10": 0.07,
+        "R@10": 0.1667,
+        "NDCG@10": 0.1929
+      },
+      {
+        "method": "5. BM25 + SBERT + RRF",
+        "num_queries": 10,
+        "MRR": 0.2367,
+        "MAP": 0.1542,
+        "mean_latency_ms": 216.82,
+        "P@5": 0.14,
+        "R@5": 0.1667,
+        "NDCG@5": 0.1899,
+        "P@10": 0.09,
+        "R@10": 0.2083,
+        "NDCG@10": 0.2116
+      },
+      {
+        "method": "6. Supervised LR Reranker",
+        "num_queries": 10,
+        "MRR": 0.2,
+        "MAP": 0.0819,
+        "mean_latency_ms": 491.53,
+        "P@5": 0.12,
+        "R@5": 0.1583,
+        "NDCG@5": 0.161,
+        "P@10": 0.06,
+        "R@10": 0.1583,
+        "NDCG@10": 0.1583
+      },
+      {
+        "method": "7. RR + Entity Hybrid (Tuned)",
+        "num_queries": 10,
+        "MRR": 0.2444,
+        "MAP": 0.1615,
+        "mean_latency_ms": 551.58,
+        "P@5": 0.14,
+        "R@5": 0.1667,
+        "NDCG@5": 0.1962,
+        "P@10": 0.09,
+        "R@10": 0.2083,
+        "NDCG@10": 0.217
+      },
+      {
+        "method": "7a. Ablation: RR-Only Hybrid",
+        "num_queries": 10,
+        "MRR": 0.2444,
+        "MAP": 0.1615,
+        "mean_latency_ms": 541.75,
+        "P@5": 0.14,
+        "R@5": 0.1667,
+        "NDCG@5": 0.1962,
+        "P@10": 0.09,
+        "R@10": 0.2083,
+        "NDCG@10": 0.217
+      },
+      {
+        "method": "7b. Ablation: Entity-Only Hybrid",
+        "num_queries": 10,
+        "MRR": 0.235,
+        "MAP": 0.1608,
+        "mean_latency_ms": 224.71,
+        "P@5": 0.14,
+        "R@5": 0.1667,
+        "NDCG@5": 0.1923,
+        "P@10": 0.09,
+        "R@10": 0.2083,
+        "NDCG@10": 0.2133
+      }
+    ],
+    "validation_tuned_config": {
+      "alpha_entity": 0.0,
+      "beta_semantic": 0.0
+    }
+  },
+  "benchmark_b_full_50_queries": {
+    "description": "All 50 queries (174 graded pairs) for unsupervised & innovation ablations.",
+    "disclosure": "Incomplete relevance judgments across 2,488 corpus cases (avg ~3.5 judged docs/query).",
+    "results": [
+      {
+        "method": "1. BoW Baseline",
+        "num_queries": 50,
+        "MRR": 0.055,
+        "MAP": 0.016,
+        "mean_latency_ms": 15.57,
+        "P@5": 0.032,
+        "R@5": 0.0273,
+        "NDCG@5": 0.0281,
+        "P@10": 0.018,
+        "R@10": 0.0307,
+        "NDCG@10": 0.0279
+      },
+      {
+        "method": "2. TF-IDF Baseline",
+        "num_queries": 50,
+        "MRR": 0.0938,
+        "MAP": 0.0461,
+        "mean_latency_ms": 14.34,
+        "P@5": 0.06,
+        "R@5": 0.074,
+        "NDCG@5": 0.0622,
+        "P@10": 0.048,
+        "R@10": 0.1307,
+        "NDCG@10": 0.0825
+      },
+      {
+        "method": "3. BM25",
+        "num_queries": 50,
+        "MRR": 0.1148,
+        "MAP": 0.0569,
+        "mean_latency_ms": 211.1,
+        "P@5": 0.056,
+        "R@5": 0.064,
+        "NDCG@5": 0.0649,
+        "P@10": 0.046,
+        "R@10": 0.1207,
+        "NDCG@10": 0.0858
+      },
+      {
+        "method": "4. Pretrained SBERT",
+        "num_queries": 50,
+        "MRR": 0.1271,
+        "MAP": 0.0691,
+        "mean_latency_ms": 80.25,
+        "P@5": 0.056,
+        "R@5": 0.0707,
+        "NDCG@5": 0.0776,
+        "P@10": 0.048,
+        "R@10": 0.1307,
+        "NDCG@10": 0.1057
+      },
+      {
+        "method": "5. BM25 + SBERT + RRF",
+        "num_queries": 50,
+        "MRR": 0.1235,
+        "MAP": 0.0912,
+        "mean_latency_ms": 222.36,
+        "P@5": 0.084,
+        "R@5": 0.1007,
+        "NDCG@5": 0.1044,
+        "P@10": 0.058,
+        "R@10": 0.149,
+        "NDCG@10": 0.1227
+      },
+      {
+        "method": "7. RR + Entity Hybrid (Full)",
+        "num_queries": 50,
+        "MRR": 0.1297,
+        "MAP": 0.0783,
+        "mean_latency_ms": 228.89,
+        "P@5": 0.072,
+        "R@5": 0.0857,
+        "NDCG@5": 0.0934,
+        "P@10": 0.05,
+        "R@10": 0.1223,
+        "NDCG@10": 0.111
+      },
+      {
+        "method": "7a. Ablation: RR-Only Hybrid",
+        "num_queries": 50,
+        "MRR": 0.125,
+        "MAP": 0.0804,
+        "mean_latency_ms": 227.43,
+        "P@5": 0.084,
+        "R@5": 0.1073,
+        "NDCG@5": 0.105,
+        "P@10": 0.05,
+        "R@10": 0.1223,
+        "NDCG@10": 0.1106
+      },
+      {
+        "method": "7b. Ablation: Entity-Only Hybrid",
+        "num_queries": 50,
+        "MRR": 0.1302,
+        "MAP": 0.0783,
+        "mean_latency_ms": 228.95,
+        "P@5": 0.072,
+        "R@5": 0.0857,
+        "NDCG@5": 0.0938,
+        "P@10": 0.05,
+        "R@10": 0.1223,
+        "NDCG@10": 0.1111
+      }
+    ]
+  },
+  "temporal_filter_verification": {
+    "query_date": "2023-12-31",
+    "returned_count": 10,
+    "returned_years": [
+      2023,
+      2023,
+      2023,
+      2023,
+      2023,
+      2023,
+      2023,
+      2023,
+      2023,
+      2023
+    ],
+    "future_cases_leaked": 0,
+    "passed": true
+  }
+}

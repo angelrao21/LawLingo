@@ -23,6 +23,8 @@ from pydantic import BaseModel, Field
 # Ensure LawLingo root is on sys.path
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
+from app.services import engine
+from app.routers import analysis, metadata, retrieval
 from src.explainability.search_explainer import SearchExplainer
 from src.intelligence.legal_intelligence_service import LegalIntelligenceService
 from src.llm import LLMSearchPipeline, LLMProviderConfig
@@ -47,21 +49,15 @@ async def lifespan(app: FastAPI):
     """
     logger.info("Initializing LawLingo Engine on server startup...")
     t0 = time.perf_counter()
-    try:
-        explainer = SearchExplainer(auto_load=True)
-        app_state["explainer"] = explainer
-        app_state["intelligence_service"] = explainer.service
-
-        # Initialize parallel LLM Search Pipeline reusing the warm retriever
-        llm_pipeline = LLMSearchPipeline(retriever=explainer.retriever)
-        app_state["llm_pipeline"] = llm_pipeline
-
-        app_state["initialized"] = True
+    engine.initialize()
+    app_state["explainer"] = engine.explainer
+    app_state["intelligence_service"] = engine.intelligence_service
+    app_state["llm_pipeline"] = engine.llm_pipeline
+    app_state["initialized"] = engine.initialized
+    app_state["init_error"] = engine.init_error
+    if engine.initialized:
         elapsed = round(time.perf_counter() - t0, 2)
         logger.info(f"LawLingo Engine & LLM Pipeline loaded successfully in {elapsed}s.")
-    except Exception as e:
-        logger.error(f"Failed to initialize LawLingo Engine: {e}", exc_info=True)
-        app_state["init_error"] = str(e)
     yield
     logger.info("LawLingo Engine shutting down.")
 
@@ -126,11 +122,13 @@ async def health_check():
             "years_covered": [2023, 2024, 2025],
         },
         "models": {
-            "legal_ner": "law-ai/InLegalBERT (Token Classification)",
-            "rhetorical_roles": "law-ai/InLegalBERT (Sequence Classification)",
+            "legal_ner": "sentence-transformers/all-MiniLM-L6-v2 (Local Token Classification; Colab GPU: law-ai/InLegalBERT)",
+            "rhetorical_roles": "sentence-transformers/all-MiniLM-L6-v2 (Local Sequence Classification; Colab GPU: law-ai/InLegalBERT)",
             "semantic_retriever": "sentence-transformers/all-MiniLM-L6-v2 (384-dim)",
-            "lexical_retriever": "BM25Okapi (k1=1.5, b=0.75)",
+            "lexical_retriever": "BM25Okapi (k1=1.5, b=0.75) + BoW + TF-IDF",
             "rank_fusion": "Reciprocal Rank Fusion (k=60)",
+            "supervised_reranker": "LogisticRegression (StandardScaler, 7 features)",
+            "innovation_retriever": "Rhetorical-Role-Aware & Legal-Entity-Enhanced Hybrid",
         },
         "engine_architecture": "Parallel Architecture: 1) Deterministic Explainable NLP & 2) Grounded LLM Synthesis",
         "llm_pipeline": {
@@ -269,6 +267,7 @@ async def search_legal_llm(req: LLMSearchRequest):
             temperature=req.temperature,
             force_fallback=req.force_fallback,
         )
+        engine.record_llm_execution(clean_query, result)
         return result
 
     except Exception as e:
@@ -366,6 +365,10 @@ async def get_judgment_citations(case_id: str):
             detail=f"Failed to extract citations: {str(e)}",
         )
 
+
+app.include_router(retrieval.router)
+app.include_router(analysis.router)
+app.include_router(metadata.router)
 
 # Mount static files for frontend build if available
 frontend_dist = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "frontend", "dist"))

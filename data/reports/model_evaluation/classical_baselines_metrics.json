@@ -1,0 +1,316 @@
+{
+  "rhetorical_role_baselines": {
+    "dataset_splits": {
+      "train_val_sentences": 28986,
+      "test_sentences": 2890
+    },
+    "classes": [
+      "FACTS",
+      "ISSUES",
+      "ARGUMENTS",
+      "EVIDENCE",
+      "REASONING",
+      "DECISION",
+      "PROCEDURAL"
+    ],
+    "active_classes": [
+      "ARGUMENTS",
+      "DECISION",
+      "FACTS",
+      "ISSUES",
+      "PROCEDURAL",
+      "REASONING"
+    ],
+    "logistic_regression": {
+      "accuracy": 0.6346,
+      "macro_precision": 0.5696,
+      "macro_recall": 0.6675,
+      "macro_f1": 0.602,
+      "weighted_f1": 0.645,
+      "per_class": {
+        "FACTS": {
+          "precision": 0.5144,
+          "recall": 0.6747,
+          "f1": 0.5838,
+          "support": 581
+        },
+        "ISSUES": {
+          "precision": 0.6087,
+          "recall": 0.8235,
+          "f1": 0.7,
+          "support": 51
+        },
+        "ARGUMENTS": {
+          "precision": 0.2192,
+          "recall": 0.4444,
+          "f1": 0.2936,
+          "support": 108
+        },
+        "EVIDENCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "REASONING": {
+          "precision": 0.7262,
+          "recall": 0.6092,
+          "f1": 0.6626,
+          "support": 1241
+        },
+        "DECISION": {
+          "precision": 0.5682,
+          "recall": 0.8152,
+          "f1": 0.6696,
+          "support": 92
+        },
+        "PROCEDURAL": {
+          "precision": 0.7811,
+          "recall": 0.6377,
+          "f1": 0.7022,
+          "support": 817
+        }
+      },
+      "confusion_matrix": [
+        [
+          392,
+          7,
+          28,
+          0,
+          100,
+          8,
+          46
+        ],
+        [
+          2,
+          42,
+          0,
+          0,
+          3,
+          0,
+          4
+        ],
+        [
+          22,
+          2,
+          48,
+          0,
+          26,
+          4,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          242,
+          13,
+          115,
+          0,
+          756,
+          28,
+          87
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          11,
+          75,
+          3
+        ],
+        [
+          103,
+          5,
+          26,
+          0,
+          145,
+          17,
+          521
+        ]
+      ]
+    },
+    "naive_bayes": {
+      "accuracy": 0.6436,
+      "macro_precision": 0.7563,
+      "macro_recall": 0.4619,
+      "macro_f1": 0.5184,
+      "weighted_f1": 0.6271,
+      "per_class": {
+        "FACTS": {
+          "precision": 0.5901,
+          "recall": 0.4733,
+          "f1": 0.5253,
+          "support": 581
+        },
+        "ISSUES": {
+          "precision": 0.9091,
+          "recall": 0.1961,
+          "f1": 0.3226,
+          "support": 51
+        },
+        "ARGUMENTS": {
+          "precision": 0.7895,
+          "recall": 0.1389,
+          "f1": 0.2362,
+          "support": 108
+        },
+        "EVIDENCE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "REASONING": {
+          "precision": 0.5967,
+          "recall": 0.863,
+          "f1": 0.7055,
+          "support": 1241
+        },
+        "DECISION": {
+          "precision": 0.8387,
+          "recall": 0.5652,
+          "f1": 0.6753,
+          "support": 92
+        },
+        "PROCEDURAL": {
+          "precision": 0.8138,
+          "recall": 0.5349,
+          "f1": 0.6455,
+          "support": 817
+        }
+      },
+      "confusion_matrix": [
+        [
+          275,
+          1,
+          1,
+          0,
+          249,
+          2,
+          53
+        ],
+        [
+          8,
+          10,
+          0,
+          0,
+          33,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          15,
+          0,
+          74,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          132,
+          0,
+          2,
+          0,
+          1071,
+          3,
+          33
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          29,
+          52,
+          9
+        ],
+        [
+          35,
+          0,
+          1,
+          0,
+          339,
+          5,
+          437
+        ]
+      ]
+    }
+  },
+  "legal_ner_heuristic_baseline": {
+    "overall_precision": 0.6548,
+    "overall_recall": 0.1466,
+    "overall_f1": 0.2395,
+    "macro_f1": 0.1625,
+    "true_positives": 275,
+    "total_predicted": 420,
+    "total_gold": 1876,
+    "per_class": {
+      "STATUTE": {
+        "precision": 0.8381,
+        "recall": 0.3964,
+        "f1": 0.5382,
+        "support": 222
+      },
+      "CASE_CITATION": {
+        "precision": 0.0779,
+        "recall": 0.0201,
+        "f1": 0.032,
+        "support": 298
+      },
+      "PERSON": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 356
+      },
+      "LOCATION": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 183
+      },
+      "DATE": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 222
+      },
+      "SECTION": {
+        "precision": 0.7605,
+        "recall": 0.7016,
+        "f1": 0.7298,
+        "support": 258
+      },
+      "COURT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 178
+      },
+      "ORGANIZATION": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 159
+      }
+    }
+  }
+}

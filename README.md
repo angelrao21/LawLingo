@@ -1,94 +1,123 @@
-# LawLingo: Academic Legal Case Retrieval Project
+# LawLingo: Dual-Pipeline Legal NLP & Precedent Retrieval Platform
 
-LawLingo is an academic NLP + Information Retrieval (IR) system designed to retrieve previously decided Supreme Court of India judgments relevant to a given user's legal case based on facts, issues, statutes, and legal reasoning.
-
-## Important Project Principles
-- **No Large Language Models (LLMs)**: LawLingo relies exclusively on classical NLP, Information Retrieval algorithms (e.g. BM25, TF-IDF), domain-specific embedding representations, and structured legal metadata extraction.
-- **No Generative AI / RAG**: LawLingo directly presents verified citations, case titles, metadata, and exact relevant passages from official Supreme Court judgments.
-
-## Initial Corpus (Phase 1)
-- **Source**: Official Indian Supreme Court Judgments dataset on AWS Open Data (`s3://indian-supreme-court-judgments/`)
-- **Years Selected**: 2023, 2024, 2025
-- **Court**: Supreme Court of India
-- **Total Judgments**: 2,535 cases
-
-## Phase 12: Modern Web Application (FastAPI + React)
-
-LawLingo includes a courtroom-themed web application providing interactive hybrid legal search, LegalNER visualization, rhetorical role segmentation, precedent citation networks, and mathematical explainability.
-
-### 1. Single-Command Production Execution
-Run both the compiled React frontend and the FastAPI REST backend from a single unified server:
-```bash
-python3 app/main.py
-```
-Open **`http://localhost:8000`** in any web browser.
-
-### 2. Full-Stack Development Execution
-
-**Backend (FastAPI):**
-```bash
-uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
-```
-Interactive Swagger API Documentation: **`http://localhost:8000/docs`**
-
-**Frontend (React + Vite + Tailwind CSS):**
-```bash
-cd frontend
-npm install
-npm run dev
-```
-Development Server: **`http://localhost:5173`** (automatically proxies `/api` to port 8000).
-
-To re-compile the production frontend build:
-```bash
-cd frontend
-npm run build
-```
-
-### 3. API Endpoints
-- `GET  /api/health` — System status, corpus count (2,488 cases, 70,711 chunks), and model specifications.
-- `GET  /api/sample-queries` — Curated Indian Supreme Court research queries.
-- `POST /api/search` — Executes hybrid RRF search with LegalNER, rhetorical roles, and explainability.
-- `GET  /api/judgment/{case_id}` — Retrieves authentic preprocessed judgment text and metadata.
-- `GET  /api/judgment/{case_id}/citations` — Extracts intra-corpus and external citations.
+**LawLingo** is an end-to-end Legal Natural Language Processing (NLP) and Information Retrieval (IR) platform for **Supreme Court of India** judgments (`2023–2025`, `2,488` judgments, `70,711` chunks). It combines a **100% LLM-free NLP retrieval & document intelligence pipeline** with an **independent 3-stage Gemini LLM retrieval pipeline** (`gemini-3-flash-preview`), served through a FastAPI backend and an 8-page React + Tailwind + Recharts analytics dashboard.
 
 ---
 
-## Directory Structure
-```
+## Key Features
+
+- **7 LLM-Free NLP Precedent Retrieval Methods:** BoW, TF-IDF, BM25 (`legal_tokenize`), Pretrained SBERT (`all-MiniLM-L6-v2` 384-d), BM25 + SBERT + Reciprocal Rank Fusion (RRF), Supervised Logistic Regression Reranker, and **Rhetorical-Role-Aware & Legal-Entity-Enhanced Hybrid Retrieval (`rr_entity_hybrid`)**.
+- **Independent 3-Stage LLM Pipeline (`gemini-3-flash-preview`):** Stage 1 legal structure & query extraction → Stage 2 corpus discovery & strict `source_lookup.parquet` anti-hallucination validation → Stage 3 LLM relevance scoring & reranking, with async job polling and explicit `live_llm` / `partial_live_with_fallback` / `offline_fallback` status tracking.
+- **Temporal Leakage Prevention:** Strict `decision_date <= query_date` filtering across both NLP and LLM pipelines when a query date is supplied.
+- **PyMuPDF Document Intelligence:** Page-referenced PDF text extraction, 8-class LegalNER, 7-class Rhetorical Role segmentation, deterministic extractive summarization, legal relation extraction, and intra-corpus citation resolution.
+- **Interactive 8-Page Dashboard:** Overview, Precedent Search (with side-by-side NLP vs. LLM comparison), Document Intelligence (with 1-click authentic SC judgment PDF demos), NLP Laboratory, Model Training, Research & Evaluation, Citation Network, and Case Explorer.
+
+---
+
+## Technology Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend & API** | Python 3.10+, FastAPI, Uvicorn, Pydantic v2, PyMuPDF (`pymupdf`), `TTLCache`, `ThreadPoolExecutor` |
+| **NLP & ML** | PyTorch, Hugging Face `transformers`, `sentence-transformers/all-MiniLM-L6-v2`, `rank-bm25`, `scikit-learn`, `spaCy`, `NLTK`, Pandas, PyArrow, NumPy |
+| **LLM Integration** | Google Gemini API (`gemini-3-flash-preview` via `.env`, exponential backoff retry, offline fallback) |
+| **Frontend** | React 18, Vite 6, Tailwind CSS 3, Recharts 3, Framer Motion, Lucide React |
+| **Testing & Audit** | Python `unittest` (149 tests), FastAPI `TestClient`, Playwright Headless Chrome |
+
+---
+
+## Project Structure
+
+```text
 LawLingo/
-├── data/
-│   ├── raw/
-│   │   ├── metadata/       # Yearly metadata Parquet files
-│   │   └── judgments/      # Downloaded PDF judgments (subsequent phases)
-│   ├── processed/          # Merged corpus datasets (Parquet + CSV)
-│   └── reports/            # Markdown exploration reports, stats JSON, sample CSVs
-├── src/
-│   └── data/
-│       └── explore_dataset.py  # Reproducible dataset exploration script
-├── notebooks/              # Jupyter notebooks for interactive analysis
-├── tests/                  # Unit and integration test suites
-├── app/                    # Web application frontend & retrieval engine backend
-├── requirements.txt
-└── README.md
+├── app/                        # FastAPI backend (main.py, services.py, routers/)
+│   ├── routers/
+│   │   ├── analysis.py         # /api/analyze/pdf, /api/analyze/text, /api/nlp/lab
+│   │   ├── metadata.py         # /api/models/metadata, /api/benchmarks, /api/cases, /api/citations/network
+│   │   └── retrieval.py        # /api/nlp/search, /api/compare, /api/llm/jobs
+│   ├── main.py                 # App entrypoint & static React bundle serving
+│   └── services.py             # BackendEngine, TTLCache, async LLM job manager
+├── src/                        # Core NLP, IR, Intelligence, Citation & LLM modules
+│   ├── annotation/             # BIO converter, Label Studio export, IAA & adjudication
+│   ├── citation/               # Regex patterns, normalizer, extractor, intra-corpus matcher
+│   ├── data/                   # Corpus exploration & consistency auditing
+│   ├── explainability/         # Search explainability schema & scoring breakdown
+│   ├── intelligence/           # Entity, rhetorical, citation & case-graph services
+│   ├── llm/                    # Independent 3-stage Gemini client, prompt builder & corpus validator
+│   ├── models/                 # Fine-tuned NER & Rhetorical Role inference/training wrappers
+│   ├── pipeline/               # Integrated document analysis pipeline
+│   ├── preprocessing/          # AWS Open Data PDF ingestion & chunking pipeline
+│   └── retrieval/              # BoW, TF-IDF, BM25, SBERT, RRF, LR Reranker, RR+Entity Hybrid
+├── frontend/                   # React + Vite + Tailwind + Recharts dashboard
+│   ├── src/pages/              # 8 dashboard pages
+│   └── dist/                   # Production Vite build served by FastAPI
+├── scripts/                    # Reproducible dataset prep, training & benchmark scripts
+├── notebooks/                  # train_inlegalbert_colab.ipynb (Colab T4/A100 110M InLegalBERT)
+├── models/                     # Saved checkpoints (MiniLM NER/RR, LR/NB baselines, LR reranker)
+├── data/                       # Corpus parquet files, indexes, LegalEval splits & JSON reports
+├── tests/                      # 149 unit, integration, API & E2E tests
+├── docs/                       # Consolidated academic & technical documentation
+├── requirements.txt            # Python dependencies
+└── .env.example                # Environment variable template (GEMINI_API_KEY, LLM_MODEL)
 ```
 
-## Setup & Execution
+---
 
-### Prerequisites
-- Python 3.10+
-- AWS CLI (for fetching public AWS Open Data bucket objects using `--no-sign-request`)
-  - macOS installation: `brew install awscli` or official PKG installer.
+## Installation & Setup
 
-### Quick Start
-1. Install requirements:
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 1. Python Environment
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python3 -m spacy download en_core_web_sm
+```
 
-2. Run the dataset exploration script:
-   ```bash
-   python3 src/data/explore_dataset.py
-   ```
+### 2. Environment Variables (Optional for Live LLM)
+```bash
+cp .env.example .env
+# Edit .env and set GEMINI_API_KEY=<your_key> if you want live Gemini retrieval.
+# Without an API key, LawLingo automatically runs in offline_fallback mode.
+```
 
-This will automatically download metadata for 2023–2025 from public S3, generate exploratory reports, export summary statistics, and construct sample CSV datasets.
+### 3. Frontend Build (Already Pre-Built in `frontend/dist/`)
+```bash
+cd frontend
+npm install
+npm run build
+cd ..
+```
+
+---
+
+## Startup & Verification Commands
+
+### Unified Production Launch (Recommended — Works Offline & After Restart)
+```bash
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+- **Web Dashboard:** `http://127.0.0.1:8000`
+- **Interactive Swagger API Docs:** `http://127.0.0.1:8000/docs`
+
+### Development Mode (Hot Reload)
+- Terminal 1 (Backend): `HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload`
+- Terminal 2 (Frontend): `cd frontend && npm run dev` (opens `http://localhost:5173`)
+
+### Run Full Test Suite
+```bash
+HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 python3 -m unittest discover tests
+```
+*(Verified: `149` tests passing in `58.88s`.)*
+
+---
+
+## Documentation Index (`docs/`)
+
+- [Project Report](docs/PROJECT_REPORT.md) — Full academic report (abstract, literature review, methodology, results, limitations)
+- [System Architecture](docs/ARCHITECTURE.md) — Mermaid diagrams for system, NLP, training, retrieval & storage pipelines
+- [NLP Concepts Mapping](docs/NLP_CONCEPTS.md) — Course syllabus alignment mapped to exact source files
+- [Model Training](docs/MODEL_TRAINING.md) — Genuine training splits, hyperparameters, loss curves & evaluation metrics
+- [Viva Preparation](docs/VIVA_PREPARATION.md) — 75 implementation-specific viva questions & answers
+- [Demo Guide](docs/DEMO_GUIDE.md) — Structured 10-minute live demonstration script
+- [Team Contributions](docs/TEAM_CONTRIBUTIONS.md) — Verified authorship & contribution confirmation table
+- [Final Checklist](docs/FINAL_CHECKLIST.md) — Submission readiness, test evidence & disclosed limitations

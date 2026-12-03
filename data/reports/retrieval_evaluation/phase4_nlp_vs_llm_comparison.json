@@ -1,0 +1,129 @@
+{
+  "evaluation_dataset": "data/evaluation/held_out_test_queries_disjoint.csv (10 queries, 36 graded pairs)",
+  "llm_execution_mode": [
+    "live_llm",
+    "offline_fallback"
+  ],
+  "llm_blocker": [
+    "HTTP error during 'gemini' LLM request: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "LLM API request to 'gemini' timed out after 45s."
+  ],
+  "comparison_results": [
+    {
+      "method": "5. BM25 + SBERT + RRF",
+      "num_queries": 10,
+      "MRR": 0.2367,
+      "MAP": 0.1542,
+      "mean_latency_ms": 216.82,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1899,
+      "P@10": 0.09,
+      "R@10": 0.2083,
+      "NDCG@10": 0.2116
+    },
+    {
+      "method": "6. Supervised LR Reranker",
+      "num_queries": 10,
+      "MRR": 0.2,
+      "MAP": 0.0819,
+      "mean_latency_ms": 491.53,
+      "P@5": 0.12,
+      "R@5": 0.1583,
+      "NDCG@5": 0.161,
+      "P@10": 0.06,
+      "R@10": 0.1583,
+      "NDCG@10": 0.1583
+    },
+    {
+      "method": "7. RR + Entity Hybrid (Tuned)",
+      "num_queries": 10,
+      "MRR": 0.2444,
+      "MAP": 0.1615,
+      "mean_latency_ms": 551.58,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1962,
+      "P@10": 0.09,
+      "R@10": 0.2083,
+      "NDCG@10": 0.217
+    },
+    {
+      "method": "LLM Pipeline (gemini-3-flash-preview)",
+      "num_queries": 10,
+      "MRR": 0.2367,
+      "MAP": 0.1442,
+      "mean_latency_ms": 26035.58,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1899,
+      "P@10": 0.08,
+      "R@10": 0.1917,
+      "NDCG@10": 0.2022
+    }
+  ],
+  "llm_diagnostics": {
+    "mean_top10_jaccard_overlap_with_nlp_innov": 0.7909,
+    "corpus_citation_validity_rate": 1.0,
+    "total_tokens_consumed": 9556,
+    "temporal_filter_check": {
+      "query_date": "2023-12-31",
+      "returned_years": [
+        2023,
+        2023,
+        2023,
+        2023,
+        2023
+      ],
+      "future_cases_leaked": 0,
+      "passed": true
+    }
+  },
+  "llm_mode_breakdown": {
+    "all_queries": {
+      "method": "LLM Pipeline (gemini-3-flash-preview)",
+      "num_queries": 10,
+      "MRR": 0.2367,
+      "MAP": 0.1442,
+      "mean_latency_ms": 26035.58,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1899,
+      "P@10": 0.08,
+      "R@10": 0.1917,
+      "NDCG@10": 0.2022
+    },
+    "fully_live_only": {
+      "subset": "live_llm",
+      "num_queries": 2,
+      "P@5": 0.6,
+      "R@5": 0.5833,
+      "P@10": 0.3,
+      "R@10": 0.5833,
+      "MRR": 0.6,
+      "MAP": 0.45,
+      "NDCG@5": 0.5363,
+      "NDCG@10": 0.5197,
+      "mean_latency_ms": 12592.11,
+      "total_tokens": 9556
+    },
+    "partial_live_with_fallback": {
+      "subset": "partial_live_with_fallback",
+      "num_queries": 0
+    },
+    "offline_fallback_only": {
+      "subset": "offline_fallback",
+      "num_queries": 8,
+      "P@5": 0.025,
+      "R@5": 0.0625,
+      "P@10": 0.025,
+      "R@10": 0.0938,
+      "MRR": 0.1458,
+      "MAP": 0.0677,
+      "NDCG@5": 0.1033,
+      "NDCG@10": 0.1229,
+      "mean_latency_ms": 29396.45,
+      "total_tokens": 0
+    }
+  }
+}

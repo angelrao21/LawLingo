@@ -1,0 +1,41 @@
+{
+  "model_type": "LogisticRegression (class_weight=balanced, StandardScaler)",
+  "model_path": "models/reranker/precedent_logreg_reranker.pkl",
+  "feature_names": [
+    "bm25_score_norm",
+    "semantic_score",
+    "rrf_score_norm",
+    "lexical_jaccard",
+    "section_overlap",
+    "statute_overlap",
+    "rhetorical_weight"
+  ],
+  "splits": {
+    "train_pairs": 116,
+    "val_pairs": 22,
+    "test_pairs": 36,
+    "train_queries": 35,
+    "val_queries": 5,
+    "test_queries": 10
+  },
+  "val_pairwise_metrics": {
+    "accuracy": 0.8182,
+    "f1": 0.8824,
+    "roc_auc": 0.7765
+  },
+  "test_pairwise_metrics": {
+    "accuracy": 0.6389,
+    "f1": 0.6829,
+    "roc_auc": 0.8
+  },
+  "feature_coefficients": {
+    "bm25_score_norm": 0.4316,
+    "semantic_score": 0.2788,
+    "rrf_score_norm": 0.4978,
+    "lexical_jaccard": 1.3966,
+    "section_overlap": 0.7906,
+    "statute_overlap": -0.3594,
+    "rhetorical_weight": -0.0
+  },
+  "intercept": 0.9582
+}

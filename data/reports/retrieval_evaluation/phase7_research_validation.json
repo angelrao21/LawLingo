@@ -1,0 +1,621 @@
+{
+  "validation_tuning": {
+    "val_queries": 10,
+    "best_config": {
+      "alpha_entity": 0.0,
+      "beta_semantic": 0.0
+    },
+    "trials": [
+      {
+        "alpha_entity": 0.0,
+        "beta_semantic": 0.0,
+        "val_P@5": 0.22,
+        "val_R@5": 0.22,
+        "val_MRR": 0.325,
+        "val_NDCG@5": 0.249
+      },
+      {
+        "alpha_entity": 0.0,
+        "beta_semantic": 0.005,
+        "val_P@5": 0.22,
+        "val_R@5": 0.22,
+        "val_MRR": 0.325,
+        "val_NDCG@5": 0.249
+      },
+      {
+        "alpha_entity": 0.0,
+        "beta_semantic": 0.01,
+        "val_P@5": 0.22,
+        "val_R@5": 0.22,
+        "val_MRR": 0.325,
+        "val_NDCG@5": 0.249
+      },
+      {
+        "alpha_entity": 0.0,
+        "beta_semantic": 0.015,
+        "val_P@5": 0.22,
+        "val_R@5": 0.22,
+        "val_MRR": 0.325,
+        "val_NDCG@5": 0.2402
+      },
+      {
+        "alpha_entity": 0.004,
+        "beta_semantic": 0.0,
+        "val_P@5": 0.2,
+        "val_R@5": 0.2033,
+        "val_MRR": 0.32,
+        "val_NDCG@5": 0.2332
+      },
+      {
+        "alpha_entity": 0.004,
+        "beta_semantic": 0.005,
+        "val_P@5": 0.2,
+        "val_R@5": 0.2033,
+        "val_MRR": 0.32,
+        "val_NDCG@5": 0.2332
+      },
+      {
+        "alpha_entity": 0.004,
+        "beta_semantic": 0.01,
+        "val_P@5": 0.2,
+        "val_R@5": 0.2033,
+        "val_MRR": 0.32,
+        "val_NDCG@5": 0.2332
+      },
+      {
+        "alpha_entity": 0.004,
+        "beta_semantic": 0.015,
+        "val_P@5": 0.2,
+        "val_R@5": 0.2033,
+        "val_MRR": 0.32,
+        "val_NDCG@5": 0.2244
+      },
+      {
+        "alpha_entity": 0.008,
+        "beta_semantic": 0.0,
+        "val_P@5": 0.16,
+        "val_R@5": 0.1367,
+        "val_MRR": 0.3167,
+        "val_NDCG@5": 0.1948
+      },
+      {
+        "alpha_entity": 0.008,
+        "beta_semantic": 0.005,
+        "val_P@5": 0.18,
+        "val_R@5": 0.1533,
+        "val_MRR": 0.3167,
+        "val_NDCG@5": 0.208
+      },
+      {
+        "alpha_entity": 0.008,
+        "beta_semantic": 0.01,
+        "val_P@5": 0.2,
+        "val_R@5": 0.2033,
+        "val_MRR": 0.32,
+        "val_NDCG@5": 0.2332
+      },
+      {
+        "alpha_entity": 0.008,
+        "beta_semantic": 0.015,
+        "val_P@5": 0.2,
+        "val_R@5": 0.2033,
+        "val_MRR": 0.32,
+        "val_NDCG@5": 0.2244
+      },
+      {
+        "alpha_entity": 0.012,
+        "beta_semantic": 0.0,
+        "val_P@5": 0.16,
+        "val_R@5": 0.1367,
+        "val_MRR": 0.3167,
+        "val_NDCG@5": 0.1948
+      },
+      {
+        "alpha_entity": 0.012,
+        "beta_semantic": 0.005,
+        "val_P@5": 0.16,
+        "val_R@5": 0.1367,
+        "val_MRR": 0.3167,
+        "val_NDCG@5": 0.1948
+      },
+      {
+        "alpha_entity": 0.012,
+        "beta_semantic": 0.01,
+        "val_P@5": 0.16,
+        "val_R@5": 0.1367,
+        "val_MRR": 0.3167,
+        "val_NDCG@5": 0.1948
+      },
+      {
+        "alpha_entity": 0.012,
+        "beta_semantic": 0.015,
+        "val_P@5": 0.16,
+        "val_R@5": 0.1367,
+        "val_MRR": 0.3167,
+        "val_NDCG@5": 0.1861
+      },
+      {
+        "alpha_entity": 0.02,
+        "beta_semantic": 0.0,
+        "val_P@5": 0.16,
+        "val_R@5": 0.1367,
+        "val_MRR": 0.3143,
+        "val_NDCG@5": 0.1948
+      },
+      {
+        "alpha_entity": 0.02,
+        "beta_semantic": 0.005,
+        "val_P@5": 0.16,
+        "val_R@5": 0.1367,
+        "val_MRR": 0.3143,
+        "val_NDCG@5": 0.1948
+      },
+      {
+        "alpha_entity": 0.02,
+        "beta_semantic": 0.01,
+        "val_P@5": 0.16,
+        "val_R@5": 0.1367,
+        "val_MRR": 0.3143,
+        "val_NDCG@5": 0.1948
+      },
+      {
+        "alpha_entity": 0.02,
+        "beta_semantic": 0.015,
+        "val_P@5": 0.16,
+        "val_R@5": 0.1367,
+        "val_MRR": 0.3143,
+        "val_NDCG@5": 0.1861
+      }
+    ]
+  },
+  "held_out_test_nlp_results": [
+    {
+      "method": "1. BoW Baseline",
+      "num_queries": 10,
+      "MRR": 0.05,
+      "MAP": 0.035,
+      "mean_latency_ms": 16.43,
+      "P@5": 0.06,
+      "R@5": 0.05,
+      "NDCG@5": 0.0491,
+      "P@10": 0.04,
+      "R@10": 0.0667,
+      "NDCG@10": 0.0506
+    },
+    {
+      "method": "2. TF-IDF Baseline",
+      "num_queries": 10,
+      "MRR": 0.1167,
+      "MAP": 0.0619,
+      "mean_latency_ms": 14.64,
+      "P@5": 0.08,
+      "R@5": 0.1167,
+      "NDCG@5": 0.1051,
+      "P@10": 0.06,
+      "R@10": 0.1833,
+      "NDCG@10": 0.1219
+    },
+    {
+      "method": "3. BM25",
+      "num_queries": 10,
+      "MRR": 0.175,
+      "MAP": 0.1095,
+      "mean_latency_ms": 209.99,
+      "P@5": 0.1,
+      "R@5": 0.1333,
+      "NDCG@5": 0.1363,
+      "P@10": 0.08,
+      "R@10": 0.2167,
+      "NDCG@10": 0.1633
+    },
+    {
+      "method": "4. Pretrained SBERT",
+      "num_queries": 10,
+      "MRR": 0.2333,
+      "MAP": 0.1444,
+      "mean_latency_ms": 93.3,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1962,
+      "P@10": 0.07,
+      "R@10": 0.1667,
+      "NDCG@10": 0.1929
+    },
+    {
+      "method": "5. BM25 + SBERT + RRF",
+      "num_queries": 10,
+      "MRR": 0.2367,
+      "MAP": 0.1542,
+      "mean_latency_ms": 216.82,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1899,
+      "P@10": 0.09,
+      "R@10": 0.2083,
+      "NDCG@10": 0.2116
+    },
+    {
+      "method": "6. Supervised LR Reranker",
+      "num_queries": 10,
+      "MRR": 0.2,
+      "MAP": 0.0819,
+      "mean_latency_ms": 491.53,
+      "P@5": 0.12,
+      "R@5": 0.1583,
+      "NDCG@5": 0.161,
+      "P@10": 0.06,
+      "R@10": 0.1583,
+      "NDCG@10": 0.1583
+    },
+    {
+      "method": "7. RR + Entity Hybrid (Tuned)",
+      "num_queries": 10,
+      "MRR": 0.2444,
+      "MAP": 0.1615,
+      "mean_latency_ms": 551.58,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1962,
+      "P@10": 0.09,
+      "R@10": 0.2083,
+      "NDCG@10": 0.217
+    },
+    {
+      "method": "7a. Ablation: RR-Only Hybrid",
+      "num_queries": 10,
+      "MRR": 0.2444,
+      "MAP": 0.1615,
+      "mean_latency_ms": 541.75,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1962,
+      "P@10": 0.09,
+      "R@10": 0.2083,
+      "NDCG@10": 0.217
+    },
+    {
+      "method": "7b. Ablation: Entity-Only Hybrid",
+      "num_queries": 10,
+      "MRR": 0.235,
+      "MAP": 0.1608,
+      "mean_latency_ms": 224.71,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1923,
+      "P@10": 0.09,
+      "R@10": 0.2083,
+      "NDCG@10": 0.2133
+    }
+  ],
+  "held_out_test_llm_breakdown": {
+    "all_queries": {
+      "method": "LLM Pipeline (gemini-3-flash-preview)",
+      "num_queries": 10,
+      "MRR": 0.2367,
+      "MAP": 0.1442,
+      "mean_latency_ms": 26035.58,
+      "P@5": 0.14,
+      "R@5": 0.1667,
+      "NDCG@5": 0.1899,
+      "P@10": 0.08,
+      "R@10": 0.1917,
+      "NDCG@10": 0.2022
+    },
+    "fully_live_only": {
+      "subset": "live_llm",
+      "num_queries": 2,
+      "P@5": 0.6,
+      "R@5": 0.5833,
+      "P@10": 0.3,
+      "R@10": 0.5833,
+      "MRR": 0.6,
+      "MAP": 0.45,
+      "NDCG@5": 0.5363,
+      "NDCG@10": 0.5197,
+      "mean_latency_ms": 12592.11,
+      "total_tokens": 9556
+    },
+    "partial_live_with_fallback": {
+      "subset": "partial_live_with_fallback",
+      "num_queries": 0
+    },
+    "offline_fallback_only": {
+      "subset": "offline_fallback",
+      "num_queries": 8,
+      "P@5": 0.025,
+      "R@5": 0.0625,
+      "P@10": 0.025,
+      "R@10": 0.0938,
+      "MRR": 0.1458,
+      "MAP": 0.0677,
+      "NDCG@5": 0.1033,
+      "NDCG@10": 0.1229,
+      "mean_latency_ms": 29396.45,
+      "total_tokens": 0
+    },
+    "per_query": [
+      {
+        "query_id": "Q002",
+        "domain": "Constitutional Law",
+        "query_text": "Article 21 right to life and personal liberty",
+        "num_relevant": 6,
+        "hits_at_10": 5,
+        "mrr": 1.0,
+        "ap": 0.8333,
+        "latency_ms": 14201.58,
+        "P@5": 1.0,
+        "R@5": 0.8333,
+        "NDCG@5": 0.8573,
+        "P@10": 0.5,
+        "R@10": 0.8333,
+        "NDCG@10": 0.8242,
+        "execution_mode": "live_llm",
+        "tokens": 4690
+      },
+      {
+        "query_id": "Q006",
+        "domain": "Special Statutes",
+        "query_text": "twin conditions for bail under Section 45 PMLA",
+        "num_relevant": 4,
+        "hits_at_10": 1,
+        "mrr": 0.1667,
+        "ap": 0.0417,
+        "latency_ms": 30003.41,
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.1,
+        "R@10": 0.25,
+        "NDCG@10": 0.1566,
+        "execution_mode": "offline_fallback",
+        "tokens": 0
+      },
+      {
+        "query_id": "Q007",
+        "domain": "Special Statutes",
+        "query_text": "bail under Section 37 NDPS Act commercial quantity",
+        "num_relevant": 3,
+        "hits_at_10": 1,
+        "mrr": 0.2,
+        "ap": 0.0667,
+        "latency_ms": 10982.64,
+        "P@5": 0.2,
+        "R@5": 0.3333,
+        "NDCG@5": 0.2152,
+        "P@10": 0.1,
+        "R@10": 0.3333,
+        "NDCG@10": 0.2152,
+        "execution_mode": "live_llm",
+        "tokens": 4866
+      },
+      {
+        "query_id": "Q008",
+        "domain": "Commercial & Arbitration",
+        "query_text": "appointment of sole arbitrator under Section 11 Arbitration Act",
+        "num_relevant": 2,
+        "hits_at_10": 0,
+        "mrr": 0.0,
+        "ap": 0.0,
+        "latency_ms": 28998.87,
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "execution_mode": "offline_fallback",
+        "tokens": 0
+      },
+      {
+        "query_id": "Q009",
+        "domain": "Commercial & Arbitration",
+        "query_text": "setting aside arbitral award under Section 34 patent illegality",
+        "num_relevant": 2,
+        "hits_at_10": 0,
+        "mrr": 0.0,
+        "ap": 0.0,
+        "latency_ms": 29664.18,
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "execution_mode": "offline_fallback",
+        "tokens": 0
+      },
+      {
+        "query_id": "Q015",
+        "domain": "Evidence Law",
+        "query_text": "electronic evidence certificate under Section 65B Indian Evidence Act",
+        "num_relevant": 2,
+        "hits_at_10": 0,
+        "mrr": 0.0,
+        "ap": 0.0,
+        "latency_ms": 29780.7,
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "execution_mode": "offline_fallback",
+        "tokens": 0
+      },
+      {
+        "query_id": "Q016",
+        "domain": "Civil Procedure",
+        "query_text": "rejection of plaint under Order VII Rule 11 CPC",
+        "num_relevant": 2,
+        "hits_at_10": 0,
+        "mrr": 0.0,
+        "ap": 0.0,
+        "latency_ms": 29107.04,
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "execution_mode": "offline_fallback",
+        "tokens": 0
+      },
+      {
+        "query_id": "Q018",
+        "domain": "Civil Law",
+        "query_text": "adverse possession animus possidendi and permissive possession",
+        "num_relevant": 1,
+        "hits_at_10": 0,
+        "mrr": 0.0,
+        "ap": 0.0,
+        "latency_ms": 29022.4,
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "execution_mode": "offline_fallback",
+        "tokens": 0
+      },
+      {
+        "query_id": "Q035",
+        "domain": "Family & Constitutional",
+        "query_text": "DNA test to determine paternity and right to privacy of child",
+        "num_relevant": 2,
+        "hits_at_10": 1,
+        "mrr": 1.0,
+        "ap": 0.5,
+        "latency_ms": 29292.43,
+        "P@5": 0.2,
+        "R@5": 0.5,
+        "NDCG@5": 0.8262,
+        "P@10": 0.1,
+        "R@10": 0.5,
+        "NDCG@10": 0.8262,
+        "execution_mode": "offline_fallback",
+        "tokens": 0
+      },
+      {
+        "query_id": "Q041",
+        "domain": "Criminal Law",
+        "query_text": "Prevention of Corruption Act demand and acceptance of bribe",
+        "num_relevant": 2,
+        "hits_at_10": 0,
+        "mrr": 0.0,
+        "ap": 0.0,
+        "latency_ms": 29302.54,
+        "P@5": 0.0,
+        "R@5": 0.0,
+        "NDCG@5": 0.0,
+        "P@10": 0.0,
+        "R@10": 0.0,
+        "NDCG@10": 0.0,
+        "execution_mode": "offline_fallback",
+        "tokens": 0
+      }
+    ]
+  },
+  "error_analysis_rrf_vs_tuned_innovation": [
+    {
+      "query_id": "Q002",
+      "domain": "Constitutional Law",
+      "query_preview": "Article 21 right to life and personal liberty",
+      "rrf_ndcg5": 0.8573,
+      "innov_ndcg5": 0.8573,
+      "delta_ndcg5": 0.0,
+      "rrf_mrr": 1.0,
+      "innov_mrr": 1.0
+    },
+    {
+      "query_id": "Q006",
+      "domain": "Special Statutes",
+      "query_preview": "twin conditions for bail under Section 45 PMLA",
+      "rrf_ndcg5": 0.0,
+      "innov_ndcg5": 0.0,
+      "delta_ndcg5": 0.0,
+      "rrf_mrr": 0.1667,
+      "innov_mrr": 0.1111
+    },
+    {
+      "query_id": "Q008",
+      "domain": "Commercial & Arbitration",
+      "query_preview": "appointment of sole arbitrator under Section 11 Arbitration Act",
+      "rrf_ndcg5": 0.0,
+      "innov_ndcg5": 0.0,
+      "delta_ndcg5": 0.0,
+      "rrf_mrr": 0.0,
+      "innov_mrr": 0.0
+    },
+    {
+      "query_id": "Q009",
+      "domain": "Commercial & Arbitration",
+      "query_preview": "setting aside arbitral award under Section 34 patent illegality",
+      "rrf_ndcg5": 0.0,
+      "innov_ndcg5": 0.0,
+      "delta_ndcg5": 0.0,
+      "rrf_mrr": 0.0,
+      "innov_mrr": 0.0
+    },
+    {
+      "query_id": "Q015",
+      "domain": "Evidence Law",
+      "query_preview": "electronic evidence certificate under Section 65B Indian Evidence Act",
+      "rrf_ndcg5": 0.0,
+      "innov_ndcg5": 0.0,
+      "delta_ndcg5": 0.0,
+      "rrf_mrr": 0.0,
+      "innov_mrr": 0.0
+    },
+    {
+      "query_id": "Q016",
+      "domain": "Civil Procedure",
+      "query_preview": "rejection of plaint under Order VII Rule 11 CPC",
+      "rrf_ndcg5": 0.0,
+      "innov_ndcg5": 0.0,
+      "delta_ndcg5": 0.0,
+      "rrf_mrr": 0.0,
+      "innov_mrr": 0.0
+    },
+    {
+      "query_id": "Q018",
+      "domain": "Civil Law",
+      "query_preview": "adverse possession animus possidendi and permissive possession",
+      "rrf_ndcg5": 0.0,
+      "innov_ndcg5": 0.0,
+      "delta_ndcg5": 0.0,
+      "rrf_mrr": 0.0,
+      "innov_mrr": 0.0
+    },
+    {
+      "query_id": "Q035",
+      "domain": "Family & Constitutional",
+      "query_preview": "DNA test to determine paternity and right to privacy of child",
+      "rrf_ndcg5": 0.8262,
+      "innov_ndcg5": 0.8262,
+      "delta_ndcg5": 0.0,
+      "rrf_mrr": 1.0,
+      "innov_mrr": 1.0
+    },
+    {
+      "query_id": "Q041",
+      "domain": "Criminal Law",
+      "query_preview": "Prevention of Corruption Act demand and acceptance of bribe",
+      "rrf_ndcg5": 0.0,
+      "innov_ndcg5": 0.0,
+      "delta_ndcg5": 0.0,
+      "rrf_mrr": 0.0,
+      "innov_mrr": 0.0
+    },
+    {
+      "query_id": "Q007",
+      "domain": "Special Statutes",
+      "query_preview": "bail under Section 37 NDPS Act commercial quantity",
+      "rrf_ndcg5": 0.2152,
+      "innov_ndcg5": 0.2781,
+      "delta_ndcg5": 0.0629,
+      "rrf_mrr": 0.2,
+      "innov_mrr": 0.3333
+    }
+  ]
+}

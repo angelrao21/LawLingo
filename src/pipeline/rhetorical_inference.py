@@ -65,6 +65,10 @@ class RhetoricalRoleInferenceService:
         self.id2role = {int(k): v for k, v in self.id2role.items()}
         logger.info(f"Rhetorical Role model loaded successfully with {len(self.id2role)} roles.")
 
+    def predict_text(self, text: str) -> Dict[str, Any]:
+        """Alias for classify_paragraph() for uniform inference API."""
+        return self.classify_paragraph(paragraph_text=text)
+
     def classify_paragraph(
         self,
         paragraph_text: str,

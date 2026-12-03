@@ -2,9 +2,33 @@
 data/indexes/bm25/
 data/indexes/semantic/
 
-# Python cache files
+# Python cache & build artifacts
 __pycache__/
 *.py[cod]
+*.so
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Node & Frontend dependencies
+frontend/node_modules/
+node_modules/
+
+# Environment files
+.env
+.env.local
 
 # macOS files
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs and temporary files
+*.log
+*.tmp

@@ -1,43 +1,147 @@
 {
-  "status": "VERIFIED_DATASET_PIPELINE_READY",
-  "human_verified_counts": {
-    "legal_ner": {
-      "train": 0,
-      "val": 0,
-      "test": 0,
-      "total": 0
+  "provenance": {
+    "ner": {
+      "name": "SemEval 2023 Task 6B / OpenNyAI InLegalNER",
+      "license": "CC-BY-4.0 / Apache-2.0",
+      "source_files": [
+        "data/raw/legaleval/ner/NER_TRAIN_JUDGEMENT.json",
+        "data/raw/legaleval/ner/NER_DEV_JUDGEMENT.json"
+      ],
+      "label_mapping": {
+        "OTHER_PERSON": "PERSON",
+        "PETITIONER": "PERSON",
+        "RESPONDENT": "PERSON",
+        "JUDGE": "PERSON",
+        "WITNESS": "PERSON",
+        "ORG": "ORGANIZATION",
+        "GPE": "LOCATION",
+        "COURT": "COURT",
+        "STATUTE": "STATUTE",
+        "PROVISION": "SECTION",
+        "PRECEDENT": "CASE_CITATION",
+        "CASE_NUMBER": "CASE_CITATION",
+        "DATE": "DATE"
+      }
     },
     "rhetorical_roles": {
-      "train": 0,
-      "val": 0,
-      "test": 0,
-      "total": 0
+      "name": "SemEval 2023 Task 6A / OpenNyAI InRhetoricalRoles",
+      "license": "CC-BY-4.0",
+      "source_files": [
+        "data/raw/legaleval/rr/train.json",
+        "data/raw/legaleval/rr/dev.json"
+      ],
+      "label_mapping": {
+        "FAC": "FACTS",
+        "ISSUE": "ISSUES",
+        "ARG_PETITIONER": "ARGUMENTS",
+        "ARG_RESPONDENT": "ARGUMENTS",
+        "ANALYSIS": "REASONING",
+        "RATIO": "REASONING",
+        "PRE_RELIED": "REASONING",
+        "PRE_NOT_RELIED": "REASONING",
+        "STA": "REASONING",
+        "RPC": "DECISION",
+        "RLC": "PROCEDURAL",
+        "PREAMBLE": "PROCEDURAL",
+        "NONE": "PROCEDURAL"
+      },
+      "note": "EVIDENCE has 0 support in the LegalEval 13-class taxonomy."
     }
   },
-  "blockers": [
-    "ZERO_HUMAN_ANNOTATIONS_COMPLETED: 0 human-verified annotations exist in the pool.",
-    "All provisional heuristic suggestions were strictly excluded from ground truth.",
-    "Human reviewers must complete review queues staged in data/annotation/label_studio/."
-  ],
-  "class_imbalance_weights": {
-    "legal_ner": {
-      "CASE_CITATION": 1.0,
-      "COURT": 1.0,
-      "DATE": 1.0,
-      "LOCATION": 1.0,
-      "ORGANIZATION": 1.0,
-      "PERSON": 1.0,
-      "SECTION": 1.0,
-      "STATUTE": 1.0
+  "ner": {
+    "splits": {
+      "train": {
+        "records": 8041,
+        "documents": 3978,
+        "entities": 14922
+      },
+      "val": {
+        "records": 1394,
+        "documents": 701,
+        "entities": 2563
+      },
+      "test": {
+        "records": 949,
+        "documents": 664,
+        "entities": 1876
+      }
     },
-    "rhetorical_roles": {
-      "FACTS": 1.0,
-      "ISSUES": 1.0,
-      "ARGUMENTS": 1.0,
-      "EVIDENCE": 1.0,
-      "REASONING": 1.0,
-      "DECISION": 1.0,
-      "PROCEDURAL": 1.0
+    "label_counts": {
+      "train": {
+        "COURT": 1125,
+        "SECTION": 2036,
+        "STATUTE": 1535,
+        "ORGANIZATION": 1236,
+        "CASE_CITATION": 2028,
+        "DATE": 1595,
+        "PERSON": 4170,
+        "LOCATION": 1197
+      },
+      "val": {
+        "DATE": 290,
+        "PERSON": 719,
+        "CASE_CITATION": 363,
+        "LOCATION": 201,
+        "SECTION": 348,
+        "STATUTE": 269,
+        "ORGANIZATION": 205,
+        "COURT": 168
+      },
+      "test": {
+        "STATUTE": 222,
+        "CASE_CITATION": 298,
+        "PERSON": 356,
+        "LOCATION": 183,
+        "DATE": 222,
+        "SECTION": 258,
+        "COURT": 178,
+        "ORGANIZATION": 159
+      }
     }
-  }
+  },
+  "rhetorical_roles": {
+    "splits": {
+      "train": {
+        "records": 25418,
+        "documents": 208
+      },
+      "val": {
+        "records": 3568,
+        "documents": 36
+      },
+      "test": {
+        "records": 2890,
+        "documents": 30
+      }
+    },
+    "label_counts": {
+      "train": {
+        "PROCEDURAL": 5504,
+        "FACTS": 5057,
+        "REASONING": 11995,
+        "ISSUES": 301,
+        "DECISION": 919,
+        "ARGUMENTS": 1642
+      },
+      "val": {
+        "PROCEDURAL": 838,
+        "FACTS": 687,
+        "ISSUES": 66,
+        "REASONING": 1444,
+        "DECISION": 162,
+        "ARGUMENTS": 371
+      },
+      "test": {
+        "PROCEDURAL": 817,
+        "REASONING": 1241,
+        "FACTS": 581,
+        "ARGUMENTS": 108,
+        "DECISION": 92,
+        "ISSUES": 51
+      }
+    }
+  },
+  "training_ready": true,
+  "document_level_leakage_verified": true,
+  "tokenizer": "law-ai/InLegalBERT"
 }

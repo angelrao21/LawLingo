@@ -71,7 +71,7 @@ class LLMProviderConfig:
     """Manages provider defaults and key discovery from environment."""
 
     DEFAULT_MODELS = {
-        "gemini": "gemini-1.5-flash",
+        "gemini": "gemini-3-flash-preview",
         "openai": "gpt-4o-mini",
         "groq": "llama-3.3-70b-versatile",
         "anthropic": "claude-3-5-sonnet-20241022",
@@ -79,47 +79,81 @@ class LLMProviderConfig:
     }
 
     @staticmethod
-    def get_api_key(provider: str) -> Optional[str]:
-        """Resolves API key dynamically from environment."""
+    def _is_valid_key(val: Optional[str]) -> bool:
+        """Verifies that an API key is non-empty and not a template placeholder."""
+        if not val or not isinstance(val, str):
+            return False
+        clean = val.strip().lower()
+        if clean.startswith("your_") or clean.startswith("your-") or "placeholder" in clean or clean in ("your_api_key", "dummy-key", "xxx"):
+            return False
+        return len(clean) > 5
+
+    @classmethod
+    def _load_dotenv_safely(cls):
+        """Discovers credentials from .env in project root if not already in os.environ."""
+        env_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".env"))
+        if os.path.exists(env_path):
+            try:
+                with open(env_path, "r", encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if line and not line.startswith("#") and "=" in line:
+                            k, v = line.split("=", 1)
+                            k, v = k.strip(), v.strip().strip('"').strip("'")
+                            if k not in os.environ and cls._is_valid_key(v):
+                                os.environ[k] = v
+            except Exception as e:
+                logger.debug(f"Could not read .env file: {e}")
+
+    @classmethod
+    def get_api_key(cls, provider: str) -> Optional[str]:
+        """Resolves API key dynamically from environment or .env file."""
+        cls._load_dotenv_safely()
         provider = provider.lower()
+        candidate = None
         if provider == "gemini":
-            return os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or os.getenv("LLM_API_KEY")
+            candidate = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or os.getenv("LLM_API_KEY")
         elif provider == "openai":
-            return os.getenv("OPENAI_API_KEY") or os.getenv("LLM_API_KEY")
+            candidate = os.getenv("OPENAI_API_KEY") or os.getenv("LLM_API_KEY")
         elif provider == "groq":
-            return os.getenv("GROQ_API_KEY") or os.getenv("LLM_API_KEY")
+            candidate = os.getenv("GROQ_API_KEY") or os.getenv("LLM_API_KEY")
         elif provider == "anthropic":
-            return os.getenv("ANTHROPIC_API_KEY") or os.getenv("LLM_API_KEY")
+            candidate = os.getenv("ANTHROPIC_API_KEY") or os.getenv("LLM_API_KEY")
         elif provider == "custom":
-            return os.getenv("LLM_API_KEY") or "dummy-custom-key"
-        return os.getenv("LLM_API_KEY")
+            candidate = os.getenv("LLM_API_KEY") or "custom-endpoint-key"
+        else:
+            candidate = os.getenv("LLM_API_KEY")
+
+        return candidate if cls._is_valid_key(candidate) else None
 
     @classmethod
     def detect_available_providers(cls) -> Dict[str, bool]:
-        """Returns dict of providers indicating whether an API key is present."""
+        """Returns dict of providers indicating whether an authentic API key is present."""
+        cls._load_dotenv_safely()
         return {
-            "gemini": bool(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")),
-            "openai": bool(os.getenv("OPENAI_API_KEY")),
-            "groq": bool(os.getenv("GROQ_API_KEY")),
-            "anthropic": bool(os.getenv("ANTHROPIC_API_KEY")),
+            "gemini": cls._is_valid_key(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")),
+            "openai": cls._is_valid_key(os.getenv("OPENAI_API_KEY")),
+            "groq": cls._is_valid_key(os.getenv("GROQ_API_KEY")),
+            "anthropic": cls._is_valid_key(os.getenv("ANTHROPIC_API_KEY")),
             "custom": bool(os.getenv("LLM_BASE_URL")),
         }
 
     @classmethod
     def get_default_provider(cls) -> str:
         """Autodetects active provider based on configured environment variables."""
+        cls._load_dotenv_safely()
         env_pref = os.getenv("LLM_PROVIDER")
         if env_pref and env_pref.lower() in cls.DEFAULT_MODELS:
             return env_pref.lower()
 
-        # Prioritized auto-detection
-        if os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY"):
+        # Prioritized auto-detection of configured keys
+        if cls._is_valid_key(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")):
             return "gemini"
-        if os.getenv("OPENAI_API_KEY"):
+        if cls._is_valid_key(os.getenv("OPENAI_API_KEY")):
             return "openai"
-        if os.getenv("GROQ_API_KEY"):
+        if cls._is_valid_key(os.getenv("GROQ_API_KEY")):
             return "groq"
-        if os.getenv("ANTHROPIC_API_KEY"):
+        if cls._is_valid_key(os.getenv("ANTHROPIC_API_KEY")):
             return "anthropic"
         if os.getenv("LLM_BASE_URL"):
             return "custom"
@@ -267,7 +301,14 @@ class LLMClient:
             },
         }
 
-        resp = requests.post(url, json=payload, timeout=self.timeout)
+        resp = None
+        for attempt in range(4):
+            resp = requests.post(url, json=payload, timeout=self.timeout)
+            if resp.status_code not in (429, 503):
+                break
+            wait_s = 2.5 * (attempt + 1)
+            logger.warning(f"Gemini API rate-limited ({resp.status_code}); retrying in {wait_s}s...")
+            time.sleep(wait_s)
         latency = (time.perf_counter() - t0) * 1000.0
 
         if resp.status_code != 200:
@@ -445,3 +486,4 @@ class LLMClient:
             usage=usage,
             raw_status_code=resp.status_code,
         )
+
