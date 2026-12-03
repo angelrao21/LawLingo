@@ -93,7 +93,11 @@ class BackendEngine:
                 rhetorical_service=rr_service,
             )
 
-            reranker_path = "models/reranker/precedent_logreg_reranker.pkl"
+            reranker_path = (
+                "models/reranker/phase10_reranker_v2.pkl"
+                if os.path.exists("models/reranker/phase10_reranker_v2.pkl")
+                else "models/reranker/precedent_logreg_reranker.pkl"
+            )
             if os.path.exists(reranker_path):
                 self.supervised_reranker = SupervisedPrecedentReranker.load(
                     reranker_path,

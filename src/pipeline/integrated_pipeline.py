@@ -66,6 +66,13 @@ def split_judgment_into_paragraphs(text: str) -> List[Dict[str, Any]]:
     return paragraphs
 
 
+_DEFAULT_RR_PATH = (
+    "models/rhetorical_roles_minilm/phase10_checkpoint/best_checkpoint"
+    if os.path.exists("models/rhetorical_roles_minilm/phase10_checkpoint/best_checkpoint")
+    else "models/rhetorical_roles_inlegalbert/best_tuned_checkpoint"
+)
+
+
 class LawLingoPipeline:
     """
     Integrated LawLingo End-to-End Pipeline.
@@ -77,7 +84,7 @@ class LawLingoPipeline:
         rhetorical_service: Optional[RhetoricalRoleInferenceService] = None,
         citation_extractor: Optional[LegalCitationExtractor] = None,
         ner_model_path: str = "models/legal_ner_inlegalbert/best_tuned_checkpoint",
-        rhetorical_model_path: str = "models/rhetorical_roles_inlegalbert/best_tuned_checkpoint",
+        rhetorical_model_path: str = _DEFAULT_RR_PATH,
         retriever: Optional[Any] = None,
         auto_load_models: bool = True,
     ):

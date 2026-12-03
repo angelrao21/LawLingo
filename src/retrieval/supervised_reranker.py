@@ -84,6 +84,7 @@ class SupervisedPrecedentReranker:
         rhetorical_service: Optional[Any] = None,
         scaler: Optional[StandardScaler] = None,
         classifier: Optional[LogisticRegression] = None,
+        feature_names: Optional[List[str]] = None,
     ):
         self.hybrid = hybrid_retriever
         self.rr_service = rhetorical_service
@@ -91,6 +92,7 @@ class SupervisedPrecedentReranker:
         self.classifier = classifier or LogisticRegression(
             C=1.0, max_iter=1000, class_weight="balanced", random_state=42
         )
+        self.feature_names = feature_names or list(FEATURE_NAMES)
 
     def fit(self, X: np.ndarray, y: np.ndarray) -> Dict[str, Any]:
         X_scaled = self.scaler.fit_transform(X)
@@ -131,6 +133,7 @@ class SupervisedPrecedentReranker:
             rhetorical_service=rhetorical_service,
             scaler=payload["scaler"],
             classifier=payload["classifier"],
+            feature_names=payload.get("feature_names"),
         )
 
     def retrieve(
@@ -169,7 +172,8 @@ class SupervisedPrecedentReranker:
 
         features = []
         roles = []
-        for c in filtered:
+        uses_rank_inv = "rrf_rank_inv" in getattr(self, "feature_names", FEATURE_NAMES)
+        for rank_idx, c in enumerate(filtered, start=1):
             snippet = c.get("snippet") or ""
             role = "REASONING"
             if self.rr_service is not None:
@@ -178,16 +182,17 @@ class SupervisedPrecedentReranker:
                 except Exception:
                     role = "REASONING"
             roles.append(role)
-            features.append(
-                extract_pair_features(
-                    query=clean_query,
-                    candidate_text=snippet,
-                    bm25_score=c.get("bm25_score"),
-                    semantic_score=c.get("semantic_score"),
-                    rrf_score=c.get("rrf_score"),
-                    rhetorical_role=role,
-                )
+            row_f = extract_pair_features(
+                query=clean_query,
+                candidate_text=snippet,
+                bm25_score=c.get("bm25_score"),
+                semantic_score=c.get("semantic_score"),
+                rrf_score=c.get("rrf_score"),
+                rhetorical_role=role,
             )
+            if uses_rank_inv:
+                row_f.append(1.0 / (1.0 + rank_idx))
+            features.append(row_f)
 
         probs = self.predict_proba(np.array(features, dtype=np.float64))
         scored = sorted(

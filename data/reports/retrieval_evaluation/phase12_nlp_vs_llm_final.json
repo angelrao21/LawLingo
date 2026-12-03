@@ -1,0 +1,133 @@
+{
+  "evaluation_date": "2026-12-03",
+  "test_set": "10 query-disjoint held-out test queries (36 graded pairs)",
+  "active_nlp_pipelines": {
+    "NLP: RR + Entity Hybrid (Phase 7 Tuned)": {
+      "precision_at_5": 0.14,
+      "recall_at_5": 0.1667,
+      "mrr": 0.2458,
+      "map": 0.1601,
+      "ndcg_at_5": 0.1962,
+      "ndcg_at_10": 0.217,
+      "mean_latency_ms": 1748.37,
+      "num_queries": 10
+    },
+    "NLP: Supervised Reranker v2 (Active)": {
+      "precision_at_5": 0.08,
+      "recall_at_5": 0.1,
+      "mrr": 0.2,
+      "map": 0.1,
+      "ndcg_at_5": 0.1406,
+      "ndcg_at_10": 0.1384,
+      "mean_latency_ms": 499.39,
+      "num_queries": 10
+    }
+  },
+  "llm_mode_separated": {
+    "live_llm": {
+      "precision_at_5": 0.15,
+      "recall_at_5": 0.1458,
+      "mrr": 0.1708,
+      "map": 0.1177,
+      "ndcg_at_5": 0.1341,
+      "ndcg_at_10": 0.1495,
+      "num_queries": 8,
+      "mean_latency_ms": 15886.92,
+      "total_tokens": 39094
+    },
+    "offline_fallback": {
+      "precision_at_5": 0.1,
+      "recall_at_5": 0.25,
+      "mrr": 0.5,
+      "map": 0.25,
+      "ndcg_at_5": 0.4131,
+      "ndcg_at_10": 0.4131,
+      "num_queries": 2,
+      "mean_latency_ms": 28804.32,
+      "total_tokens": 507
+    }
+  },
+  "overall_corpus_citation_validity": 1.0,
+  "per_query_llm_log": [
+    {
+      "query_id": "Q002",
+      "execution_mode": "live_llm",
+      "latency_ms": 12744.31,
+      "tokens": 4690,
+      "citation_validity": 1.0,
+      "fallback_reason": null
+    },
+    {
+      "query_id": "Q006",
+      "execution_mode": "live_llm",
+      "latency_ms": 10346.05,
+      "tokens": 4721,
+      "citation_validity": 1.0,
+      "fallback_reason": null
+    },
+    {
+      "query_id": "Q007",
+      "execution_mode": "live_llm",
+      "latency_ms": 9022.97,
+      "tokens": 4866,
+      "citation_validity": 1.0,
+      "fallback_reason": null
+    },
+    {
+      "query_id": "Q008",
+      "execution_mode": "live_llm",
+      "latency_ms": 10500.99,
+      "tokens": 4837,
+      "citation_validity": 1.0,
+      "fallback_reason": null
+    },
+    {
+      "query_id": "Q009",
+      "execution_mode": "live_llm",
+      "latency_ms": 10097.53,
+      "tokens": 4659,
+      "citation_validity": 1.0,
+      "fallback_reason": null
+    },
+    {
+      "query_id": "Q015",
+      "execution_mode": "live_llm",
+      "latency_ms": 34630.63,
+      "tokens": 5117,
+      "citation_validity": 1.0,
+      "fallback_reason": null
+    },
+    {
+      "query_id": "Q016",
+      "execution_mode": "live_llm",
+      "latency_ms": 25382.12,
+      "tokens": 5351,
+      "citation_validity": 1.0,
+      "fallback_reason": null
+    },
+    {
+      "query_id": "Q018",
+      "execution_mode": "live_llm",
+      "latency_ms": 14370.75,
+      "tokens": 4853,
+      "citation_validity": 1.0,
+      "fallback_reason": null
+    },
+    {
+      "query_id": "Q035",
+      "execution_mode": "offline_fallback",
+      "latency_ms": 30471.19,
+      "tokens": 507,
+      "citation_validity": 1.0,
+      "fallback_reason": "Gemini API returned status 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13h26m42.831740285s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violations\": [\n          {\n            \"description\": \"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\n            \"quotaMetric\": \"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\n            \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\n            \"quotaDimensions\": {\n              \"location\": \"global\",\n              \"model\": \"gemini-3-flash\"\n            },\n            \"quotaValue\": \"20\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\",\n        \"retryDelay\": \"48402s\"\n      }\n    ]\n  }\n}\n"
+    },
+    {
+      "query_id": "Q041",
+      "execution_mode": "offline_fallback",
+      "latency_ms": 27137.46,
+      "tokens": 0,
+      "citation_validity": 1.0,
+      "fallback_reason": "Gemini API returned status 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 13h26m14.466592363s.\",\n    \"status\": \"RESOURCE_EXHAUSTED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.Help\",\n        \"links\": [\n          {\n            \"description\": \"Learn more about Gemini API quotas\",\n            \"url\": \"https://aistudio.google.com/docs/rate-limits\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.QuotaFailure\",\n        \"violations\": [\n          {\n            \"description\": \"Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\",\n            \"quotaMetric\": \"generativelanguage.googleapis.com/generate_content_free_tier_requests\",\n            \"quotaId\": \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\",\n            \"quotaDimensions\": {\n              \"location\": \"global\",\n              \"model\": \"gemini-3-flash\"\n            },\n            \"quotaValue\": \"20\"\n          }\n        ]\n      },\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.RetryInfo\",\n        \"retryDelay\": \"48374s\"\n      }\n    ]\n  }\n}\n"
+    }
+  ]
+}
