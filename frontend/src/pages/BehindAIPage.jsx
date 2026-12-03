@@ -1,21 +1,23 @@
 import React, { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { ChevronDown, Cpu, FlaskConical, Layers, BarChart3 } from "lucide-react";
+import { ChevronDown, Cpu, FlaskConical, Layers, BarChart3, Swords } from "lucide-react";
 import { usePreferences } from "../context/PreferencesContext";
 import NLPLaboratoryPage from "./NLPLaboratoryPage";
 import ModelTrainingPage from "./ModelTrainingPage";
 import ResearchEvaluationPage from "./ResearchEvaluationPage";
+import NLPVersusLLMArena from "../components/NLPVersusLLMArena";
 
 export default function BehindAIPage() {
   const { t } = useTranslation();
   const { isSimple } = usePreferences();
-  const [activeTab, setActiveTab] = useState("lab"); // arch | lab | training | research
+  const [activeTab, setActiveTab] = useState("lab"); // arch | lab | training | arena | research
   const [showMethodNote, setShowMethodNote] = useState(false);
 
   const tabs = [
     { id: "arch", label: t("behind.tabArch"), icon: Layers },
     { id: "lab", label: t("behind.tabLab"), icon: FlaskConical },
     { id: "training", label: t("behind.tabTraining"), icon: Cpu },
+    { id: "arena", label: "NLP vs. LLM Arena", icon: Swords },
     { id: "research", label: t("behind.tabResearch"), icon: BarChart3 },
   ];
 
@@ -55,7 +57,6 @@ export default function BehindAIPage() {
           </div>
         )}
 
-        {/* Sub-navigation */}
         <div className="flex flex-wrap gap-2 pt-2 border-t border-obsidian/10">
           {tabs.map((tab) => {
             const Icon = tab.icon;
@@ -80,7 +81,6 @@ export default function BehindAIPage() {
         </div>
       </div>
 
-      {/* Tab Content */}
       {activeTab === "arch" && (
         <div className="editorial-panel p-6 space-y-6">
           <h2 className="font-serif text-xl font-semibold text-obsidian">
@@ -115,6 +115,7 @@ export default function BehindAIPage() {
 
       {activeTab === "lab" && <NLPLaboratoryPage />}
       {activeTab === "training" && <ModelTrainingPage />}
+      {activeTab === "arena" && <NLPVersusLLMArena />}
       {activeTab === "research" && <ResearchEvaluationPage />}
     </div>
   );

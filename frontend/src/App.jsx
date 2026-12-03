@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { MotionConfig } from "framer-motion";
+import Lenis from "lenis";
 import TopNav from "./components/TopNav";
+import IntroReveal from "./components/IntroReveal";
 import { PageTransition } from "./components/MotionPrimitives";
 import HomePage from "./pages/HomePage";
 import AIWorkspacePage from "./pages/AIWorkspacePage";
@@ -12,9 +14,29 @@ export default function App() {
   const [health, setHealth] = useState(null);
   const [launchQuery, setLaunchQuery] = useState(null);
   const [launchCaseId, setLaunchCaseId] = useState(null);
+  const [introDone, setIntroDone] = useState(
+    () => typeof window !== "undefined" && sessionStorage.getItem("lawlingo_intro_seen") === "1"
+  );
 
   useEffect(() => {
     api.getHealth().then(setHealth).catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+    if (reduced) return;
+
+    const lenis = new Lenis({ duration: 1.05, smoothWheel: true });
+    let rafId;
+    function raf(time) {
+      lenis.raf(time);
+      rafId = requestAnimationFrame(raf);
+    }
+    rafId = requestAnimationFrame(raf);
+    return () => {
+      cancelAnimationFrame(rafId);
+      lenis.destroy();
+    };
   }, []);
 
   const handleLaunchQuery = (q) => {
@@ -30,6 +52,8 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div className="min-h-screen bg-ivory-100 text-obsidian flex flex-col overflow-x-hidden">
+        {!introDone && <IntroReveal onComplete={() => setIntroDone(true)} />}
+
         <TopNav
           activeSection={activeSection}
           onSelectSection={setActiveSection}

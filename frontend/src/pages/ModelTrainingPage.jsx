@@ -21,6 +21,7 @@ export default function ModelTrainingPage() {
   const [data, setData] = useState(null);
   const [taskTab, setTaskTab] = useState("ner"); // 'ner' | 'rr'
   const [error, setError] = useState(null);
+  const [sliderPct, setSliderPct] = useState(100);
 
   useEffect(() => {
     api
@@ -206,6 +207,23 @@ export default function ModelTrainingPage() {
             </h3>
             <span className="px-2.5 py-0.5 rounded-full bg-brass-50 text-brass-700 border border-brass-200 font-mono text-[11px]">
               Hardware: {data.phase10_improvements.hardware}
+            </span>
+          </div>
+          <div className="flex flex-wrap items-center gap-3 text-xs bg-ivory-100 p-3 rounded-lg border border-obsidian/10">
+            <span className="font-mono text-[11px] text-obsidian">
+              Interactive Before / After Slider: <strong>{sliderPct}% Phase 10</strong>
+            </span>
+            <input
+              type="range"
+              min="0"
+              max="100"
+              value={sliderPct}
+              onChange={(e) => setSliderPct(Number(e.target.value))}
+              aria-label="Before and after model comparison slider"
+              className="flex-1 min-w-[140px] accent-obsidian"
+            />
+            <span className="font-mono text-[11px] text-forest">
+              RR Acc Blend: {(67.16 + (70.24 - 67.16) * (sliderPct / 100)).toFixed(2)}%
             </span>
           </div>
           <div className="overflow-x-auto">
