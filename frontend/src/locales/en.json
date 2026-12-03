@@ -133,6 +133,51 @@
     "searchPlaceholder": "Search by case title, citation, or judge...",
     "allYears": "All Years"
   },
+  "nav3": {
+    "home": "Home",
+    "workspace": "AI Workspace",
+    "behind": "Behind the AI",
+    "tagline": "Legal AI Research"
+  },
+  "home": {
+    "badge": "Supreme Court of India · 2,488 Verified Judgments",
+    "headline": "Justice is complex. Understanding it shouldn't be.",
+    "subSimple": "Ask legal questions in plain English, Hindi, or Spanish, upload Supreme Court judgment PDFs, and verify every answer against real court passages.",
+    "subTech": "Dual-pipeline Legal AI combining 7 LLM-free NLP retrievers, rhetorical-role passage weighting, and a corpus-validated 3-stage Gemini engine.",
+    "searchPlaceholder": "Ask about a legal issue, statute (e.g., Section 482 CrPC, Article 21), or precedent...",
+    "searchBtn": "Ask LawLingo",
+    "openWorkspace": "Open AI Workspace",
+    "exploreBehind": "Behind the AI",
+    "howTitle": "How LawLingo Grounds Every Answer",
+    "featuredTitle": "Featured Supreme Court Judgments",
+    "disclaimer": "Academic & Legal Research Tool — Retrieval scores reflect textual similarity, not probability of legal success."
+  },
+  "workspace": {
+    "title": "Conversational Legal AI Workspace",
+    "newSession": "New Session",
+    "modeSmart": "Smart AI",
+    "modeNlp": "NLP Engine",
+    "modeLlm": "LLM Engine",
+    "modeCompare": "Compare NLP vs LLM",
+    "inputPlaceholder": "Ask a legal question, request a summary, or ask a follow-up in EN / HI / ES...",
+    "send": "Send",
+    "uploadPdf": "Attach PDF",
+    "tabDoc": "Document Intelligence",
+    "tabCases": "Case Explorer",
+    "tabCitations": "Citation Network",
+    "followUp": "Ask Follow-Up",
+    "inspectCase": "Inspect Judgment",
+    "exploreCitations": "Citation Graph"
+  },
+  "behind": {
+    "title": "Behind the AI — Architecture, Training & Validation",
+    "subSimple": "Explore how LawLingo reads legal text step by step, how its models were trained on real Indian court data, and how every search method performed in testing.",
+    "subTech": "Interactive NLP Laboratory, LegalEval Transformer & Classical Training Curves, Phase 7 & Phase 10 Ablations, and Independent NLP vs. Gemini Benchmarks.",
+    "tabArch": "NLP Architecture",
+    "tabLab": "NLP Laboratory",
+    "tabTraining": "Model Training",
+    "tabResearch": "Research & Benchmarks"
+  },
   "common": {
     "loading": "Loading...",
     "error": "Error",

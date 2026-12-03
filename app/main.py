@@ -24,7 +24,7 @@ from pydantic import BaseModel, Field
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 from app.services import engine
-from app.routers import analysis, metadata, retrieval
+from app.routers import analysis, assistant, metadata, retrieval
 from src.explainability.search_explainer import SearchExplainer
 from src.intelligence.legal_intelligence_service import LegalIntelligenceService
 from src.llm import LLMSearchPipeline, LLMProviderConfig
@@ -369,6 +369,7 @@ async def get_judgment_citations(case_id: str):
 app.include_router(retrieval.router)
 app.include_router(analysis.router)
 app.include_router(metadata.router)
+app.include_router(assistant.router)
 
 # Mount static files for frontend build if available
 frontend_dist = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "frontend", "dist"))

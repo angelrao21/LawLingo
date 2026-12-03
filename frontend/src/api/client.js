@@ -78,6 +78,20 @@ export const api = {
       body: JSON.stringify(payload),
     }),
 
+  assistantChat: (payload) =>
+    request("/api/assistant/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    }),
+
+  assistantReset: (sessionId) =>
+    request("/api/assistant/reset", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ session_id: sessionId }),
+    }),
+
   listCases: ({ search = "", year = "", limit = 20, offset = 0 } = {}) => {
     const params = new URLSearchParams({ limit: String(limit), offset: String(offset) });
     if (search) params.set("search", search);

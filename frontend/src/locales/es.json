@@ -133,6 +133,51 @@
     "searchPlaceholder": "Buscar por título, cita o juez...",
     "allYears": "Todos los Años"
   },
+  "nav3": {
+    "home": "Inicio",
+    "workspace": "Espacio AI",
+    "behind": "Detrás de la AI",
+    "tagline": "Investigación Legal AI"
+  },
+  "home": {
+    "badge": "Corte Suprema de India · 2,488 Sentencias Verificadas",
+    "headline": "Justice is complex. Understanding it shouldn't be.",
+    "subSimple": "Haga preguntas legales en inglés, hindi o español, suba PDFs de sentencias y verifique cada respuesta con pasajes reales del tribunal.",
+    "subTech": "Plataforma Legal AI dual con 7 recuperadores NLP sin LLM, ponderación por rol retórico y motor Gemini de 3 etapas validado.",
+    "searchPlaceholder": "Consulte sobre un tema legal, artículo (ej. Section 482 CrPC) o precedente...",
+    "searchBtn": "Consultar LawLingo",
+    "openWorkspace": "Abrir Espacio AI",
+    "exploreBehind": "Detrás de la AI",
+    "howTitle": "Cómo LawLingo Fundamenta Cada Respuesta",
+    "featuredTitle": "Sentencias Destacadas de la Corte Suprema",
+    "disclaimer": "Herramienta Académica y de Investigación — Las puntuaciones reflejan similitud textual, no probabilidad de éxito legal."
+  },
+  "workspace": {
+    "title": "Espacio Conversacional de IA Legal",
+    "newSession": "Nueva Sesión",
+    "modeSmart": "Smart AI",
+    "modeNlp": "Motor NLP",
+    "modeLlm": "Motor LLM",
+    "modeCompare": "Comparar NLP vs LLM",
+    "inputPlaceholder": "Haga una pregunta legal, pida un resumen o repregunte en EN / HI / ES...",
+    "send": "Enviar",
+    "uploadPdf": "Adjuntar PDF",
+    "tabDoc": "Inteligencia Documental",
+    "tabCases": "Explorador de Casos",
+    "tabCitations": "Red de Citas",
+    "followUp": "Repreguntar",
+    "inspectCase": "Ver Sentencia",
+    "exploreCitations": "Grafo de Citas"
+  },
+  "behind": {
+    "title": "Detrás de la AI — Arquitectura, Entrenamiento y Validación",
+    "subSimple": "Explore cómo LawLingo lee textos legales paso a paso, cómo se entrenaron los modelos y el rendimiento real de cada método.",
+    "subTech": "Laboratorio NLP interactivo, curvas de entrenamiento LegalEval, ablaciones Fases 7 y 10 y comparativas NLP vs. Gemini.",
+    "tabArch": "Arquitectura NLP",
+    "tabLab": "Laboratorio NLP",
+    "tabTraining": "Entrenamiento",
+    "tabResearch": "Investigación y Métricas"
+  },
   "common": {
     "loading": "Cargando...",
     "error": "Error",

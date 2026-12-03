@@ -4,6 +4,20 @@ export default {
   theme: {
     extend: {
       colors: {
+        obsidian: "#111510",
+        forest: "#20251E",
+        gold: {
+          DEFAULT: "#C9B58A",
+          light: "#DFCFA8",
+          dark: "#9E875B",
+        },
+        ivory: {
+          50: "#F7F4EC",
+          100: "#F2EDE1",
+          200: "#E8E1D1",
+          300: "#D5CCB8",
+        },
+        muted: "#B4B8AE",
         navy: {
           50: "#F0F4F8",
           100: "#D9E2EC",
@@ -12,23 +26,17 @@ export default {
           600: "#334E68",
           700: "#243B53",
           800: "#102A43",
-          900: "#0B192C",
-          950: "#06101E",
-        },
-        ivory: {
-          50: "#FDFBF7",
-          100: "#FAF6EE",
-          200: "#F3ECE0",
-          300: "#E8DEC9",
+          900: "#111510",
+          950: "#0A0D09",
         },
         brass: {
           50: "#FBF7EA",
           100: "#F4E8C1",
           200: "#E8CE85",
-          400: "#D4AF37",
-          500: "#C59B27",
-          600: "#A67C1B",
-          700: "#855F13",
+          400: "#C9B58A",
+          500: "#C9B58A",
+          600: "#9E875B",
+          700: "#78633C",
         },
         teal: {
           50: "#F0FDFA",
